@@ -1,32 +1,32 @@
 {
-  "commit": "adc0a2953eb3a3223d4938d06a19f75b73d3f45b",
+  "commit": "434d5c477b57467534930532b110efc1a2da2701",
   "execution": {
     "message": "Canonical OSV JSON and SARIF outputs were validated.",
     "state": "success"
   },
   "findings": {
-    "advisory": 343,
-    "blocking": 334,
+    "advisory": 368,
+    "blocking": 394,
     "by_severity": {
-      "critical": 34,
-      "high": 300,
+      "critical": 38,
+      "high": 356,
       "low": 58,
-      "medium": 283,
+      "medium": 308,
       "unknown": 2
     },
     "state": "blocked",
-    "total": 677
+    "total": 762
   },
   "freshness": {
-    "expires_at": "2026-12-03T13:43:35Z",
+    "expires_at": "2026-12-11T03:18:39Z",
     "stale_after_days": 8
   },
-  "generated_at": "2026-11-25T13:43:35Z",
+  "generated_at": "2026-12-03T03:18:39Z",
   "links": {
-    "detail": "https://github.com/egohygiene/empathy/tree/adc0a2953eb3a3223d4938d06a19f75b73d3f45b/.reports/osv",
+    "detail": "https://github.com/egohygiene/empathy/tree/434d5c477b57467534930532b110efc1a2da2701/.reports/osv",
     "security": "https://github.com/egohygiene/empathy/security/code-scanning",
-    "source": "https://github.com/egohygiene/empathy/commit/adc0a2953eb3a3223d4938d06a19f75b73d3f45b",
-    "workflow": "https://github.com/egohygiene/empathy/actions/runs/45626395527"
+    "source": "https://github.com/egohygiene/empathy/commit/434d5c477b57467534930532b110efc1a2da2701",
+    "workflow": "https://github.com/egohygiene/empathy/actions/runs/47026540393"
   },
   "osv": {
     "discovery": {
@@ -100,7 +100,7 @@
       "sarif": ".reports/osv/latest.sarif"
     },
     "scan": {
-      "affected_packages": 191,
+      "affected_packages": 210,
       "files_scanned": [
         ".staging/.github/skills/winmd-api-search/scripts/cache-generator/CacheGenerator.csproj",
         ".staging/devenvironment/containers/services/api/poetry.lock",
@@ -155,16 +155,16 @@
         "pyproject.toml"
       ],
       "severity": {
-        "critical": 34,
-        "high": 300,
+        "critical": 38,
+        "high": 356,
         "low": 58,
-        "medium": 283,
-        "total": 677,
+        "medium": 308,
+        "total": 762,
         "unknown": 2
       },
-      "vulnerabilities": 677
+      "vulnerabilities": 762
     },
-    "scan_duration_seconds": 17,
+    "scan_duration_seconds": 28,
     "scanner": {
       "name": "osv-scanner",
       "version": "2.5.0"
@@ -180,7 +180,7 @@
   "provenance": {
     "event": "schedule",
     "run_attempt": 1,
-    "run_id": "45626395527",
+    "run_id": "47026540393",
     "workflow": "\ud83d\udd0d OSV Vulnerability Scan"
   },
   "repository": "egohygiene/empathy",
