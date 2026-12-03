@@ -1,5 +1,5 @@
 {
-  "commit": "08cfceeb4701df714fd376cd701a52a9386a6e24",
+  "commit": "a0691c9c2664867fbbfc2183c7b5d1f0bfb757e9",
   "execution": {
     "message": "MegaLinter returned a failing runner status.",
     "state": "failure"
@@ -12,26 +12,26 @@
     "total": 29
   },
   "freshness": {
-    "expires_at": "2026-12-03T16:07:32Z",
+    "expires_at": "2026-12-11T05:37:03Z",
     "stale_after_days": 8
   },
-  "generated_at": "2026-11-25T16:07:32Z",
+  "generated_at": "2026-12-03T05:37:03Z",
   "links": {
-    "detail": "https://github.com/egohygiene/empathy/tree/08cfceeb4701df714fd376cd701a52a9386a6e24/.reports/megalinter",
+    "detail": "https://github.com/egohygiene/empathy/tree/a0691c9c2664867fbbfc2183c7b5d1f0bfb757e9/.reports/megalinter",
     "security": "https://github.com/egohygiene/empathy/security/code-scanning",
-    "source": "https://github.com/egohygiene/empathy/commit/08cfceeb4701df714fd376cd701a52a9386a6e24",
-    "workflow": "https://github.com/egohygiene/empathy/actions/runs/45650138576"
+    "source": "https://github.com/egohygiene/empathy/commit/a0691c9c2664867fbbfc2183c7b5d1f0bfb757e9",
+    "workflow": "https://github.com/egohygiene/empathy/actions/runs/47043056672"
   },
   "megalinter": {
     "diagnostics": {
-      "errors": 74565,
+      "errors": 74588,
       "warnings": 17
     },
     "execution_error_tools": [],
     "finding_tools": [
       {
         "enforcement": "advisory",
-        "errors": 2751,
+        "errors": 2750,
         "id": "COPYPASTE_JSCPD",
         "status": "warning",
         "warnings": 0
@@ -150,7 +150,7 @@
       },
       {
         "enforcement": "advisory",
-        "errors": 559,
+        "errors": 583,
         "id": "REPOSITORY_GRYPE",
         "status": "warning",
         "warnings": 0
@@ -250,7 +250,7 @@
   "provenance": {
     "event": "schedule",
     "run_attempt": 1,
-    "run_id": "45650138576",
+    "run_id": "47043056672",
     "workflow": "MegaLinter"
   },
   "repository": "egohygiene/empathy",
