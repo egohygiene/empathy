@@ -4,20 +4,20 @@ See documentation on https://megalinter.io/10.2.0/descriptors/repository_trivy/
 
 ❌ [ERROR] for workspace /github/workspace
 Linter raw log:
-2026-12-03T05:34:27Z	INFO	Loaded	file_path="egolint/.config/security/trivy/trivy.yaml"
-2026-12-03T05:34:27Z	INFO	[vulndb] Need to update DB
-2026-12-03T05:34:27Z	INFO	[vulndb] Downloading vulnerability DB...
-2026-12-03T05:34:27Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
-11.74 MiB / 141.48 MiB [----->_______________________________________________________] 8.30% ? p/s ?43.80 MiB / 141.48 MiB [------------------>_________________________________________] 30.96% ? p/s ?71.75 MiB / 141.48 MiB [------------------------------>_____________________________] 50.72% ? p/s ?106.68 MiB / 141.48 MiB [--------------------------------->___________] 75.40% 158.89 MiB p/s ETA 0s138.23 MiB / 141.48 MiB [------------------------------------------->_] 97.70% 158.89 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 158.89 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 152.38 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 152.38 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 152.38 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 142.55 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 142.55 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 142.55 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 133.35 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 133.35 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 133.35 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 124.75 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 124.75 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 124.75 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 116.70 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 116.70 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 116.70 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 109.17 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 109.17 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 109.17 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 102.13 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 102.13 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------->] 100.00% 102.13 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 95.54 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 95.54 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 95.54 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 89.37 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 89.37 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 89.37 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 83.61 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 83.61 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 83.61 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 78.21 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 78.21 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 78.21 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 73.17 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 73.17 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 73.17 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 68.45 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 68.45 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 68.45 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 64.03 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 64.03 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 64.03 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 59.90 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 59.90 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 59.90 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 56.04 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 56.04 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 56.04 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 52.42 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 52.42 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 52.42 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 49.04 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 49.04 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [-------------------------------------------->] 100.00% 49.04 MiB p/s ETA 0s141.48 MiB / 141.48 MiB [------------------------------------------------] 100.00% 11.98 MiB p/s 12s2026-12-03T05:34:40Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
-2026-12-03T05:34:40Z	INFO	[vuln] Vulnerability scanning is enabled
-2026-12-03T05:34:40Z	INFO	[misconfig] Misconfiguration scanning is enabled
-2026-12-03T05:34:40Z	INFO	[checks-client] Need to update the checks bundle
-2026-12-03T05:34:40Z	INFO	[checks-client] Downloading the checks bundle...
-234.57 KiB / 234.57 KiB [--------------------------------------------------------->] 100.00% ? p/s ?234.57 KiB / 234.57 KiB [----------------------------------------------] 100.00% 24.76 MiB p/s 200ms2026-12-03T05:34:46Z	INFO	[terraform scanner] Scanning root module	file_path="egolint/tests/fixtures/kics/terraform"
-2026-12-03T05:34:46Z	INFO	[terraform scanner] Scanning root module	file_path="egolint/tests/fixtures/negative/terraform-fmt"
-2026-12-03T05:34:46Z	INFO	[terraform scanner] Scanning root module	file_path="egolint/tests/fixtures/tflint"
-2026-12-03T05:34:46Z	INFO	[npm] Run "npm install" to collect the license information of packages	dir=".staging/tools/emoji-precache/node_modules"
-2026-12-03T05:34:46Z	ERROR	[dockerfile scanner] Failed to parse file	file_path=".devcontainer/Dockerfile" err="dockerfile parse error: file with no instructions"
+2026-12-06T16:58:25Z	INFO	Loaded	file_path="egolint/.config/security/trivy/trivy.yaml"
+2026-12-06T16:58:25Z	INFO	[vulndb] Need to update DB
+2026-12-06T16:58:25Z	INFO	[vulndb] Downloading vulnerability DB...
+2026-12-06T16:58:25Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+25.45 MiB / 144.15 MiB [---------->_________________________________________________] 17.65% ? p/s ?69.96 MiB / 144.15 MiB [----------------------------->______________________________] 48.53% ? p/s ?100.53 MiB / 144.15 MiB [----------------------------------------->_________________] 69.74% ? p/s ?100.62 MiB / 144.15 MiB [------------------------------->_____________] 69.81% 125.35 MiB p/s ETA 0s100.72 MiB / 144.15 MiB [------------------------------->_____________] 69.87% 125.35 MiB p/s ETA 0s100.80 MiB / 144.15 MiB [------------------------------->_____________] 69.93% 125.35 MiB p/s ETA 0s100.90 MiB / 144.15 MiB [------------------------------->_____________] 70.00% 117.29 MiB p/s ETA 0s101.09 MiB / 144.15 MiB [------------------------------->_____________] 70.13% 117.29 MiB p/s ETA 0s102.17 MiB / 144.15 MiB [------------------------------->_____________] 70.88% 117.29 MiB p/s ETA 0s110.20 MiB / 144.15 MiB [---------------------------------->__________] 76.45% 110.73 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [------------------------------------------->] 100.00% 110.73 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [------------------------------------------->] 100.00% 110.73 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [------------------------------------------->] 100.00% 107.23 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [------------------------------------------->] 100.00% 107.23 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [------------------------------------------->] 100.00% 107.23 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [------------------------------------------->] 100.00% 100.31 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [------------------------------------------->] 100.00% 100.31 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [------------------------------------------->] 100.00% 100.31 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 93.84 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 93.84 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 93.84 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 87.79 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 87.79 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 87.79 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 82.12 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 82.12 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 82.12 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 76.82 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 76.82 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 76.82 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 71.87 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 71.87 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 71.87 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 67.23 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 67.23 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 67.23 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-------------------------------------------->] 100.00% 62.89 MiB p/s ETA 0s144.15 MiB / 144.15 MiB [-----------------------------------------------] 100.00% 19.53 MiB p/s 7.6s2026-12-06T16:58:34Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2026-12-06T16:58:34Z	INFO	[vuln] Vulnerability scanning is enabled
+2026-12-06T16:58:34Z	INFO	[misconfig] Misconfiguration scanning is enabled
+2026-12-06T16:58:34Z	INFO	[checks-client] Need to update the checks bundle
+2026-12-06T16:58:34Z	INFO	[checks-client] Downloading the checks bundle...
+234.57 KiB / 234.57 KiB [--------------------------------------------------------->] 100.00% ? p/s ?234.57 KiB / 234.57 KiB [----------------------------------------------] 100.00% 92.36 MiB p/s 200ms2026-12-06T16:58:39Z	INFO	[terraform scanner] Scanning root module	file_path="egolint/tests/fixtures/kics/terraform"
+2026-12-06T16:58:39Z	INFO	[terraform scanner] Scanning root module	file_path="egolint/tests/fixtures/negative/terraform-fmt"
+2026-12-06T16:58:39Z	INFO	[terraform scanner] Scanning root module	file_path="egolint/tests/fixtures/tflint"
+2026-12-06T16:58:39Z	INFO	[npm] Run "npm install" to collect the license information of packages	dir=".staging/tools/emoji-precache/node_modules"
+2026-12-06T16:58:39Z	ERROR	[dockerfile scanner] Failed to parse file	file_path=".devcontainer/Dockerfile" err="dockerfile parse error: file with no instructions"
 
 📣 Notices:
   - Version 0.77.0 of Trivy is now available, current version is 0.76.1
@@ -28,73 +28,73 @@ panic: runtime error: invalid memory address or nil pointer dereference
 [signal SIGSEGV: segmentation violation code=0x1 addr=0x0 pc=0x251265c]
 
 goroutine 1 [running]:
-github.com/moby/buildkit/frontend/dockerfile/linter.(*Linter).WithMergedConfig(0x0, 0x194999d6b590)
+github.com/moby/buildkit/frontend/dockerfile/linter.(*Linter).WithMergedConfig(0x0, 0x24200f9b47d0)
 	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.34.0/frontend/dockerfile/linter/linter.go:74 +0x3c
-github.com/moby/buildkit/frontend/dockerfile/linter.(*Linter).WithMergedConfigFromComments(0x0, {0x194998a9e180?, 0x0?, 0x20?})
+github.com/moby/buildkit/frontend/dockerfile/linter.(*Linter).WithMergedConfigFromComments(0x0, {0x242010a48200?, 0x0?, 0x20?})
 	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.34.0/frontend/dockerfile/linter/linter.go:118 +0x12e
-github.com/moby/buildkit/frontend/dockerfile/instructions.ParseInstructionWithLinter(0x1949966ed540, 0x1949986e05d8?)
+github.com/moby/buildkit/frontend/dockerfile/instructions.ParseInstructionWithLinter(0x242011bc9ae0, 0x2420117ea888?)
 	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.34.0/frontend/dockerfile/instructions/parse.go:73 +0x57
 github.com/moby/buildkit/frontend/dockerfile/instructions.ParseInstruction(...)
 	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.34.0/frontend/dockerfile/instructions/parse.go:68
-github.com/aquasecurity/trivy/pkg/iac/scanners/dockerfile/parser.(*Parser).parseInstruction(0x19499b31803f, 0x1949966ed540)
+github.com/aquasecurity/trivy/pkg/iac/scanners/dockerfile/parser.(*Parser).parseInstruction(0x24201366a319, 0x242011bc9ae0)
 	/home/runner/work/trivy/trivy/pkg/iac/scanners/dockerfile/parser/parser.go:118 +0x3b
-github.com/aquasecurity/trivy/pkg/iac/scanners/dockerfile/parser.(*Parser).Parse(0x19499b31803f, {0x9839fe8?, 0x19499644fbe3?}, {0xa7bc960?, 0x1949986e05d8?}, {0x1949991808c0, 0x43})
+github.com/aquasecurity/trivy/pkg/iac/scanners/dockerfile/parser.(*Parser).Parse(0x24201366a319, {0x9839fe8?, 0x242014e6f193?}, {0xa7bc960?, 0x2420117ea888?}, {0x24200f911360, 0x43})
 	/home/runner/work/trivy/trivy/pkg/iac/scanners/dockerfile/parser/parser.go:55 +0x225
-github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).parseFS.func1({0xa8164d8, 0x194999d6ac30}, {0x0, 0x0})
+github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).parseFS.func1({0xa8164d8, 0x24200f9b45a0}, {0x0, 0x0})
 	/home/runner/work/trivy/trivy/pkg/iac/scanners/generic/scanner.go:167 +0x243
-io/fs.walkDir({0xa7bd400, 0x19499849c600}, {0x1949991808c0, 0x43}, {0xa8164d8, 0x194999d6ac30}, 0x1949969a0d98)
+io/fs.walkDir({0xa7bd400, 0x2420135c3d58}, {0x24200f911360, 0x43}, {0xa8164d8, 0x24200f9b45a0}, 0x24200fa82d98)
 	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:73 +0x6c
-io/fs.walkDir({0xa7bd400, 0x19499849c600}, {0x19499644fbc0, 0x2d}, {0xa8164d8, 0x1949963a1108}, 0x1949969a0d98)
+io/fs.walkDir({0xa7bd400, 0x2420135c3d58}, {0x242014e6f170, 0x2d}, {0xa8164d8, 0x24200faae988}, 0x24200fa82d98)
 	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
-io/fs.walkDir({0xa7bd400, 0x19499849c600}, {0x19499601c4e0, 0x22}, {0xa8164d8, 0x19499619fce8}, 0x1949969a0d98)
+io/fs.walkDir({0xa7bd400, 0x2420135c3d58}, {0x2420147def60, 0x22}, {0xa8164d8, 0x24200fa97888}, 0x24200fa82d98)
 	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
-io/fs.walkDir({0xa7bd400, 0x19499849c600}, {0x19499623ea08, 0x17}, {0xa8164d8, 0x19499619fa68}, 0x1949969a0d98)
+io/fs.walkDir({0xa7bd400, 0x2420135c3d58}, {0x24201408bba8, 0x17}, {0xa8164d8, 0x24200fa96c08}, 0x24200fa82d98)
 	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
-io/fs.walkDir({0xa7bd400, 0x19499849c600}, {0x19499ac6f520, 0x8}, {0xa8164d8, 0x19499619f888}, 0x1949969a0d98)
+io/fs.walkDir({0xa7bd400, 0x2420135c3d58}, {0x242015b6dce0, 0x8}, {0xa8164d8, 0x24200fa96ac8}, 0x24200fa82d98)
 	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
-io/fs.walkDir({0xa7bd400, 0x19499849c600}, {0x5a64210, 0x1}, {0xa815e10, 0x19499af3d000}, 0x1949969a0d98)
+io/fs.walkDir({0xa7bd400, 0x2420135c3d58}, {0x5a64210, 0x1}, {0xa815e10, 0x2420112f0a50}, 0x24200fa82d98)
 	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
-io/fs.WalkDir({0xa7bd400, 0x19499849c600}, {0x5a64210, 0x1}, 0x1949969a0d98)
+io/fs.WalkDir({0xa7bd400, 0x2420135c3d58}, {0x5a64210, 0x1}, 0x24200fa82d98)
 	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:122 +0x9a
-github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).parseFS(0x5acbe00, {0xa815ba8, 0x194999152990}, {0xa7bd400, 0x19499849c600}, {0x5a64210, 0x1})
+github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).parseFS(0x5acbe00, {0xa815ba8, 0x242013665bc0}, {0xa7bd400, 0x2420135c3d58}, {0x5a64210, 0x1})
 	/home/runner/work/trivy/trivy/pkg/iac/scanners/generic/scanner.go:176 +0xd8
-github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).ScanFS(0x5acbe00, {0xa815ba8, 0x194999152990}, {0xa7bd400, 0x19499849c600}, {0x5a64210, 0x1?})
+github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).ScanFS(0x5acbe00, {0xa815ba8, 0x242013665bc0}, {0xa7bd400, 0x2420135c3d58}, {0x5a64210, 0x1?})
 	/home/runner/work/trivy/trivy/pkg/iac/scanners/generic/scanner.go:107 +0x5e
-github.com/aquasecurity/trivy/pkg/misconf.(*Scanner).Scan(0x19499b239540, {0xa815c50, 0x1949956ce230}, {0xa7bd400, 0x19499849c240})
+github.com/aquasecurity/trivy/pkg/misconf.(*Scanner).Scan(0x24201364da00, {0xa815c50, 0x24200ea40690}, {0xa7bd400, 0x2420135c3980})
 	/home/runner/work/trivy/trivy/pkg/misconf/scanner.go:159 +0x2a3
-github.com/aquasecurity/trivy/pkg/fanal/analyzer/config.(*Analyzer).PostAnalyze(0x19499b2e3640, {0xa815c50?, 0x1949956ce230?}, {{0xa7bd400, 0x19499849c240}, {0x0, 0x0, 0x0}, {0x0, 0x0, ...}})
+github.com/aquasecurity/trivy/pkg/fanal/analyzer/config.(*Analyzer).PostAnalyze(0x24201378d520, {0xa815c50?, 0x24200ea40690?}, {{0xa7bd400, 0x2420135c3980}, {0x0, 0x0, 0x0}, {0x0, 0x0, ...}})
 	/home/runner/work/trivy/trivy/pkg/fanal/analyzer/config/config.go:44 +0x45
-github.com/aquasecurity/trivy/pkg/fanal/analyzer.AnalyzerGroup.postAnalyze({0x19499b23f990, {0x19499ac3b400, 0x20, 0x20}, {0x19499ac3b600, 0x19, 0x20}, 0x19499b3160c0, {0x194995c21ce7, 0x7}}, ...)
+github.com/aquasecurity/trivy/pkg/fanal/analyzer.AnalyzerGroup.postAnalyze({0x2420111aea70, {0x2420137be000, 0x20, 0x20}, {0x2420137be200, 0x19, 0x20}, 0x2420137b62d0, {0x24200f7d6527, 0x7}}, ...)
 	/home/runner/work/trivy/trivy/pkg/fanal/analyzer/analyzer.go:362 +0x72
-github.com/aquasecurity/trivy/pkg/fanal/analyzer.AnalyzerGroup.PostAnalyze({0x19499b23f990, {0x19499ac3b400, 0x20, 0x20}, {0x19499ac3b600, 0x19, 0x20}, 0x19499b3160c0, {0x194995c21ce7, 0x7}}, ...)
+github.com/aquasecurity/trivy/pkg/fanal/analyzer.AnalyzerGroup.PostAnalyze({0x2420111aea70, {0x2420137be000, 0x20, 0x20}, {0x2420137be200, 0x19, 0x20}, 0x2420137b62d0, {0x24200f7d6527, 0x7}}, ...)
 	/home/runner/work/trivy/trivy/pkg/fanal/analyzer/analyzer.go:592 +0x576
-github.com/aquasecurity/trivy/pkg/fanal/artifact/local.Artifact.Inspect({{0x7ffe3f496100, 0x1}, 0x19499b31a340, {0x751b92465550, 0x194998c94ba0}, {0xa7bd360, 0xac23a80}, {0x19499b23f990, {0x19499ac3b400, 0x20, ...}, ...}, ...}, ...)
+github.com/aquasecurity/trivy/pkg/fanal/artifact/local.Artifact.Inspect({{0x7ffca9e42104, 0x1}, 0x2420111af6e0, {0x7d90c9557b88, 0x242012628ba0}, {0xa7bd360, 0xac23a80}, {0x2420111aea70, {0x2420137be000, 0x20, ...}, ...}, ...}, ...)
 	/home/runner/work/trivy/trivy/pkg/fanal/artifact/local/fs.go:241 +0xa49
-github.com/aquasecurity/trivy/pkg/scan.Service.ScanArtifact({{_, _}, {_, _}}, {_, _}, {{0x1949965d8160, 0x2, 0x2}, {0x1949963e7a40, ...}, ...})
+github.com/aquasecurity/trivy/pkg/scan.Service.ScanArtifact({{_, _}, {_, _}}, {_, _}, {{0x24200ee24520, 0x2, 0x2}, {0x24200e7d3040, ...}, ...})
 	/home/runner/work/trivy/trivy/pkg/scan/service.go:52 +0xf9
-github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scan(_, {_, _}, {{{0x7ffe3f495f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...}, ...)
+github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scan(_, {_, _}, {{{0x7ffca9e41f31, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...}, ...)
 	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:710 +0x4de
-github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scanArtifact(_, {_, _}, {{{0x7ffe3f495f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...}, ...)
+github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scanArtifact(_, {_, _}, {{{0x7ffca9e41f31, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...}, ...)
 	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:302 +0xb7
-github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scanFS(_, {_, _}, {{{0x7ffe3f495f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...})
+github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scanFS(_, {_, _}, {{{0x7ffca9e41f31, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...})
 	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:247 +0xc6
-github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).ScanFilesystem(_, {_, _}, {{{0x7ffe3f495f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...})
+github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).ScanFilesystem(_, {_, _}, {{{0x7ffca9e41f31, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...})
 	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:227 +0x205
-github.com/aquasecurity/trivy/pkg/commands/artifact.run({_, _}, {{{0x7ffe3f495f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, 0x8bb2c97000, ...}, ...}, ...)
+github.com/aquasecurity/trivy/pkg/commands/artifact.run({_, _}, {{{0x7ffca9e41f31, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, 0x8bb2c97000, ...}, ...}, ...)
 	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:450 +0x76e
-github.com/aquasecurity/trivy/pkg/commands/artifact.Run({_, _}, {{{0x7ffe3f495f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, 0x8bb2c97000, ...}, ...}, ...)
+github.com/aquasecurity/trivy/pkg/commands/artifact.Run({_, _}, {{{0x7ffca9e41f31, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, 0x8bb2c97000, ...}, ...}, ...)
 	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:409 +0x1ff
-github.com/aquasecurity/trivy/pkg/commands.NewFilesystemCommand.func2(0x194995287508, {0x19499646a008, 0x1, 0x31})
+github.com/aquasecurity/trivy/pkg/commands.NewFilesystemCommand.func2(0x24200efe7508, {0x24200f717c08, 0x1, 0x31})
 	/home/runner/work/trivy/trivy/pkg/commands/app.go:399 +0x17f
-github.com/spf13/cobra.(*Command).execute(0x194995287508, {0x1949963b7c08, 0x31, 0x31})
+github.com/spf13/cobra.(*Command).execute(0x24200efe7508, {0x24200f717888, 0x31, 0x31})
 	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1015 +0xb3c
-github.com/spf13/cobra.(*Command).ExecuteC(0x194995286608)
+github.com/spf13/cobra.(*Command).ExecuteC(0x24200efe6f08)
 	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1148 +0x450
 github.com/spf13/cobra.(*Command).Execute(...)
 	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1071
 github.com/spf13/cobra.(*Command).ExecuteContext(...)
 	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1064
-github.com/aquasecurity/trivy/pkg/commands.Run({0xa815f60, 0x194995d8a680})
+github.com/aquasecurity/trivy/pkg/commands.Run({0xa815f60, 0x24200f17ae00})
 	/home/runner/work/trivy/trivy/pkg/commands/run.go:23 +0x67
 main.run()
 	/home/runner/work/trivy/trivy/cmd/trivy/main.go:48 +0x17b

@@ -1,5 +1,5 @@
 {
-  "commit": "a0691c9c2664867fbbfc2183c7b5d1f0bfb757e9",
+  "commit": "f3bde06f7f54732fae2bb22c799149cad641ee74",
   "execution": {
     "message": "MegaLinter returned a failing runner status.",
     "state": "failure"
@@ -12,26 +12,26 @@
     "total": 29
   },
   "freshness": {
-    "expires_at": "2026-12-11T05:37:03Z",
+    "expires_at": "2026-12-14T17:01:35Z",
     "stale_after_days": 8
   },
-  "generated_at": "2026-12-03T05:37:03Z",
+  "generated_at": "2026-12-06T17:01:35Z",
   "links": {
-    "detail": "https://github.com/egohygiene/empathy/tree/a0691c9c2664867fbbfc2183c7b5d1f0bfb757e9/.reports/megalinter",
+    "detail": "https://github.com/egohygiene/empathy/tree/f3bde06f7f54732fae2bb22c799149cad641ee74/.reports/megalinter",
     "security": "https://github.com/egohygiene/empathy/security/code-scanning",
-    "source": "https://github.com/egohygiene/empathy/commit/a0691c9c2664867fbbfc2183c7b5d1f0bfb757e9",
-    "workflow": "https://github.com/egohygiene/empathy/actions/runs/47043056672"
+    "source": "https://github.com/egohygiene/empathy/commit/f3bde06f7f54732fae2bb22c799149cad641ee74",
+    "workflow": "https://github.com/egohygiene/empathy/actions/runs/47675962376"
   },
   "megalinter": {
     "diagnostics": {
-      "errors": 74588,
+      "errors": 74683,
       "warnings": 17
     },
     "execution_error_tools": [],
     "finding_tools": [
       {
         "enforcement": "advisory",
-        "errors": 2750,
+        "errors": 2753,
         "id": "COPYPASTE_JSCPD",
         "status": "warning",
         "warnings": 0
@@ -150,7 +150,7 @@
       },
       {
         "enforcement": "advisory",
-        "errors": 583,
+        "errors": 670,
         "id": "REPOSITORY_GRYPE",
         "status": "warning",
         "warnings": 0
@@ -178,7 +178,7 @@
       },
       {
         "enforcement": "blocking",
-        "errors": 184,
+        "errors": 189,
         "id": "SPELL_LYCHEE",
         "status": "error",
         "warnings": 0
@@ -248,9 +248,9 @@
   },
   "producer": "megalinter",
   "provenance": {
-    "event": "schedule",
+    "event": "push",
     "run_attempt": 1,
-    "run_id": "47043056672",
+    "run_id": "47675962376",
     "workflow": "MegaLinter"
   },
   "repository": "egohygiene/empathy",
