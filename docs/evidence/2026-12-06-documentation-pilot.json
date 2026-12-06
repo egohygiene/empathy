@@ -85,10 +85,10 @@
     "later_local_edit_preserved": "passed",
     "conflicting_owned_adapter_refused_without_write": "passed"
   },
-  "pilot_patch_sha256": "2ae4a0daee3780f64f5f0cdf4bd18208604ace647f0d6c6256e4e7587aa2bc4b",
+  "pilot_patch_sha256": "7dc883a4bb7833148157d7d154b52ce50167db4aa01a22c92c959bb784d5c2aa",
   "aether_validator_sha256": "c34a231b9bf78929c490e1f02930265390b36af47332cd1145b30464488477b2",
   "scope": "Empathy opt-in legacy-root compatibility pilot; actual local source qualification, no publication or policy activation",
-  "observed_at": "2026-12-06T16:42:26Z",
+  "observed_at": "2026-12-06T16:46:20Z",
   "candidate_revision": null,
   "qualified_commands": [
     {
@@ -138,5 +138,14 @@
     "discovery": "18 governed nested sources preferred over root navigation",
     "schema_ids_graph": "passed",
     "nested_markdown_migration": "not-selected-not-qualified"
-  }
+  },
+  "pilot_patch_scope": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "README.md",
+    "docs/README.md",
+    "docs/foundation/DOCUMENTATION.md",
+    "foundation/contracts/empathy.documentation-inventory.json"
+  ],
+  "pilot_patch_excludes": "Continuity is refreshed from actual state; dated evidence is retained, not inversely deleted"
 }
