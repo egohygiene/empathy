@@ -1,0 +1,142 @@
+{
+  "empathy_base": "f86590fa101afcdbec8d56f337f91601a2ada905",
+  "aether_revision": "dc8a16851f452763ef4f7fbe4bf057d4500b1921",
+  "hygiene_base": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
+  "inventory_documents": 27,
+  "inventory_sha256": "8dceb92cee569734dac365b3f37a873291b33e7fbc6bf4469e2ff43c2a5b1112",
+  "assessment": {
+    "schema": "egohygiene.repository-documentation-assessment/v1",
+    "contract_version": "1.0.0-alpha.1",
+    "policy": {
+      "schema": "egohygiene.repository-documentation-profile/v1",
+      "version": "1.0.0-alpha.1",
+      "status": "proposed",
+      "sha256": "82411072f544abad566ec7b1c07be187db22237fedd43eb0d0dfc43e46155bfa"
+    },
+    "publication": "local-review-only",
+    "state": "advisory",
+    "layout": "legacy-root",
+    "continuity_requirement": "required",
+    "continuity_assessment": {
+      "assessment_date": "2026-12-06",
+      "assessment_mode": "explicit"
+    },
+    "presentation_requirements": {
+      "identity_banner": "required",
+      "purpose": "required",
+      "maturity_status": "required",
+      "support_boundary": "required",
+      "canonical_navigation": "required",
+      "evidence_badges": "recommended",
+      "installation": "required",
+      "development": "recommended",
+      "documentation": "recommended",
+      "validation": "recommended",
+      "architecture": "recommended",
+      "contributing": "recommended",
+      "license": "required",
+      "security": "required",
+      "generated_ownership": "optional"
+    },
+    "diagnostics": [],
+    "qualification": {
+      "input": "declared-inventory-not-filesystem-proof",
+      "enforcement": "not-activated",
+      "human_approval": "not-inferred",
+      "aether_content_validation": "not-performed",
+      "links": "declared-relative-targets-only",
+      "provider_activation": "not-performed"
+    }
+  },
+  "aether": {
+    "documents": 18,
+    "errors": [],
+    "valid": true
+  },
+  "corpus_sha256": {
+    "AI_CONSTITUTION.md": "5ea5a6eb56e733d3cb8f59db08ef7e729fba9931bb707ae641aabd28a8670e04",
+    "ARCHITECTURE.md": "0bbeb1fde536400eb7a36e4850c09dd28ba171213d70041969cdc62ed929b705",
+    "DECISIONS.md": "5d1a0b99d2aa868606f907422499eeaeb68f507ab12286d2d4f47007e269005a",
+    "DESIGN.md": "6fadb7ca45abb6c117e595a642cc67b31be39b3dd297201c30851026594a8bfc",
+    "DESIGN_SYSTEM.md": "c1709d8c186ef964555097b37a35d8ef268ef0ff5ac1419e972662a587eb8440",
+    "EPISTEMOLOGY.md": "2da928f98daac2b0a26dcf5ae09b21e6410a0d9769cee12d3741ace88bb14c10",
+    "FOUNDATIONS.md": "035517e25bddbbfd388d01f0efe689055a2395aa990c130b76151de5cab09129",
+    "MANIFESTO.md": "4a38b7179628f2655974b08b5efadd52586fb59a47b8848e2f4490178d38255c",
+    "META.md": "c527a2f6df0c16d2f1fec59244b72d03260f8b2dd3950de354770d4e5d91e301",
+    "METHODOLOGY.md": "4115a5beadd871cb0364a013342eeaaa13d060e24ce20fe998a0f035aa26bc16",
+    "ONTOLOGY.md": "9b845d8b538a9700ebd728e8d625f11c6ca9882ca129c0fe00653f6e56022868",
+    "PERSONAL_MODEL.md": "51971b86aabe9f43058fea23df8d47a2d1c6763a52a126048ad3188b765dee4c",
+    "PILLARS.md": "dc4fda275ae924930a4ce597d5516b57e9dd130ce1bbaac819ad042c5224a30f",
+    "PRINCIPLES.md": "c3e47ba1f1f827a7843d67efec8ca0c3b2bc7620f1e0e6c91cc9b80c6a41d412",
+    "PURPOSE.md": "2c05cd472b3c0bd3134943fbc79c581549c2362ddfa8fc72d0bd9290a85c7ac2",
+    "ROADMAP.md": "f57364e0db7c28b3502f0a39e277b7d3d3f4e5edcb6cca8e5ece438fe7637880",
+    "SYSTEM.md": "fc219ade7b6f06ba185d6b30c600ae2d90c30600694574579516c587d9e283e0",
+    "VISION.md": "e6ff54d227d3cb089d79f3a007898b5917ad52b15fa75f03d3cfa6f0fbf9b49a"
+  },
+  "repeat_resolve_sha256": "83365b038a488989697e61de704494fe6b0fb4d1bc33be1bbbb947fb42f6a4fa",
+  "preservation": {
+    "canonical_corpus": "byte-identical",
+    "original_entry_instructions": "byte-identical outside additive index links",
+    "foundation_catalog_manifest_generated_projections_specialist_pins": "unchanged",
+    "new_optional_adapter": "regular @AGENTS.md only"
+  },
+  "recovery": {
+    "exact_inverse": "passed",
+    "later_local_edit_preserved": "passed",
+    "conflicting_owned_adapter_refused_without_write": "passed"
+  },
+  "pilot_patch_sha256": "2ae4a0daee3780f64f5f0cdf4bd18208604ace647f0d6c6256e4e7587aa2bc4b",
+  "aether_validator_sha256": "c34a231b9bf78929c490e1f02930265390b36af47332cd1145b30464488477b2",
+  "scope": "Empathy opt-in legacy-root compatibility pilot; actual local source qualification, no publication or policy activation",
+  "observed_at": "2026-12-06T16:42:26Z",
+  "candidate_revision": null,
+  "qualified_commands": [
+    {
+      "command": "Aether pinned architecture/validate.py --repository . --require-complete-reference --format json",
+      "outcome": "passed",
+      "notes": "18 actual architecture documents, metadata/schema, Markdown links, dependency graph and META inventory; canonical bytes unchanged."
+    },
+    {
+      "command": "Hygiene documentation inventory and assessment schemas plus documentation_layout.py",
+      "outcome": "passed",
+      "notes": "27 actual regular selected sources and every declared relative target verified; advisory only, zero diagnostics, explicit assessment date."
+    },
+    {
+      "command": "foundation.py validate-catalog / validate-manifest / verify-workspace",
+      "outcome": "passed",
+      "notes": "Catalog3.0/schema1.2 remains36artifacts/13profiles; manifest10resolvedprofiles/30artifacts and selected root workspace pass."
+    },
+    {
+      "command": "foundation.py check-inventory / check-contract with existing 8b35788 source revision",
+      "outcome": "passed",
+      "notes": "Both original generated outputs are current and unchanged; no pin rewritten."
+    },
+    {
+      "command": "python -m unittest discover -s tests -p test_foundation*.py -q",
+      "outcome": "passed",
+      "notes": "43 native foundation tests; no failures/errors/skips."
+    },
+    {
+      "command": "Two separate foundation.py resolve invocations",
+      "outcome": "passed",
+      "notes": "Byte-identical outputs with SHA-256 recorded above; no output committed."
+    },
+    {
+      "command": "Inverse patch in disposable copies; exact, later README edit, conflicting adapter controls",
+      "outcome": "passed",
+      "notes": "Exact original bytes recovered; later local prose preserved; conflicting CLAUDE edit refused without mutation; corpus unchanged in each successful recovery."
+    }
+  ],
+  "limits": [
+    "Native and local source checks do not establish hosted CI, release, deployment, live site, provider activation or human ratification.",
+    "The documentation resolver remains declared-inventory/advisory only; separate actual-source checks above do not upgrade its output semantics.",
+    "No nested corpus migration, catalog applicability/version upgrade, fleet rollout, dependency repin, specialist materializer or Identity regeneration occurs.",
+    "Historical continuity, accepted decision and source evidence facts retain their dates and original limitations; the current handoff is separately refreshed.",
+    "Canonical whole-repository holistic lint remains separate; existing root baseline and active79/110/118 obligations are not waived."
+  ],
+  "aether_nested_compatibility": {
+    "discovery": "18 governed nested sources preferred over root navigation",
+    "schema_ids_graph": "passed",
+    "nested_markdown_migration": "not-selected-not-qualified"
+  }
+}

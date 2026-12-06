@@ -1,5 +1,9 @@
 # Repository agent context
 
+Use the [documentation index](docs/README.md) for canonical source locations and
+the [documentation pilot](docs/foundation/DOCUMENTATION.md) for ownership,
+temporary-note retention and recovery. Keep this file the shared agent entry.
+
 Use the [current-work guide](docs/current-state-backlog.md) to locate the live
 issue roadmap and dated audit before selecting backlog work.
 
