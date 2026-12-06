@@ -1,5 +1,8 @@
 # Empathy
 
+Use the [documentation index](docs/README.md) to find the relevant canonical
+source, agent entry point or current handoff.
+
 🤝 A humane, reusable repository foundation for maintainers, contributors,
 users, automation, and AI agents.
 

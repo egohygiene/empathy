@@ -7,32 +7,32 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: "2026-11-15T02:18:33Z"
+  updated_at: "2026-12-06T16:42:26Z"
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
   purpose:
-    Reconcile the completed selected local-CI qualification with actual closed baseline ownership
-    and retain the remaining full-repository gates.
+    Qualify the existing proposed documentation location contract and one opt-in Empathy legacy-root
+    compatibility pilot, preserving current foundation and canonical source ownership.
   includes:
-    - PR155 is merged and140 is closed after four clean native consumer runs, including actual merged acbe9
-      source. Each passes three required checks:17 native fixture tests,one real Docker act job and whitespace;
-      four unsupported groups remain explicit.
-    - "Correct the prior qualification prose: bounded root-baseline109 is already closed. Its equipped native
-      acceptance and dated hosted20-skip environment are distinct from remaining full-repository debt under79/110
-      and parent118."
-    - No execution code, runtime pin, manifest, workflow, Docker trust setting or artifact selection changes.
-      The source-bound receipt still describes its actual f19 source; later native and holistic results
-      remain independent evidence.
+    - The real pinned Empathy pilot selects 27 regular documentation sources; native Aether validates 18 architecture
+      documents, IDs, metadata, links, dependencies and META without moving or rewriting the corpus.
+    - Additive index links, an authored inventory and optional regular CLAUDE import preserve existing instructions,
+      foundation 3.0/schema 1.2, generated projections and immutable specialist pins.
+    - Disposable inverse recovery restores original bytes, preserves later README prose and refuses conflicting
+      adapter edits without mutation; repeated foundation resolution is byte-identical.
   excludes: &id001
-    - Full holistic/security baseline remains failed;109 closed a bounded root outcome rather than all repository
-      debt.79/110 and roadmap118 retain their live acceptance.
-    - Only the selected local manifest on Linux AMD64 is qualified. Full provider/publication behavior,
-      ARM64/macOS/Windows and specialist-owner acceptance remain separate.
-    - Canonical holistic review on this exact factual-correction head is pending; dispatch feature-branch
-      with publish-snapshot=false and review introduced and warning-only diagnostics.
+    - Documentation profile 1.0.0-alpha.1 and ADR-0019 remain proposed/observe with approval null; no policy ratification,
+      provider activation, site publication or fleet adoption is inferred.
+    - Native/local source qualification is separate from hosted checks and live deployment. Empathy whole-repository
+      holistic/security debt and 79/110/118 obligations remain; no workflow dispatch or enforcement weakening
+      occurs.
+    - The advisory reference still consumes declared observations and does not authenticate public sources or
+      upgrade its output to native conformance. Actual file/native checks are recorded independently.
+    - Hygiene 42 portable consumer profiles are separate from this finite documentation inventory. Existing broader
+      adoption and future nested-path migrations remain bounded follow-ups.
   precedence:
     - user-and-runtime-instructions
     - scoped-repository-instructions
@@ -42,92 +42,96 @@ scope:
   canonical_sources:
     - AGENTS.md
     - ROADMAP.md
+    - https://github.com/egohygiene/hygiene/issues/64
+    - docs/README.md
+    - docs/foundation/DOCUMENTATION.md
+    - foundation/contracts/empathy.documentation-inventory.json
+    - foundation/catalog.json
+    - foundation/empathy.manifest.json
+    - docs/evidence/2026-12-06-documentation-pilot.json
     - docs/decisions/ADR-0001-foundation-ownership.md
-    - docs/integrations/LOCAL_CI.md
-    - docs/integrations/LOCAL_CI_NATIVE_20261115.md
-    - docs/integrations/data/local-ci-native-20261115.json
-    - integrations/realm/local-ci.source.json
-    - config/local-ci.json
-    - tools/local_ci.py
-    - .github/act/local-validation.yml
-    - https://github.com/egohygiene/empathy/issues/140
 work:
   objective:
-    Reconcile the completed selected local-CI qualification with actual closed baseline ownership
-    and retain the remaining full-repository gates.
+    Qualify the existing proposed documentation location contract and one opt-in Empathy legacy-root
+    compatibility pilot, preserving current foundation and canonical source ownership.
   success_conditions:
-    - The existing optional profile and source/configuration pins produce a reproducible selected plan and
-      actual native/act consumer result.
-    - The real Docker job, supported project defaults, host launcher boundary, credential isolation and
-      cleanup are evidenced without inventing broader coverage.
-    - Applicable foundation/holistic checks and actual limitations remain source-bound, with original broader
-      issues and historical evidence preserved.
+    - Policy/applicability, canonical versus navigation authority, generated ownership, retention and compatibility
+      remain explicit without duplicate source engines.
+    - The real opt-in consumer preserves canonical identities/metadata/links/currentpins and passes owner-native/schema/selected
+      navigation and recovery qualification.
+    - Publication/activation limits, remaining adoption ownership and independent review remain truthful; current
+      continuity is compact and source-bound.
   active_issue:
     provider: github
-    id: egohygiene/empathy#118
-    url: https://github.com/egohygiene/empathy/issues/118
+    id: egohygiene/hygiene#64
+    url: https://github.com/egohygiene/hygiene/issues/64
   next:
-    kind: issue
-    id: egohygiene/.github#24
+    kind: action
+    id: documentation-pilot-review
     description:
-      Continue owner-backed source/qualification from the organization execution queue; preserve
-      the completed local-CI140 result and the actual remaining79/110/118 debt. Signed-in community UI
-      and Project access remain separate capability gates.
-    readiness: blocked
+      Review and integrate this opt-in pilot after independent source review and actual required
+      server checks; retain original full-repository lint limitations and separate publication gates.
+    readiness: ready
     references:
-      - https://github.com/egohygiene/.github/issues/24
-      - https://github.com/egohygiene/.github/issues/51
+      - https://github.com/egohygiene/hygiene/issues/64
     depends_on: []
 state:
   base:
-    revision: acbe9c95a9120938ae0b6f9d1b9e4ea5c2928d34
+    revision: f86590fa101afcdbec8d56f337f91601a2ada905
     ref: refs/heads/main
-    verified_at: "2026-11-15T02:18:33Z"
+    verified_at: "2026-12-06T16:42:26Z"
   candidate:
-    branch: codex/local-ci-proof-reconciliation
+    branch: feat/documentation-pilot-64-20261206
     revision: null
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: "2026-11-15T02:18:33Z"
-    default_branch_revision: acbe9c95a9120938ae0b6f9d1b9e4ea5c2928d34
+    observed_at: "2026-12-06T16:42:26Z"
+    default_branch_revision: f86590fa101afcdbec8d56f337f91601a2ada905
     issue_state: open
     pull_request_state: not-applicable
     notes:
-      Main acbe9 includes merged155.140 and the earlier bounded109 are verified closed;118/79/110
-      remain open. Four selected native executions pass, including clean merged acbe9 source. This branch
-      corrects only dated ownership/qualification prose.
-  parallel_changes: []
+      Live main and open PRs checked at this clock; Hygiene64 remains open. This candidate is local source
+      for review, not a merged or published claim. Empathy 159 remains unrelated and untouched.
+  parallel_changes:
+    - provider: github
+      id: egohygiene/hygiene#42
+      url: https://github.com/egohygiene/hygiene/issues/42
+    - provider: github
+      id: egohygiene/empathy#159
+      url: https://github.com/egohygiene/empathy/pull/159
 review:
   status: partial
-  reviewed_at: "2026-11-15T02:18:33Z"
+  reviewed_at: "2026-12-06T16:42:26Z"
   reviewed_by: Codex
   evidence:
-    - command: Post-merge selected local CI on clean acbe9 source
+    - command:
+        Pinned Aether architecture/validate.py --require-complete-reference and actual Empathy source
+        checks
       outcome: passed
       notes:
-        Three required selections pass; four unsupported groups remain explicit; no credentials/socket
-        forwarding and cleanup complete.
-      observed_at: "2026-11-15T02:18:33Z"
-    - command: Exact133a4777 holistic43666052227 and warning review
-      outcome: limited
-      notes:
-        Full runner fails on existing baseline; no introduced gating findings in its four changed files.
-        New table advisory repaired; Mypy/Bandit/Secretlint/Lychee reviewed. Snapshot publisher skipped.
-      observed_at: "2026-11-15T02:18:33Z"
-    - command: Documentation/receipt formatting,JSON,continuity schema and native provider state readback
+        18 actual documents pass native metadata/schema/links/graph/META;27 selected regular sources and
+        exact links/IDs qualify independently from advisory assessment.
+      observed_at: "2026-12-06T16:42:26Z"
+    - command: Empathy foundation catalog/manifest/workspace/inventory/contract and test_foundation*.py
       outcome: passed
       notes:
-        Factual109 closure and current79/110/118 ownership verified directly; JSON and changed Markdown
-        formatting checked.
-      observed_at: "2026-11-15T02:18:33Z"
-    - command: Exact new factual-correction head canonical holistic review
+        Current 3.0/schema1.2 and original projections unchanged;43 native tests pass; two resolver outputs
+        byte-identical.
+      observed_at: "2026-12-06T16:42:26Z"
+    - command: Disposable exact inverse/later-edit/conflicting-adapter recovery
+      outcome: passed
+      notes:
+        Original source restored; later local prose preserved; conflict refused without write; canonical
+        corpus unchanged.
+      observed_at: "2026-12-06T16:42:26Z"
+    - command: Hosted required checks and whole-repository holistic review on candidate
       outcome: not-run
       notes:
-        Pending feature-branch dispatch with publication disabled; no earlier run relabelled as this
-        revision.
-      observed_at: "2026-11-15T02:18:33Z"
+        No manual dispatch performed. Normal PR checks remain separate; current clean checkout lacks initialized
+        specialist tooling. Existing broader lint debt is not waived.
+      observed_at: "2026-12-06T16:42:26Z"
   environment_limitations: *id001
 privacy:
   classification: public-repository
@@ -147,68 +151,50 @@ privacy:
 
 ## Purpose and precedence
 
-User/runtime and scoped repository instructions, live evidence and canonical sources outrank this operational checkpoint.
+User/runtime, scoped instructions, live evidence and canonical sources outrank this current operational checkpoint.
 
 ## Resume protocol
 
-Read AGENTS, the canonical sources below and verified live issue/PR state before selecting the next checkpoint.
+Read AGENTS, the canonical sources above and fresh issue/PR state. Retain independent policy, implementation, qualification and human disposition clocks.
 
 ## Current objective and success conditions
 
-Reconcile the completed selected local-CI qualification with actual closed baseline ownership and retain the remaining full-repository gates.
-
-- The existing optional profile and source/configuration pins produce a reproducible selected plan and actual native/act consumer result.
-- The real Docker job, supported project defaults, host launcher boundary, credential isolation and cleanup are evidenced without inventing broader coverage.
-- Applicable foundation/holistic checks and actual limitations remain source-bound, with original broader issues and historical evidence preserved.
+Qualify the existing proposed documentation location contract and one opt-in Empathy legacy-root compatibility pilot, preserving current foundation and canonical source ownership.
 
 ## State snapshot
 
-Observed default source `acbe9c95a9120938ae0b6f9d1b9e4ea5c2928d34`. Candidate `codex/local-ci-proof-reconciliation` is a review checkpoint; its containing revision remains null intentionally.
+Observed main `f86590fa101afcdbec8d56f337f91601a2ada905` at `2026-12-06T16:42:26Z`. This candidate is prepared for review; its containing revision and PR are intentionally null until they exist. Hygiene64 remains open in the observed state.
 
 ## Completed and material changes
 
-PR155 is merged and140 is closed after four clean native consumer runs, including actual merged acbe9 source. Each passes three required checks:17 native fixture tests,one real Docker act job and whitespace; four unsupported groups remain explicit.
-
-Correct the prior qualification prose: bounded root-baseline109 is already closed. Its equipped native acceptance and dated hosted20-skip environment are distinct from remaining full-repository debt under79/110 and parent118.
-
-No execution code, runtime pin, manifest, workflow, Docker trust setting or artifact selection changes. The source-bound receipt still describes its actual f19 source; later native and holistic results remain independent evidence.
+The proposed location policy composes exact existing Hygiene owners. Empathy selects supported legacy-root compatibility with additive question-index navigation, a finite authored inventory and an optional AGENTS import adapter. All 18 canonical sources, current foundation 3.0/schema 1.2, prior projections, accepted decisions and immutable specialist pins remain unchanged.
 
 ## Validation and review evidence
 
-`Post-merge selected local CI on clean acbe9 source` — passed: Three required selections pass; four unsupported groups remain explicit; no credentials/socket forwarding and cleanup complete.
+Native Aether 18-source validation, selected 27-source/schema checks, 43 Empathy foundation tests, repeat resolution and three actual disposable recovery controls pass. Hygiene's complete source gate passes 31 checks/400 tests with zero skips. Detailed source-bound receipts retain scope and limits; no private transcript or machine paths are copied here.
 
-`Exact133a4777 holistic43666052227 and warning review` — limited: Full runner fails on existing baseline; no introduced gating findings in its four changed files. New table advisory repaired; Mypy/Bandit/Secretlint/Lychee reviewed. Snapshot publisher skipped.
-
-`Documentation/receipt formatting,JSON,continuity schema and native provider state readback` — passed: Factual109 closure and current79/110/118 ownership verified directly; JSON and changed Markdown formatting checked.
-
-`Exact new factual-correction head canonical holistic review` — not-run: Pending feature-branch dispatch with publication disabled; no earlier run relabelled as this revision.
-
-ADR not required: qualifies existing optional Realm execution under Empathy ADR0001 without changing ownership, runtime/source selection, applicability or architectural authority. Roadmap impact: no strategic identity, state, horizon or priority change; broader baseline/deployment acceptance is unchanged.
+ADR-Ref: egohygiene/hygiene#ADR-0019 (reference and dated outcome; proposed/null approval). Empathy's existing ADR0001 owns the specialist composition boundary. No new architecture authority or parallel engine is introduced.
 
 ## Blockers, risks, unknowns, and deferred work
 
-Full holistic/security baseline remains failed;109 closed a bounded root outcome rather than all repository debt.79/110 and roadmap118 retain their live acceptance.
-
-Only the selected local manifest on Linux AMD64 is qualified. Full provider/publication behavior, ARM64/macOS/Windows and specialist-owner acceptance remain separate.
-
-Canonical holistic review on this exact factual-correction head is pending; dispatch feature-branch with publish-snapshot=false and review introduced and warning-only diagnostics.
+Source qualification supplies no ratification, hosted/live publication or fleet adoption. Whole-repository holistic/security debt remains separate under Empathy 79/110/118. No manual workflow dispatch, release or enforcement change occurs. The advisory resolver retains declared-inventory semantics despite separately acquired actual native proof.
 
 ## Next dependency-ready work
 
-Continue owner-backed source/qualification from the organization execution queue; preserve the completed local-CI140 result and the actual remaining79/110/118 debt. Signed-in community UI and Project access remain separate capability gates.
+Review and integrate this opt-in pilot after independent source review and actual required server checks; retain original full-repository lint limitations and separate publication gates.
 
 ## Parallel changes and reconciliation
 
-Preserve externally merged153/154 site/garden consumer source, old fixed publication frames, source pins and prior audit evidence. All original implementation files and user stashes remain unchanged. The source59 staging and109/110 broader qualification gates retain their owners.
+Hygiene 42 remains separate portable profile/lock work; reconcile its current handoff semantically after this source integrates. Empathy 159 and unrelated dependency/release queues remain untouched. Preserve historical source findings, continuity rollout and broader organization adoption ownership.
 
 ## Privacy and redaction
 
-Public-safe source facts and synthetic fixtures only. No credentials, private transcript, personal data or private filesystem topology.
+Public source facts and synthetic controls only. Exclude secrets, personal/private transcripts, protected inventories and private filesystem topology.
 
 ## Handoff update protocol
 
-After domain validation and before PR presentation, reconcile current source/live state, record exact outcomes and retain limitations. Source integration does not establish publication or policy acceptance.
+After domain validation and before PR presentation, reconcile live base/candidate state and shared continuity, preserve limitations, then verify pinned schema/formats and size.
 
 ## Compaction and supersession
 
-Git and linked work records retain history. This handoff replaces current operational prose while preserving canonical and historical records.
+Git, tracker links and dated receipts retain history. This compact handoff replaces prior operational prose without replacing canonical sources or retiming old evidence.
