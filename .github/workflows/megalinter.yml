@@ -41,7 +41,7 @@ jobs:
     steps:
       - name: Harden Runner
         # step-security/harden-runner v2.22.4; observe egress before enforcing.
-        uses: step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab
         with:
           egress-policy: audit
 
@@ -82,7 +82,7 @@ jobs:
       - name: Normalize repository-intelligence summary
         id: normalize
         if: always()
-        uses: egohygiene/relay/actions/normalize-repository-report@41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b # reviewed finalized-report parser
+        uses: egohygiene/relay/actions/normalize-repository-report@047bb9909d00a480815afc312ea07edb8848e365 # reviewed finalized-report parser
         with:
           producer: megalinter
           input: .reports/megalinter/mega-linter-report.json
@@ -135,7 +135,7 @@ jobs:
           (github.event_name != 'pull_request' ||
           github.event.pull_request.head.repo.full_name == github.repository)
         # github/codeql-action v4.39.3
-        uses: github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934
         with:
           sarif_file: .reports/megalinter/megalinter-report.sarif
           category: megalinter
@@ -169,7 +169,7 @@ jobs:
     steps:
       - name: Harden Runner
         # step-security/harden-runner v2.22.4; observe egress before enforcing.
-        uses: step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab
         with:
           egress-policy: audit
 

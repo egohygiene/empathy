@@ -50,7 +50,7 @@ jobs:
           python3 -m mypy --config-file egolint/.config/lint/python/.mypy.ini "${files[@]}"
           python3 -m bandit --quiet --configfile egolint/.config/lint/python/.bandit.yml "${files[@]}"
       - name: Set up Node.js for the canonical secret policy
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: "24"
           package-manager-cache: false
