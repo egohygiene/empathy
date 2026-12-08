@@ -1,5 +1,5 @@
 {
-  "commit": "11cc0a049d9aa3ee2ba60ee955d602acace0ffbf",
+  "commit": "0d55602a223144c89a8bdd9fdeb3d3d539f63149",
   "execution": {
     "message": "OpenSSF Scorecard produced valid SARIF output.",
     "state": "success"
@@ -18,21 +18,21 @@
     "total": 8
   },
   "freshness": {
-    "expires_at": "2026-12-15T17:17:42Z",
+    "expires_at": "2026-12-16T11:47:35Z",
     "stale_after_days": 8
   },
-  "generated_at": "2026-12-07T17:17:42Z",
+  "generated_at": "2026-12-08T11:47:35Z",
   "links": {
     "detail": "https://scorecard.dev/viewer/?uri=github.com/egohygiene/empathy",
     "security": "https://github.com/egohygiene/empathy/security/code-scanning",
-    "source": "https://github.com/egohygiene/empathy/commit/11cc0a049d9aa3ee2ba60ee955d602acace0ffbf",
-    "workflow": "https://github.com/egohygiene/empathy/actions/runs/47876421529"
+    "source": "https://github.com/egohygiene/empathy/commit/0d55602a223144c89a8bdd9fdeb3d3d539f63149",
+    "workflow": "https://github.com/egohygiene/empathy/actions/runs/48052837400"
   },
   "producer": "scorecard",
   "provenance": {
-    "event": "schedule",
+    "event": "push",
     "run_attempt": 1,
-    "run_id": "47876421529",
+    "run_id": "48052837400",
     "workflow": "OpenSSF Scorecard"
   },
   "repository": "egohygiene/empathy",
