@@ -1,36 +1,36 @@
 {
-  "commit": "f3bde06f7f54732fae2bb22c799149cad641ee74",
+  "commit": "0d55602a223144c89a8bdd9fdeb3d3d539f63149",
   "execution": {
     "message": "Canonical OSV JSON and SARIF outputs were validated.",
     "state": "success"
   },
   "findings": {
     "advisory": 435,
-    "blocking": 404,
+    "blocking": 408,
     "by_severity": {
       "critical": 38,
-      "high": 366,
+      "high": 370,
       "low": 104,
       "medium": 329,
       "unknown": 2
     },
     "state": "blocked",
-    "total": 839
+    "total": 843
   },
   "freshness": {
-    "expires_at": "2026-12-14T16:56:11Z",
+    "expires_at": "2026-12-16T11:47:04Z",
     "stale_after_days": 8
   },
-  "generated_at": "2026-12-06T16:56:11Z",
+  "generated_at": "2026-12-08T11:47:04Z",
   "links": {
-    "detail": "https://github.com/egohygiene/empathy/tree/f3bde06f7f54732fae2bb22c799149cad641ee74/.reports/osv",
+    "detail": "https://github.com/egohygiene/empathy/tree/0d55602a223144c89a8bdd9fdeb3d3d539f63149/.reports/osv",
     "security": "https://github.com/egohygiene/empathy/security/code-scanning",
-    "source": "https://github.com/egohygiene/empathy/commit/f3bde06f7f54732fae2bb22c799149cad641ee74",
-    "workflow": "https://github.com/egohygiene/empathy/actions/runs/47675962360"
+    "source": "https://github.com/egohygiene/empathy/commit/0d55602a223144c89a8bdd9fdeb3d3d539f63149",
+    "workflow": "https://github.com/egohygiene/empathy/actions/runs/48052837368"
   },
   "osv": {
     "discovery": {
-      "artifact_count": 49,
+      "artifact_count": 51,
       "artifacts": [
         ".reports/megalinter/syft/sbom.spdx.json",
         ".staging/.github/skills/drawio/scripts/package.json",
@@ -41,6 +41,8 @@
         ".staging/devenvironment/realm/pyproject.toml",
         ".staging/tools/emoji-precache/package-lock.json",
         ".staging/tools/emoji-precache/package.json",
+        "assets/identity/packages/metadata/package.json",
+        "assets/identity/packages/tokens/package.json",
         "egolint/.config/lint/python/pyproject.toml",
         "egolint/Cargo.lock",
         "egolint/package.json",
@@ -117,6 +119,8 @@
         ".staging/devenvironment/containers/services/api/pyproject.toml",
         ".staging/devenvironment/realm/pyproject.toml",
         ".staging/tools/emoji-precache/package.json",
+        "assets/identity/packages/metadata/package.json",
+        "assets/identity/packages/tokens/package.json",
         "egolint/.config/lint/python/pyproject.toml",
         "egolint/package.json",
         "egolint/pyproject.toml",
@@ -156,15 +160,15 @@
       ],
       "severity": {
         "critical": 38,
-        "high": 366,
+        "high": 370,
         "low": 104,
         "medium": 329,
-        "total": 839,
+        "total": 843,
         "unknown": 2
       },
-      "vulnerabilities": 839
+      "vulnerabilities": 843
     },
-    "scan_duration_seconds": 24,
+    "scan_duration_seconds": 29,
     "scanner": {
       "name": "osv-scanner",
       "version": "2.5.0"
@@ -180,7 +184,7 @@
   "provenance": {
     "event": "push",
     "run_attempt": 1,
-    "run_id": "47675962360",
+    "run_id": "48052837368",
     "workflow": "\ud83d\udd0d OSV Vulnerability Scan"
   },
   "repository": "egohygiene/empathy",

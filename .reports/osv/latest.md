@@ -1,25 +1,25 @@
 # OSV Vulnerability Scan
 
-- Generated: `2026-12-06T16-55-47Z`
+- Generated: `2026-12-08T11-46-35Z`
 - Repository: `egohygiene/empathy`
-- Commit: `f3bde06f7f54732fae2bb22c799149cad641ee74`
+- Commit: `0d55602a223144c89a8bdd9fdeb3d3d539f63149`
 - Severity gate: `high`
-- Duration: `24s`
+- Duration: `29s`
 
 ## Findings
 
 | Severity | Count |
 | --- | ---: |
 | Critical | 38 |
-| High | 366 |
+| High | 370 |
 | Medium | 329 |
 | Low | 104 |
 | Unknown | 2 |
-| **Total** | **839** |
+| **Total** | **843** |
 
 ## Discovery
 
-Discovered 49 artifact(s) across 7 ecosystem label(s).
+Discovered 51 artifact(s) across 7 ecosystem label(s).
 
 - `.reports/megalinter/syft/sbom.spdx.json`
 - `.staging/.github/skills/drawio/scripts/package.json`
@@ -30,6 +30,8 @@ Discovered 49 artifact(s) across 7 ecosystem label(s).
 - `.staging/devenvironment/realm/pyproject.toml`
 - `.staging/tools/emoji-precache/package-lock.json`
 - `.staging/tools/emoji-precache/package.json`
+- `assets/identity/packages/metadata/package.json`
+- `assets/identity/packages/tokens/package.json`
 - `egolint/.config/lint/python/pyproject.toml`
 - `egolint/Cargo.lock`
 - `egolint/package.json`
@@ -89,6 +91,8 @@ Discovered 49 artifact(s) across 7 ecosystem label(s).
 - `.staging/devenvironment/containers/services/api/pyproject.toml`
 - `.staging/devenvironment/realm/pyproject.toml`
 - `.staging/tools/emoji-precache/package.json`
+- `assets/identity/packages/metadata/package.json`
+- `assets/identity/packages/tokens/package.json`
 - `egolint/.config/lint/python/pyproject.toml`
 - `egolint/package.json`
 - `egolint/pyproject.toml`
@@ -129,8 +133,8 @@ Discovered 49 artifact(s) across 7 ecosystem label(s).
 ## OSV Scanner Report
 
 
-Total 217 packages affected by 839 known vulnerabilities (38 Critical, 366 High, 329 Medium, 104 Low, 2 Unknown) from 2 ecosystems.
-831 vulnerabilities can be fixed.
+Total 217 packages affected by 843 known vulnerabilities (38 Critical, 370 High, 329 Medium, 104 Low, 2 Unknown) from 2 ecosystems.
+835 vulnerabilities can be fixed.
 
 | OSV URL | CVSS | Ecosystem | Package | Version | Fixed Version | Source |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -573,8 +577,10 @@ Total 217 packages affected by 839 known vulnerabilities (38 Critical, 366 High,
 | https://osv.dev/GHSA-4vpr-x523-8j87 | 6.1 | npm | svgo | 3.3.4 | 3.3.5 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-w27v-7q3p-w38r | 8.2 | npm | svgo | 3.3.4 | 3.3.5 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-25mm-r35j-6hgm | 7.1 | npm | tar | 7.5.22 | 8.0.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-343g-5v7x-x325 | 7.1 | npm | tar | 7.5.22 | 8.0.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-3wwj-8j6r-q339 | 7.2 | npm | tar | 7.5.22 | 8.0.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-4pf9-5fpx-xmr6 | 7.2 | npm | tar | 7.5.22 | 8.0.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-5qxq-cgm8-6j7r | 7.1 | npm | tar | 7.5.22 | 8.0.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-6wwr-g865-f46r | 7.2 | npm | tar | 7.5.22 | 8.0.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-72fp-85cc-g945 | 7.1 | npm | tar | 7.5.22 | 8.0.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-7c32-79xj-j3jp | 7.1 | npm | tar | 7.5.22 | 8.0.2 | egolint/pnpm-lock.yaml |
@@ -861,8 +867,10 @@ Total 217 packages affected by 839 known vulnerabilities (38 Critical, 366 High,
 | https://osv.dev/GHSA-4vpr-x523-8j87 | 6.1 | npm | svgo | 3.3.4 | 3.3.5 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-w27v-7q3p-w38r | 8.2 | npm | svgo | 3.3.4 | 3.3.5 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-25mm-r35j-6hgm | 7.1 | npm | tar | 7.5.22 | 8.0.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-343g-5v7x-x325 | 7.1 | npm | tar | 7.5.22 | 8.0.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-3wwj-8j6r-q339 | 7.2 | npm | tar | 7.5.22 | 8.0.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-4pf9-5fpx-xmr6 | 7.2 | npm | tar | 7.5.22 | 8.0.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-5qxq-cgm8-6j7r | 7.1 | npm | tar | 7.5.22 | 8.0.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-6wwr-g865-f46r | 7.2 | npm | tar | 7.5.22 | 8.0.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-72fp-85cc-g945 | 7.1 | npm | tar | 7.5.22 | 8.0.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-7c32-79xj-j3jp | 7.1 | npm | tar | 7.5.22 | 8.0.2 | pnpm-lock.yaml |
