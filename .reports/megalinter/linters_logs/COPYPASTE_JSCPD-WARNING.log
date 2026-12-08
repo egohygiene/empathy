@@ -335,7 +335,7 @@ Clone found (yaml)
    .github/workflows/ossf-scorecard.yml [191:50 - 198:22]
 Clone found (yaml)
  - .github/workflows/mindgarden-pages.yml [52:49 - 57:87] (6 lines, 117 tokens)
-   .github/workflows/mindgarden-pages.yml [582:46 - 587:87]
+   .github/workflows/mindgarden-pages.yml [586:46 - 591:87]
 Clone found (yaml)
  - .github/workflows/mindgarden-pages.yml [74:1 - 84:9] (11 lines, 62 tokens)
    .github/workflows/repository-intelligence.yml [64:1 - 74:9]
@@ -346,23 +346,23 @@ Clone found (yaml)
  - .github/workflows/mindgarden-pages.yml [258:1 - 266:15] (9 lines, 50 tokens)
    .github/workflows/repository-intelligence.yml [106:1 - 114:15]
 Clone found (yaml)
- - .github/workflows/mindgarden-pages.yml [308:1 - 325:15] (18 lines, 133 tokens)
-   .github/workflows/mindgarden-pages.yml [333:1 - 350:15]
+ - .github/workflows/mindgarden-pages.yml [308:1 - 327:15] (20 lines, 146 tokens)
+   .github/workflows/mindgarden-pages.yml [335:1 - 354:15]
 Clone found (yaml)
- - .github/workflows/mindgarden-pages.yml [312:1 - 321:27] (10 lines, 77 tokens)
-   .github/workflows/repository-intelligence.yml [145:1 - 154:27]
+ - .github/workflows/mindgarden-pages.yml [314:1 - 323:27] (10 lines, 77 tokens)
+   .github/workflows/repository-intelligence.yml [147:1 - 156:27]
 Clone found (yaml)
- - .github/workflows/mindgarden-pages.yml [425:1 - 434:23] (10 lines, 202 tokens)
-   .github/workflows/mindgarden-pages.yml [438:1 - 447:23]
+ - .github/workflows/mindgarden-pages.yml [429:1 - 438:23] (10 lines, 202 tokens)
+   .github/workflows/mindgarden-pages.yml [442:1 - 451:23]
 Clone found (yaml)
- - .github/workflows/mindgarden-pages.yml [554:116 - 559:32] (6 lines, 56 tokens)
-   .github/workflows/repository-intelligence.yml [237:57 - 242:32]
+ - .github/workflows/mindgarden-pages.yml [558:116 - 563:32] (6 lines, 56 tokens)
+   .github/workflows/repository-intelligence.yml [239:57 - 244:32]
 Clone found (yaml)
- - .github/workflows/mindgarden-pages.yml [580:58 - 588:12] (9 lines, 195 tokens)
-   .github/workflows/mindgarden-pages.yml [609:77 - 617:12]
+ - .github/workflows/mindgarden-pages.yml [584:58 - 592:12] (9 lines, 195 tokens)
+   .github/workflows/mindgarden-pages.yml [613:77 - 621:12]
 Clone found (yaml)
- - .github/workflows/mindgarden-pages.yml [580:38 - 588:12] (9 lines, 202 tokens)
-   .github/workflows/mindgarden-pages.yml [686:68 - 694:12]
+ - .github/workflows/mindgarden-pages.yml [584:38 - 592:12] (9 lines, 202 tokens)
+   .github/workflows/mindgarden-pages.yml [690:68 - 698:12]
 Clone found (yaml)
  - .github/workflows/osv-scan.yml [335:1 - 344:22] (10 lines, 85 tokens)
    .github/workflows/osv-scan.yml [359:1 - 368:22]
@@ -387,6 +387,9 @@ Clone found (yaml)
 Clone found (yaml)
  - .github/workflows/reusable-flutter-build.yml [59:1 - 72:21] (14 lines, 114 tokens)
    .github/workflows/reusable-flutter-build.yml [156:1 - 169:21]
+Clone found (json)
+ - .identity/governance/provenance.json [9:83 - 21:7] (13 lines, 58 tokens)
+   assets/identity/packages/renderer/brand-kit.view-model.json [128:39 - 140:7]
 Clone found (json)
  - .identity/guidance/voice.json [8:49 - 20:4] (13 lines, 58 tokens)
    .identity/guidance/voice.json [110:98 - 122:4]
@@ -649,14 +652,8 @@ Clone found (markdown)
  - .staging/.github/agents/awesome/implementation-plan.agent.md:markdown [73:1 - 106:7] (34 lines, 431 tokens)
    .staging/.github/skills/update-implementation-plan/SKILL.md:markdown [69:1 - 102:7]
 Clone found (markdown)
- - .staging/.github/agents/awesome/implementation-plan.agent.md:markdown [75:25 - 95:4] (21 lines, 279 tokens)
-   .staging/.github/skills/create-implementation-plan/SKILL.md:markdown [99:25 - 119:4]
-Clone found (markdown)
  - .staging/.github/agents/awesome/implementation-plan.agent.md:markdown [91:105 - 100:4] (10 lines, 116 tokens)
    .staging/.github/agents/awesome/specification.agent.md:markdown [54:70 - 63:4]
-Clone found (markdown)
- - .staging/.github/agents/awesome/implementation-plan.agent.md:markdown [96:1 - 106:12] (11 lines, 102 tokens)
-   .staging/.github/skills/create-implementation-plan/SKILL.md:markdown [120:1 - 130:8]
 Clone found (markdown)
  - .staging/.github/agents/awesome/implementation-plan.agent.md:markdown [120:55 - 160:42] (41 lines, 421 tokens)
    .staging/.github/skills/create-implementation-plan/SKILL.md:markdown [144:41 - 184:42]
@@ -832,17 +829,14 @@ Clone found (markdown)
  - .staging/.github/agents/awesome/specification.agent.md:markdown [24:124 - 128:4] (105 lines, 250 tokens)
    .staging/.github/skills/update-specification/SKILL.md:markdown [22:119 - 127:4]
 Clone found (markdown)
+ - .staging/.github/agents/awesome/specification.agent.md:markdown [28:53 - 116:8] (89 lines, 103 tokens)
+   .staging/.github/skills/create-specification/SKILL.md:markdown [26:53 - 114:12]
+Clone found (markdown)
  - .staging/.github/agents/awesome/specification.agent.md:markdown [31:1 - 114:28] (84 lines, 1122 tokens)
    .staging/.github/skills/create-specification/SKILL.md:markdown [29:1 - 112:28]
 Clone found (markdown)
  - .staging/.github/agents/awesome/specification.agent.md:markdown [31:1 - 117:110] (87 lines, 1159 tokens)
    .staging/.github/skills/update-specification/SKILL.md:markdown [29:1 - 115:110]
-Clone found (markdown)
- - .staging/.github/agents/awesome/specification.agent.md:markdown [33:25 - 58:4] (26 lines, 281 tokens)
-   .staging/.github/skills/create-specification/SKILL.md:markdown [31:25 - 56:4]
-Clone found (markdown)
- - .staging/.github/agents/awesome/specification.agent.md:markdown [59:1 - 116:2] (58 lines, 795 tokens)
-   .staging/.github/skills/create-specification/SKILL.md:markdown [57:1 - 114:5]
 Clone found (markdown)
  - .staging/.github/agents/awesome/specification.agent.md:markdown [120:1 - 128:4] (9 lines, 77 tokens)
    .staging/.github/skills/create-specification/SKILL.md:markdown [118:1 - 127:4]
@@ -1491,12 +1485,6 @@ Clone found (markdown)
 Clone found (markdown)
  - .staging/.github/skills/create-implementation-plan/SKILL.md:markdown [124:22 - 184:42] (61 lines, 761 tokens)
    .staging/.github/skills/update-implementation-plan/SKILL.md:markdown [96:22 - 156:42]
-Clone found (markdown)
- - .staging/.github/skills/create-implementation-plan/SKILL.md:markdown [130:35 - 141:3] (12 lines, 179 tokens)
-   .staging/.github/skills/update-implementation-plan/SKILL.md:markdown [102:35 - 113:3]
-Clone found (markdown)
- - .staging/.github/skills/create-implementation-plan/SKILL.md:markdown [140:35 - 148:124] (9 lines, 156 tokens)
-   .staging/.github/skills/update-implementation-plan/SKILL.md:markdown [112:35 - 120:124]
 Clone found (markdown)
  - .staging/.github/skills/create-llms/SKILL.md:markdown [53:32 - 108:13] (56 lines, 562 tokens)
    .staging/.github/skills/update-llms/SKILL.md:markdown [47:42 - 96:13]
@@ -3703,6 +3691,9 @@ Clone found (markdown)
  - .staging/.opencode/commands/speckit.analyze.md:markdown [215:49 - 239:88] (25 lines, 195 tokens)
    .staging/.opencode/commands/speckit.taskstoissues.md:markdown [82:49 - 106:88]
 Clone found (markdown)
+ - .staging/.opencode/commands/speckit.analyze.md:markdown [226:8 - 241:2] (16 lines, 111 tokens)
+   .staging/.opencode/commands/speckit.checklist.md:markdown [359:8 - 372:88]
+Clone found (markdown)
  - .staging/.opencode/commands/speckit.clarify.md:markdown [44:25 - 53:11] (10 lines, 92 tokens)
    .staging/.opencode/commands/speckit.constitution.md:markdown [44:25 - 53:11]
 Clone found (markdown)
@@ -4065,6 +4056,63 @@ Clone found (markdown)
 Clone found (markdown)
  - DECISIONS.md:markdown [77:1 - 82:14] (6 lines, 51 tokens)
    DECISIONS.md:markdown [287:1 - 292:14]
+Clone found (css)
+ - assets/identity/docs/document.css [1:1 - 10:2] (10 lines, 167 tokens)
+   assets/identity/packages/tokens/tokens.css [1:1 - 10:2]
+Clone found (json)
+ - assets/identity/packages/guidance/README.md:json [12:76 - 24:13] (13 lines, 61 tokens)
+   assets/identity/packages/guidance/README.md:json [75:8 - 87:13]
+Clone found (json)
+ - assets/identity/packages/guidance/README.md:json [12:76 - 24:7] (13 lines, 58 tokens)
+   assets/identity/packages/guidance/voice-and-usage.json [229:100 - 241:7]
+Clone found (json)
+ - assets/identity/packages/guidance/README.md:json [30:21 - 43:17] (14 lines, 65 tokens)
+   assets/identity/packages/guidance/README.md:json [58:17 - 71:17]
+Clone found (json)
+ - assets/identity/packages/guidance/README.md:json [32:1 - 43:11] (12 lines, 57 tokens)
+   assets/identity/packages/renderer/brand-kit.view-model.json [254:1 - 265:11]
+Clone found (json)
+ - assets/identity/packages/guidance/README.md:json [75:1 - 87:7] (13 lines, 60 tokens)
+   assets/identity/packages/guidance/voice-and-usage.json [208:1 - 220:7]
+Clone found (json)
+ - assets/identity/packages/guidance/README.md:json [105:6 - 117:5] (13 lines, 58 tokens)
+   assets/identity/packages/guidance/README.md:json [126:98 - 138:5]
+Clone found (json)
+ - assets/identity/packages/guidance/README.md:json [177:41 - 189:7] (13 lines, 58 tokens)
+   assets/identity/packages/guidance/voice-and-usage.json [54:49 - 66:7]
+Clone found (json)
+ - assets/identity/packages/guidance/README.md:json [236:1 - 247:11] (12 lines, 57 tokens)
+   assets/identity/packages/renderer/brand-kit.view-model.json [304:1 - 315:11]
+Clone found (json)
+ - assets/identity/packages/guidance/voice-and-usage.json [115:78 - 127:15] (13 lines, 61 tokens)
+   assets/identity/packages/guidance/voice-and-usage.json [178:10 - 190:15]
+Clone found (json)
+ - assets/identity/packages/guidance/voice-and-usage.json [133:23 - 146:19] (14 lines, 65 tokens)
+   assets/identity/packages/guidance/voice-and-usage.json [161:19 - 174:19]
+Clone found (json)
+ - assets/identity/packages/guidance/voice-and-usage.json [135:1 - 146:19] (12 lines, 60 tokens)
+   assets/identity/packages/renderer/brand-kit.view-model.json [161:1 - 172:19]
+Clone found (json)
+ - assets/identity/packages/renderer/brand-kit.view-model.json [18:37 - 30:25] (13 lines, 52 tokens)
+   assets/identity/packages/renderer/brand-kit.view-model.json [34:36 - 46:25]
+Clone found (json)
+ - assets/identity/packages/renderer/brand-kit.view-model.json [160:82 - 172:19] (13 lines, 61 tokens)
+   assets/identity/packages/renderer/brand-kit.view-model.json [223:14 - 235:19]
+Clone found (json)
+ - assets/identity/packages/renderer/brand-kit.view-model.json [178:27 - 191:23] (14 lines, 65 tokens)
+   assets/identity/packages/renderer/brand-kit.view-model.json [206:23 - 219:23]
+Clone found (json)
+ - assets/identity/packages/renderer/brand-kit.view-model.json [253:12 - 265:11] (13 lines, 58 tokens)
+   assets/identity/packages/renderer/brand-kit.view-model.json [274:104 - 286:11]
+Clone found (json)
+ - assets/identity/packages/tokens/tokens.json [17:35 - 33:5] (17 lines, 57 tokens)
+   assets/identity/packages/tokens/tokens.json [38:129 - 54:5]
+Clone found (json)
+ - assets/identity/packages/tokens/tokens.json [54:13 - 67:11] (14 lines, 64 tokens)
+   assets/identity/packages/tokens/tokens.json [73:11 - 86:11]
+Clone found (json)
+ - assets/identity/packages/tokens/tokens.json [95:16 - 106:20] (12 lines, 56 tokens)
+   assets/identity/packages/tokens/tokens.json [109:17 - 120:20]
 Clone found (latex)
  - beacon/.staging/latex/Academic Articles/arsclassica-article/article_4.tex [6:16 - 19:3] (14 lines, 196 tokens)
    beacon/.staging/latex/Academic Articles/arsclassica-article/structure.tex [5:12 - 18:3]
@@ -8270,7 +8318,7 @@ Clone found (python)
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ apex         │ 65             │ 30529       │ 402696       │ 426          │ 10526 (34.48%)   │ 143080 (35.53%)   │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ bash         │ 239            │ 16410       │ 108075       │ 65           │ 2717 (16.56%)    │ 11703 (10.83%)    │
+│ bash         │ 240            │ 16414       │ 108136       │ 65           │ 2717 (16.55%)    │ 11703 (10.82%)    │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ batch        │ 3              │ 144         │ 1753         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
@@ -8284,7 +8332,7 @@ Clone found (python)
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ csharp       │ 56             │ 5645        │ 43793        │ 24           │ 237 (4.20%)      │ 2034 (4.64%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ css          │ 30             │ 2355        │ 19666        │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ css          │ 32             │ 2385        │ 20111        │ 1            │ 10 (0.42%)       │ 167 (0.83%)       │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ csv          │ 4              │ 1038        │ 94032        │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
@@ -8320,9 +8368,9 @@ Clone found (python)
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ java         │ 34             │ 3947        │ 32325        │ 12           │ 111 (2.81%)      │ 843 (2.61%)       │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ javascript   │ 70             │ 10434       │ 63809        │ 72           │ 777 (7.45%)      │ 6241 (9.78%)      │
+│ javascript   │ 71             │ 10487       │ 63946        │ 72           │ 777 (7.41%)      │ 6241 (9.76%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ json         │ 274            │ 55460       │ 243466       │ 91           │ 1672 (3.01%)     │ 7229 (2.97%)      │
+│ json         │ 287            │ 57553       │ 253201       │ 110          │ 1923 (3.34%)     │ 8360 (3.30%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ jsx          │ 33             │ 2381        │ 18202        │ 12           │ 104 (4.37%)      │ 720 (3.96%)       │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
@@ -8336,9 +8384,9 @@ Clone found (python)
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ makefile     │ 6              │ 340         │ 2930         │ 1            │ 6 (1.76%)        │ 71 (2.42%)        │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ markdown     │ 1742           │ 332768      │ 3984358      │ 527          │ 9806 (2.95%)     │ 98647 (2.48%)     │
+│ markdown     │ 1744           │ 332930      │ 3987180      │ 523          │ 9774 (2.94%)     │ 97069 (2.43%)     │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ markup       │ 98             │ 10536       │ 115689       │ 55           │ 1111 (10.54%)    │ 7828 (6.77%)      │
+│ markup       │ 99             │ 10543       │ 115791       │ 55           │ 1111 (10.54%)    │ 7828 (6.76%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ mermaid      │ 13             │ 656         │ 6074         │ 14           │ 149 (22.71%)     │ 1159 (19.08%)     │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
@@ -8394,12 +8442,12 @@ Clone found (python)
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ vue          │ 3              │ 32          │ 392          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ yaml         │ 555            │ 43203       │ 330226       │ 470          │ 10118 (23.42%)   │ 111175 (33.67%)   │
+│ yaml         │ 555            │ 43071       │ 328988       │ 470          │ 10120 (23.50%)   │ 111188 (33.80%)   │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ Total:       │ 4700           │ 673528      │ 7307968      │ 2753         │ 53553 (7.95%)    │ 630635 (8.63%)    │
+│ Total:       │ 4720           │ 675745      │ 7320032      │ 2769         │ 53784 (7.96%)    │ 630368 (8.61%)    │
 └──────────────┴────────────────┴─────────────┴──────────────┴──────────────┴──────────────────┴───────────────────┘
-Found 2753 clones.
+Found 2769 clones.
 HTML report saved to .reports/megalinter/copy-paste/jscpd-report.html
 ERROR: jscpd found too many duplicates (8.0%) over threshold (3.0%)
-time: 6.98s
+time: 16.24s
 

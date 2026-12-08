@@ -5,6 +5,15 @@ See documentation on https://megalinter.io/10.2.0/descriptors/css_stylelint/
 ❌ [ERROR] for workspace /github/workspace
 Linter raw log:
 
+assets/identity/docs/document.css
+   9:38  ✖  Expected "Inter" to be "inter"      value-keyword-case
+  13:1   ✖  Expected empty line before rule     rule-empty-line-before
+  20:1   ✖  Expected empty line before at-rule  at-rule-empty-line-before
+  20:21  ✖  Too many declarations, maximum 1    declaration-block-single-line-max-declarations
+
+assets/identity/packages/tokens/tokens.css
+  9:38  ✖  Expected "Inter" to be "inter"  value-keyword-case
+
 beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/documentation/web/doc.css
     5:12  ✖  Expected "#555555" to be "#555"                           color-hex-length
     7:25  ✖  Missing generic font family                               font-family-no-missing-generic-family-keyword
@@ -365,7 +374,7 @@ notebooks/jupyter/themes/@jupyterlab/theme-light-extension/index.css
   108:23  ✖  Expected "0.83333" to be "0.8333"  number-max-precision
   147:28  ✖  Expected "0.83333" to be "0.8333"  number-max-precision
 
-✖ 330 problems (330 errors, 0 warnings)
-  151 errors potentially fixable with the "--fix" option.
+✖ 335 problems (335 errors, 0 warnings)
+  155 errors potentially fixable with the "--fix" option.
 
 

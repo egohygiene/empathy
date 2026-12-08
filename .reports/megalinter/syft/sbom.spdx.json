@@ -3,14 +3,14 @@
  "dataLicense": "CC0-1.0",
  "SPDXID": "SPDXRef-DOCUMENT",
  "name": "egohygiene",
- "documentNamespace": "https://anchore.com/syft/dir/egohygiene-e5e891fd-db21-4f10-adb5-1012626b60ff",
+ "documentNamespace": "https://anchore.com/syft/dir/egohygiene-e9de956a-ef83-4f13-8a85-3ca419b516ba",
  "creationInfo": {
   "licenseListVersion": "3.29",
   "creators": [
    "Organization: Anchore, Inc",
    "Tool: syft-1.55.0"
   ],
-  "created": "2026-12-06T16:59:54Z"
+  "created": "2026-12-08T11:51:12Z"
  },
  "packages": [
   {
@@ -214864,8 +214864,8 @@
   },
   {
    "name": "egohygiene/relay/actions/repository-intelligence",
-   "SPDXID": "SPDXRef-Package-github-action-egohygiene-relay-actions-repository-intelligence-ae57d8735a99a419",
-   "versionInfo": "5de708368b42601e140c58f4ab8f305fe2dc5c82",
+   "SPDXID": "SPDXRef-Package-github-action-egohygiene-relay-actions-repository-intelligence-de21dd87f842c21b",
+   "versionInfo": "ae37eb55d30e26a6df590efc39a8edcfe579825a",
    "supplier": "Organization: egohygiene",
    "originator": "Organization: egohygiene",
    "downloadLocation": "NOASSERTION",
@@ -214878,44 +214878,44 @@
     {
      "referenceCategory": "SECURITY",
      "referenceType": "cpe23Type",
-     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:5de708368b42601e140c58f4ab8f305fe2dc5c82:*:*:*:*:*:*:*"
+     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
     },
     {
      "referenceCategory": "SECURITY",
      "referenceType": "cpe23Type",
-     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:5de708368b42601e140c58f4ab8f305fe2dc5c82:*:*:*:*:*:*:*"
+     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
     },
     {
      "referenceCategory": "SECURITY",
      "referenceType": "cpe23Type",
-     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:5de708368b42601e140c58f4ab8f305fe2dc5c82:*:*:*:*:*:*:*"
+     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
     },
     {
      "referenceCategory": "SECURITY",
      "referenceType": "cpe23Type",
-     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:5de708368b42601e140c58f4ab8f305fe2dc5c82:*:*:*:*:*:*:*"
+     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
     },
     {
      "referenceCategory": "SECURITY",
      "referenceType": "cpe23Type",
-     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository-intelligence:5de708368b42601e140c58f4ab8f305fe2dc5c82:*:*:*:*:*:*:*"
+     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository-intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
     },
     {
      "referenceCategory": "SECURITY",
      "referenceType": "cpe23Type",
-     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository_intelligence:5de708368b42601e140c58f4ab8f305fe2dc5c82:*:*:*:*:*:*:*"
+     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository_intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
     },
     {
      "referenceCategory": "PACKAGE-MANAGER",
      "referenceType": "purl",
-     "referenceLocator": "pkg:github/egohygiene/relay@5de708368b42601e140c58f4ab8f305fe2dc5c82#actions/repository-intelligence"
+     "referenceLocator": "pkg:github/egohygiene/relay@ae37eb55d30e26a6df590efc39a8edcfe579825a#actions/repository-intelligence"
     }
    ]
   },
   {
    "name": "egohygiene/relay/actions/repository-intelligence",
-   "SPDXID": "SPDXRef-Package-github-action-egohygiene-relay-actions-repository-intelligence-e6da10b126e72549",
-   "versionInfo": "5de708368b42601e140c58f4ab8f305fe2dc5c82",
+   "SPDXID": "SPDXRef-Package-github-action-egohygiene-relay-actions-repository-intelligence-b753c7092b52906e",
+   "versionInfo": "ae37eb55d30e26a6df590efc39a8edcfe579825a",
    "supplier": "Organization: egohygiene",
    "originator": "Organization: egohygiene",
    "downloadLocation": "NOASSERTION",
@@ -214928,37 +214928,37 @@
     {
      "referenceCategory": "SECURITY",
      "referenceType": "cpe23Type",
-     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:5de708368b42601e140c58f4ab8f305fe2dc5c82:*:*:*:*:*:*:*"
+     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
     },
     {
      "referenceCategory": "SECURITY",
      "referenceType": "cpe23Type",
-     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:5de708368b42601e140c58f4ab8f305fe2dc5c82:*:*:*:*:*:*:*"
+     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
     },
     {
      "referenceCategory": "SECURITY",
      "referenceType": "cpe23Type",
-     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:5de708368b42601e140c58f4ab8f305fe2dc5c82:*:*:*:*:*:*:*"
+     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
     },
     {
      "referenceCategory": "SECURITY",
      "referenceType": "cpe23Type",
-     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:5de708368b42601e140c58f4ab8f305fe2dc5c82:*:*:*:*:*:*:*"
+     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
     },
     {
      "referenceCategory": "SECURITY",
      "referenceType": "cpe23Type",
-     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository-intelligence:5de708368b42601e140c58f4ab8f305fe2dc5c82:*:*:*:*:*:*:*"
+     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository-intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
     },
     {
      "referenceCategory": "SECURITY",
      "referenceType": "cpe23Type",
-     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository_intelligence:5de708368b42601e140c58f4ab8f305fe2dc5c82:*:*:*:*:*:*:*"
+     "referenceLocator": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository_intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
     },
     {
      "referenceCategory": "PACKAGE-MANAGER",
      "referenceType": "purl",
-     "referenceLocator": "pkg:github/egohygiene/relay@5de708368b42601e140c58f4ab8f305fe2dc5c82#actions/repository-intelligence"
+     "referenceLocator": "pkg:github/egohygiene/relay@ae37eb55d30e26a6df590efc39a8edcfe579825a#actions/repository-intelligence"
     }
    ]
   },
@@ -463686,7 +463686,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "de6f08fd7890d2862b0499e12c80384e987d694097e50b40c9bb6f6297f36d5d"
+     "checksumValue": "0f082a3bf606c0f283aa2fa56feaca3c3921bcbbe96401da35d79282e40e09d7"
     }
    ],
    "licenseConcluded": "NOASSERTION",
@@ -463794,7 +463794,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "a6eea76634f9ccdd40f4d6a7a5b1b4764af6c4d5afbe1be6873a6e354dd1ca1b"
+     "checksumValue": "db91e6550309a76dd185bba3fbc81ca9f3ecfc3ce45afcc48c6e4e5a8ba4838d"
     }
    ],
    "licenseConcluded": "NOASSERTION",
@@ -673377,12 +673377,6 @@
    "comment": "evident-by: indicates the package's existence is evident by the given file"
   },
   {
-   "spdxElementId": "SPDXRef-Package-github-action-egohygiene-relay-actions-repository-intelligence-ae57d8735a99a419",
-   "relatedSpdxElement": "SPDXRef-File-.github-workflows-mindgarden-pages.yml-8c89efc4702a5fab",
-   "relationshipType": "OTHER",
-   "comment": "evident-by: indicates the package's existence is evident by the given file"
-  },
-  {
    "spdxElementId": "SPDXRef-Package-npm--peculiar-asn1-x509-ae58432f79245378",
    "relatedSpdxElement": "SPDXRef-File-pnpm-lock.yaml-c895fb8e872e275f",
    "relationshipType": "OTHER",
@@ -675053,6 +675047,12 @@
   {
    "spdxElementId": "SPDXRef-Package-npm--inquirer-external-editor-b74f0afc4be21ab7",
    "relatedSpdxElement": "SPDXRef-File-pnpm-lock.yaml-c895fb8e872e275f",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-github-action-egohygiene-relay-actions-repository-intelligence-b753c7092b52906e",
+   "relatedSpdxElement": "SPDXRef-File-...workflows-repository-intelligence.yml-ff6bf8d1270a8b38",
    "relationshipType": "OTHER",
    "comment": "evident-by: indicates the package's existence is evident by the given file"
   },
@@ -683373,6 +683373,12 @@
    "comment": "evident-by: indicates the package's existence is evident by the given file"
   },
   {
+   "spdxElementId": "SPDXRef-Package-github-action-egohygiene-relay-actions-repository-intelligence-de21dd87f842c21b",
+   "relatedSpdxElement": "SPDXRef-File-.github-workflows-mindgarden-pages.yml-8c89efc4702a5fab",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
    "spdxElementId": "SPDXRef-Package-python-jupyterlab-pygments-de28833424c1ab08",
    "relatedSpdxElement": "SPDXRef-File-egolint-uv.lock-da7b66ee987f89bd",
    "relationshipType": "OTHER",
@@ -684983,12 +684989,6 @@
   {
    "spdxElementId": "SPDXRef-Package-python-targ-e6d69c22fa98ffb4",
    "relatedSpdxElement": "SPDXRef-File-...containers-services-api-poetry.lock-f8867f28aa133427",
-   "relationshipType": "OTHER",
-   "comment": "evident-by: indicates the package's existence is evident by the given file"
-  },
-  {
-   "spdxElementId": "SPDXRef-Package-github-action-egohygiene-relay-actions-repository-intelligence-e6da10b126e72549",
-   "relatedSpdxElement": "SPDXRef-File-...workflows-repository-intelligence.yml-ff6bf8d1270a8b38",
    "relationshipType": "OTHER",
    "comment": "evident-by: indicates the package's existence is evident by the given file"
   },
@@ -709569,12 +709569,12 @@
   },
   {
    "spdxElementId": "SPDXRef-DocumentRoot-Directory-egohygiene",
-   "relatedSpdxElement": "SPDXRef-Package-github-action-egohygiene-relay-actions-repository-intelligence-ae57d8735a99a419",
+   "relatedSpdxElement": "SPDXRef-Package-github-action-egohygiene-relay-actions-repository-intelligence-de21dd87f842c21b",
    "relationshipType": "CONTAINS"
   },
   {
    "spdxElementId": "SPDXRef-DocumentRoot-Directory-egohygiene",
-   "relatedSpdxElement": "SPDXRef-Package-github-action-egohygiene-relay-actions-repository-intelligence-e6da10b126e72549",
+   "relatedSpdxElement": "SPDXRef-Package-github-action-egohygiene-relay-actions-repository-intelligence-b753c7092b52906e",
    "relationshipType": "CONTAINS"
   },
   {

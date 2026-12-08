@@ -7,11 +7,17 @@ Linter raw log:
 Checking formatting...
 [warn] .devcontainer/devcontainer.json
 [warn] .vscode/cspell.json
+[warn] assets/identity/.identity-manifest.json
+[warn] assets/identity/packages/guidance/voice-and-usage.json
+[warn] assets/identity/packages/renderer/brand-kit.view-model.json
+[warn] assets/identity/packages/tokens/tailwind.theme.json
+[warn] assets/identity/packages/tokens/tokens.json
 [warn] beacon/contracts/template-manifest.schema.json
+[warn] docs/identity/browser-pack-verification.json
 [warn] docs/security/data/attribution-2026-11-13.json
 [warn] docs/security/data/dependency-qualification-2026-11-13.json
 [warn] holon/packs/react-vite/template/apps/storefront/tsconfig.json
 [warn] holon/packs/react-vite/template/test-results/.last-run.json
 [warn] schemas/staging-removal-receipts.v1.schema.json
-[warn] Code style issues found in 8 files. Run Prettier with --write to fix.
+[warn] Code style issues found in 14 files. Run Prettier with --write to fix.
 

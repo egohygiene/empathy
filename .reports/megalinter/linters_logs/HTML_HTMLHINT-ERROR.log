@@ -7,6 +7,12 @@ Linter raw log:
 
    Config loaded: egolint/.config/lint/html/htmlhint.json
 
+   assets/identity/packages/metadata/open-graph.html
+      L2 |<meta property="og:title" content="Empathy" />
+          ^ Doctype must be declared before any non-comment content. (doctype-first)
+
+   Config loaded: egolint/.config/lint/html/htmlhint.json
+
    beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/documentation/web/examples/trackchanges_source.html
       L1 |<?xml version="1.0"?>
           ^ Special characters must be escaped : [ < ]. (spec-char-escape)
@@ -771,5 +777,5 @@ Linter raw log:
 
    Config loaded: egolint/.config/lint/html/htmlhint.json
 
-Scanned 16 files, found 356 errors in 11 files (75 ms)
+Scanned 17 files, found 357 errors in 12 files (176 ms)
 

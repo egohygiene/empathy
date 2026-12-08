@@ -5,6 +5,7 @@ See documentation on https://megalinter.io/10.2.0/descriptors/typescript_prettie
 ❌ [ERROR] for workspace /github/workspace
 Linter raw log:
 Checking formatting...
+[warn] assets/identity/packages/tokens/tokens.d.ts
 [warn] holon/packs/react-vite/template/.storybook/main.ts
 [warn] holon/packs/react-vite/template/.storybook/manager.ts
 [warn] holon/packs/react-vite/template/.storybook/preview.ts
@@ -86,5 +87,5 @@ Checking formatting...
 [warn] holon/packs/react-vite/template/vitest.smoke.config.ts
 [warn] holon/packs/react-vite/template/vitest.unit.config.ts
 [warn] holon/packs/react-vite/template/vitest.workspace.ts
-[warn] Code style issues found in 81 files. Run Prettier with --write to fix.
+[warn] Code style issues found in 82 files. Run Prettier with --write to fix.
 
