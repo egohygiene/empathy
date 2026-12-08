@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:d42ace6d-40b5-47c8-9888-2a2e85b1942d",
+  "serialNumber": "urn:uuid:7612b489-3993-42f6-bd1a-310d0eadd326",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-08T11:51:13Z",
+    "timestamp": "2026-12-08T12:01:36Z",
     "tools": {
       "components": [
         {
@@ -225836,15 +225836,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/egohygiene/relay@ae37eb55d30e26a6df590efc39a8edcfe579825a?package-id=de21dd87f842c21b#actions/repository-intelligence",
+      "bom-ref": "pkg:github/egohygiene/relay@652711b0eae7f01dffad6ddc12df67bab6cd93c6?package-id=3ac6fbb42d17e9b1#actions/repository-intelligence",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "egohygiene/relay/actions/repository-intelligence",
-      "version": "ae37eb55d30e26a6df590efc39a8edcfe579825a",
-      "cpe": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/egohygiene/relay@ae37eb55d30e26a6df590efc39a8edcfe579825a#actions/repository-intelligence",
+      "version": "652711b0eae7f01dffad6ddc12df67bab6cd93c6",
+      "cpe": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:652711b0eae7f01dffad6ddc12df67bab6cd93c6:*:*:*:*:*:*:*",
+      "purl": "pkg:github/egohygiene/relay@652711b0eae7f01dffad6ddc12df67bab6cd93c6#actions/repository-intelligence",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -225860,23 +225860,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:652711b0eae7f01dffad6ddc12df67bab6cd93c6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:652711b0eae7f01dffad6ddc12df67bab6cd93c6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:652711b0eae7f01dffad6ddc12df67bab6cd93c6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository-intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository-intelligence:652711b0eae7f01dffad6ddc12df67bab6cd93c6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository_intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository_intelligence:652711b0eae7f01dffad6ddc12df67bab6cd93c6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -225885,15 +225885,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/egohygiene/relay@ae37eb55d30e26a6df590efc39a8edcfe579825a?package-id=b753c7092b52906e#actions/repository-intelligence",
+      "bom-ref": "pkg:github/egohygiene/relay@652711b0eae7f01dffad6ddc12df67bab6cd93c6?package-id=3364d6d629f6fa94#actions/repository-intelligence",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "egohygiene/relay/actions/repository-intelligence",
-      "version": "ae37eb55d30e26a6df590efc39a8edcfe579825a",
-      "cpe": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/egohygiene/relay@ae37eb55d30e26a6df590efc39a8edcfe579825a#actions/repository-intelligence",
+      "version": "652711b0eae7f01dffad6ddc12df67bab6cd93c6",
+      "cpe": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:652711b0eae7f01dffad6ddc12df67bab6cd93c6:*:*:*:*:*:*:*",
+      "purl": "pkg:github/egohygiene/relay@652711b0eae7f01dffad6ddc12df67bab6cd93c6#actions/repository-intelligence",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -225909,23 +225909,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository-intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:652711b0eae7f01dffad6ddc12df67bab6cd93c6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository-intelligence:652711b0eae7f01dffad6ddc12df67bab6cd93c6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository_intelligence:egohygiene\\/relay\\/actions\\/repository_intelligence:652711b0eae7f01dffad6ddc12df67bab6cd93c6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository-intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository-intelligence:652711b0eae7f01dffad6ddc12df67bab6cd93c6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository_intelligence:ae37eb55d30e26a6df590efc39a8edcfe579825a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/repository:egohygiene\\/relay\\/actions\\/repository_intelligence:652711b0eae7f01dffad6ddc12df67bab6cd93c6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -487575,7 +487575,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0f082a3bf606c0f283aa2fa56feaca3c3921bcbbe96401da35d79282e40e09d7"
+          "content": "659b06a9041cf3f52abf403f114724e4b6b1626b456bc0a4953b15e9c5edc043"
         }
       ]
     },
@@ -487641,7 +487641,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "db91e6550309a76dd185bba3fbc81ca9f3ecfc3ce45afcc48c6e4e5a8ba4838d"
+          "content": "ba1dac5da4f0fb7b4cfd36a6936a799fac824ea4e37658fa92ead5e786e89296"
         }
       ]
     },

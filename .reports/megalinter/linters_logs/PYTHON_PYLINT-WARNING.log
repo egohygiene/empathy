@@ -283,7 +283,7 @@ tests/test_repository_intelligence_scorecard_caller.py:23:0: E0401: Unable to im
 tests/test_repository_intelligence_workflows.py:30:0: E0401: Unable to import 'yaml' (import-error)
 tests/test_repository_intelligence_workflows.py:115:4: R0911: Too many return statements (7/6) (too-many-return-statements)
 tests/test_repository_intelligence_workflows.py:145:0: R0913: Too many arguments (8/7) (too-many-arguments)
-tests/test_repository_intelligence_workflows.py:474:4: R0914: Too many local variables (23/20) (too-many-locals)
+tests/test_repository_intelligence_workflows.py:494:4: R0914: Too many local variables (23/20) (too-many-locals)
 ************* Module test_staging_diff_gate
 tests/test_staging_diff_gate.py:22:0: E0401: Unable to import 'yaml' (import-error)
 tests/test_staging_diff_gate.py:38:25: R1732: Consider using 'with' for resource-allocating operations (consider-using-with)

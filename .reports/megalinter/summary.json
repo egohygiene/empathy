@@ -1,37 +1,37 @@
 {
-  "commit": "0d55602a223144c89a8bdd9fdeb3d3d539f63149",
+  "commit": "91cc65565c0d0e41a7cdee163f3026824ce3a0bd",
   "execution": {
     "message": "MegaLinter returned a failing runner status.",
     "state": "failure"
   },
   "findings": {
     "advisory": 8,
-    "blocking": 24,
+    "blocking": 23,
     "by_severity": {},
     "state": "blocked",
-    "total": 32
+    "total": 31
   },
   "freshness": {
-    "expires_at": "2026-12-16T11:54:04Z",
+    "expires_at": "2026-12-16T12:03:00Z",
     "stale_after_days": 8
   },
-  "generated_at": "2026-12-08T11:54:04Z",
+  "generated_at": "2026-12-08T12:03:00Z",
   "links": {
-    "detail": "https://github.com/egohygiene/empathy/tree/0d55602a223144c89a8bdd9fdeb3d3d539f63149/.reports/megalinter",
+    "detail": "https://github.com/egohygiene/empathy/tree/91cc65565c0d0e41a7cdee163f3026824ce3a0bd/.reports/megalinter",
     "security": "https://github.com/egohygiene/empathy/security/code-scanning",
-    "source": "https://github.com/egohygiene/empathy/commit/0d55602a223144c89a8bdd9fdeb3d3d539f63149",
-    "workflow": "https://github.com/egohygiene/empathy/actions/runs/48052837478"
+    "source": "https://github.com/egohygiene/empathy/commit/91cc65565c0d0e41a7cdee163f3026824ce3a0bd",
+    "workflow": "https://github.com/egohygiene/empathy/actions/runs/48054637554"
   },
   "megalinter": {
     "diagnostics": {
-      "errors": 75014,
+      "errors": 75033,
       "warnings": 17
     },
     "execution_error_tools": [],
     "finding_tools": [
       {
         "enforcement": "advisory",
-        "errors": 2769,
+        "errors": 2770,
         "id": "COPYPASTE_JSCPD",
         "status": "warning",
         "warnings": 0
@@ -115,7 +115,7 @@
       },
       {
         "enforcement": "blocking",
-        "errors": 403,
+        "errors": 404,
         "id": "MARKDOWN_MARKDOWNLINT",
         "status": "error",
         "warnings": 0
@@ -186,27 +186,20 @@
       {
         "enforcement": "blocking",
         "errors": 1,
-        "id": "REPOSITORY_TRIVY_SBOM",
-        "status": "error",
-        "warnings": 0
-      },
-      {
-        "enforcement": "blocking",
-        "errors": 1,
         "id": "RUST_CLIPPY",
         "status": "error",
         "warnings": 0
       },
       {
         "enforcement": "blocking",
-        "errors": 189,
+        "errors": 188,
         "id": "SPELL_LYCHEE",
         "status": "error",
         "warnings": 0
       },
       {
         "enforcement": "advisory",
-        "errors": 1215,
+        "errors": 1234,
         "id": "SPELL_PROSELINT",
         "status": "warning",
         "warnings": 0
@@ -260,18 +253,18 @@
     "tools": {
       "active": 50,
       "advisory": 8,
-      "blocking": 24,
+      "blocking": 23,
       "execution_errors": 0,
-      "passed": 18,
+      "passed": 19,
       "runner_failed": true,
-      "with_findings": 32
+      "with_findings": 31
     }
   },
   "producer": "megalinter",
   "provenance": {
     "event": "push",
     "run_attempt": 1,
-    "run_id": "48052837478",
+    "run_id": "48054637554",
     "workflow": "MegaLinter"
   },
   "repository": "egohygiene/empathy",
