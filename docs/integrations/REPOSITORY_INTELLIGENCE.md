@@ -32,7 +32,7 @@ evidence remains bound to its original revisions; #94 stays completed.
 
 | Input                                | Reviewed revision                          | Role                                                                                                                                     |
 | ------------------------------------ | ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Relay current UI generator           | `5de708368b42601e140c58f4ab8f305fe2dc5c82` | Current composed, duplicate and standalone generator; calmer navigation and responsive layout; new consumer publication remains separate |
+| Relay current UI generator           | `652711b0eae7f01dffad6ddc12df67bab6cd93c6` | Current composed, duplicate and standalone generator; native identity and organization return navigation; new consumer publication remains separate |
 | Relay retained source/report helpers | `41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b` | Existing captures, typed review-feed, provenance and report contracts; preceding S4 generator qualification remains historical           |
 | Previous typed-review-feed selection | `d7c60473626f8dcc901210a208ad01a6474e8c1d` | Documentation-only successor of the original typed-feed source; historical source and negative/control evidence                          |
 | Original typed-review-feed source    | `5d27be5ce1599df883e31f14cd894eb18622c18c` | Historical PR #125 source and comparison receipt; executable owner bytes equal the previous documentation-only successor                 |

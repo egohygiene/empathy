@@ -305,10 +305,11 @@ jobs:
         id: intelligence
         if: matrix.mode == 'current'
         # Reviewed immutable source candidate; current consumer qualification is separate.
-        uses: egohygiene/relay/actions/repository-intelligence@ae37eb55d30e26a6df590efc39a8edcfe579825a
+        uses: egohygiene/relay/actions/repository-intelligence@652711b0eae7f01dffad6ddc12df67bab6cd93c6
         with:
           identity-manifest: "assets/identity/.identity-manifest.json"
           identity-model: "assets/identity/packages/renderer/brand-kit.view-model.json"
+          organization-dashboard-url: "https://egohygiene.github.io/.github/intelligence/"
           output-directory: ".cache/mindgarden/site/intelligence"
           work-directory: ".cache/mindgarden/repository-intelligence"
           reports-directory: "${{ steps.report_selection.outputs.reports-directory || '.reports' }}"
@@ -332,10 +333,11 @@ jobs:
       - name: Rebuild identical Repository Intelligence inputs
         id: intelligence_duplicate
         if: matrix.mode == 'current'
-        uses: egohygiene/relay/actions/repository-intelligence@ae37eb55d30e26a6df590efc39a8edcfe579825a
+        uses: egohygiene/relay/actions/repository-intelligence@652711b0eae7f01dffad6ddc12df67bab6cd93c6
         with:
           identity-manifest: "assets/identity/.identity-manifest.json"
           identity-model: "assets/identity/packages/renderer/brand-kit.view-model.json"
+          organization-dashboard-url: "https://egohygiene.github.io/.github/intelligence/"
           output-directory: ".cache/mindgarden/site/intelligence"
           work-directory: ".cache/mindgarden/repository-intelligence"
           reports-directory: "${{ steps.report_selection.outputs.reports-directory || '.reports' }}"

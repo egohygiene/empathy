@@ -34,7 +34,7 @@ if TYPE_CHECKING:
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = REPOSITORY_ROOT / ".github/workflows"
-RELAY_REVISION = "5de708368b42601e140c58f4ab8f305fe2dc5c82"
+RELAY_REVISION = "652711b0eae7f01dffad6ddc12df67bab6cd93c6"
 RESULTS = ("success", "failure", "cancelled", "skipped")
 PRODUCERS = ("MegaLinter", "OpenSSF Scorecard", "🔍 OSV Vulnerability Scan")
 
@@ -257,6 +257,26 @@ class RepositoryIntelligenceWorkflowTests(unittest.TestCase):
             self.assertIn(RELAY_REVISION, current, name)
             if name == "repository-intelligence.yml":
                 self.assertEqual(set(current), {RELAY_REVISION})
+            selected = [
+                step
+                for job in workflow(name)["jobs"].values()
+                for step in job.get("steps", [])
+                if step.get("uses")
+                == f"egohygiene/relay/actions/repository-intelligence@{RELAY_REVISION}"
+            ]
+            self.assertEqual(len(selected), 2 if name == "mindgarden-pages.yml" else 1)
+            for step in selected:
+                self.assertEqual(
+                    step["with"]["organization-dashboard-url"],
+                    "https://egohygiene.github.io/.github/intelligence/",
+                )
+                self.assertEqual(
+                    step["with"]["identity-manifest"], "assets/identity/.identity-manifest.json"
+                )
+                self.assertEqual(
+                    step["with"]["identity-model"],
+                    "assets/identity/packages/renderer/brand-kit.view-model.json",
+                )
             for target in re.findall(r"^\s*uses:\s*([^\s#]+)", source, re.MULTILINE):
                 if not target.startswith("./"):
                     self.assertRegex(target, r"@[0-9a-f]{40}$", name)
