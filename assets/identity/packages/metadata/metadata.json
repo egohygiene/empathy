@@ -1,0 +1,11 @@
+{
+  "displayName": "Empathy",
+  "projectId": "empathy",
+  "repository": "https://github.com/egohygiene/empathy",
+  "schema": "identity.public-metadata/v1",
+  "social": {
+    "defaultCard": "social/card-1200x630.png",
+    "githubPreview": "github/social-preview.png"
+  },
+  "tagline": "A humane foundation for people, automation, and AI agents."
+}

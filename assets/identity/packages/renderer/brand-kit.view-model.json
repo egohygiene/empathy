@@ -1,0 +1,539 @@
+{
+  "schema": "identity.brand-kit-view-model/v1",
+  "projectId": "empathy",
+  "project": {
+    "displayName": "Empathy",
+    "repository": "https://github.com/egohygiene/empathy",
+    "tagline": "A humane foundation for people, automation, and AI agents."
+  },
+  "release": {
+    "version": "1.0.0",
+    "profileVersion": "1.0.0",
+    "sourceDigest": "296d915aa8b54b5e600089393205490bff0a0b343bbeaa252f774738a78c4fde",
+    "immutableId": "sha256:296d915aa8b54b5e600089393205490bff0a0b343bbeaa252f774738a78c4fde",
+    "status": "generated"
+  },
+  "tokens": [
+    {
+      "path": "color.action.primary",
+      "type": "color",
+      "value": {
+        "alpha": 1,
+        "colorSpace": "srgb",
+        "components": [
+          0.431,
+          0.369,
+          0.745
+        ]
+      },
+      "sourceLayer": "empathy-product",
+      "overrideReason": null,
+      "approval": null
+    },
+    {
+      "path": "color.brand.primary",
+      "type": "color",
+      "value": {
+        "alpha": 1,
+        "colorSpace": "srgb",
+        "components": [
+          0.431,
+          0.369,
+          0.745
+        ]
+      },
+      "sourceLayer": "empathy-product",
+      "overrideReason": "Empathy needs a calmer, more spacious accent while retaining the organization palette structure.",
+      "approval": "approve-empathy-primary"
+    },
+    {
+      "path": "color.canvas",
+      "type": "color",
+      "value": {
+        "alpha": 1,
+        "colorSpace": "srgb",
+        "components": [
+          0.973,
+          0.973,
+          0.988
+        ]
+      },
+      "sourceLayer": "egohygiene-organization",
+      "overrideReason": null,
+      "approval": null
+    },
+    {
+      "path": "color.text",
+      "type": "color",
+      "value": {
+        "alpha": 1,
+        "colorSpace": "srgb",
+        "components": [
+          0.067,
+          0.082,
+          0.149
+        ]
+      },
+      "sourceLayer": "egohygiene-organization",
+      "overrideReason": null,
+      "approval": null
+    },
+    {
+      "path": "motion.duration.reduced",
+      "type": "duration",
+      "value": {
+        "unit": "ms",
+        "value": 0
+      },
+      "sourceLayer": "egohygiene-organization",
+      "overrideReason": null,
+      "approval": null
+    },
+    {
+      "path": "motion.duration.standard",
+      "type": "duration",
+      "value": {
+        "unit": "ms",
+        "value": 180
+      },
+      "sourceLayer": "egohygiene-organization",
+      "overrideReason": null,
+      "approval": null
+    },
+    {
+      "path": "typography.body.family",
+      "type": "fontFamily",
+      "value": [
+        "Inter",
+        "system-ui",
+        "sans-serif"
+      ],
+      "sourceLayer": "egohygiene-organization",
+      "overrideReason": null,
+      "approval": null
+    }
+  ],
+  "assets": [
+    {
+      "id": "mark",
+      "label": "Empathy resonance mark",
+      "mediaType": "image/svg+xml",
+      "sha256": "db6de6b198f6a64e1fa9dcb6b678318927c4b1e08696c3bfc47d6d6d958070a6",
+      "altText": "Two distinct circular forms overlap to create a calm field of shared resonance.",
+      "dimensions": "64 × 64 SVG viewBox units",
+      "intendedUse": "Use only the approved source or generated projections.",
+      "safeZone": null,
+      "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Empathy resonance mark\">\n  <rect width=\"64\" height=\"64\" rx=\"18\" fill=\"#6e5ebf\"/>\n  <circle cx=\"24\" cy=\"32\" r=\"12\" fill=\"none\" stroke=\"#f8f8fc\" stroke-width=\"6\"/>\n  <circle cx=\"40\" cy=\"32\" r=\"12\" fill=\"none\" stroke=\"#cfc7ff\" stroke-width=\"6\"/>\n</svg>\n",
+      "availability": "generated-download",
+      "downloadPath": "brand/mark.svg",
+      "license": {
+        "spdx": "MIT",
+        "status": "approved",
+        "attribution": "Copyright 2026 Ego Hygiene"
+      },
+      "origin": {
+        "creator": "Ego Hygiene",
+        "method": "first-party",
+        "source": "https://github.com/egohygiene/empathy/tree/main/.identity/sources/mark.svg",
+        "capturedAt": "2026-08-27T12:00:00Z"
+      },
+      "approval": "approve-empathy-mark",
+      "usage": {
+        "safeZone": "Keep one quarter of the mark width clear on every side.",
+        "minimumSize": "16 CSS pixels.",
+        "restrictions": [
+          "Do not stretch, rotate, or recolor outside approved tokens."
+        ]
+      },
+      "kind": "mark",
+      "notes": "Use only the approved source or generated projections."
+    }
+  ],
+  "guidance": {
+    "voice": {
+      "status": "declared",
+      "canonical": true,
+      "value": {
+        "$schema": "https://egohygiene.github.io/identity/contracts/v1/voice.schema.json",
+        "characteristics": [
+          {
+            "description": "Make room for difficult work without becoming vague.",
+            "governance": {
+              "approval": "approve-empathy-voice",
+              "provenance": {
+                "capturedAt": "2026-08-27T12:02:00Z",
+                "method": "human-authored",
+                "source": ".identity/brief.md"
+              },
+              "state": "approved",
+              "subject": "voice:empathy",
+              "visibility": "public"
+            },
+            "id": "calm",
+            "label": "Calm"
+          }
+        ],
+        "contexts": [
+          {
+            "antiExamples": [
+              {
+                "governance": {
+                  "approval": "approve-empathy-voice",
+                  "provenance": {
+                    "capturedAt": "2026-08-27T12:02:00Z",
+                    "method": "human-authored",
+                    "source": ".identity/brief.md"
+                  },
+                  "state": "approved",
+                  "subject": "voice:empathy",
+                  "visibility": "public"
+                },
+                "id": "documentation-hype",
+                "rationale": "It makes an unprovable promise.",
+                "text": "Empathy solves collaboration forever."
+              }
+            ],
+            "audience": "A contributor seeking a safe next step.",
+            "avoidedLanguage": [
+              "magic",
+              "effortless",
+              "guaranteed"
+            ],
+            "capitalization": "Use sentence case.",
+            "characteristics": [
+              "calm"
+            ],
+            "examples": [
+              {
+                "governance": {
+                  "approval": "approve-empathy-voice",
+                  "provenance": {
+                    "capturedAt": "2026-08-27T12:02:00Z",
+                    "method": "human-authored",
+                    "source": ".identity/brief.md"
+                  },
+                  "state": "approved",
+                  "subject": "voice:empathy",
+                  "visibility": "public"
+                },
+                "id": "documentation-welcome",
+                "rationale": "It offers an actionable, nonjudgmental entry point.",
+                "text": "Start with the context that explains the decision."
+              }
+            ],
+            "governance": {
+              "approval": "approve-empathy-voice",
+              "provenance": {
+                "capturedAt": "2026-08-27T12:02:00Z",
+                "method": "human-authored",
+                "source": ".identity/brief.md"
+              },
+              "state": "approved",
+              "subject": "voice:empathy",
+              "visibility": "public"
+            },
+            "id": "documentation",
+            "intent": "Orient with care and concrete evidence.",
+            "label": "Documentation",
+            "naming": "Use Empathy on first mention.",
+            "preferredVocabulary": [
+              "reviewed",
+              "context",
+              "next step"
+            ],
+            "punctuation": "Use short declarative sentences.",
+            "tone": "Warm, clear, and exact."
+          }
+        ],
+        "foundation": {
+          "audience": [
+            "maintainers",
+            "contributors",
+            "agents"
+          ],
+          "governance": {
+            "approval": "approve-empathy-voice",
+            "provenance": {
+              "capturedAt": "2026-08-27T12:02:00Z",
+              "method": "human-authored",
+              "source": ".identity/brief.md"
+            },
+            "state": "approved",
+            "subject": "voice:empathy",
+            "visibility": "public"
+          },
+          "personality": [
+            "humane",
+            "calm",
+            "precise"
+          ],
+          "positioning": "A calm shared substrate for people and agents collaborating on explicit systems.",
+          "purpose": "Make humane technical work easier to understand and carry forward."
+        },
+        "localization": {
+          "fallback": "Keep the Empathy name unchanged and request human review for uncovered locales.",
+          "governance": {
+            "approval": "approve-empathy-voice",
+            "provenance": {
+              "capturedAt": "2026-08-27T12:02:00Z",
+              "method": "human-authored",
+              "source": ".identity/brief.md"
+            },
+            "state": "approved",
+            "subject": "voice:empathy",
+            "visibility": "public"
+          },
+          "sourceLanguage": "en-US",
+          "supportedLanguages": [
+            {
+              "coverage": "reviewed",
+              "notes": "Canonical Empathy guidance.",
+              "tag": "en-US"
+            }
+          ]
+        },
+        "schema": "identity.voice/v1"
+      }
+    },
+    "usage": {
+      "status": "declared",
+      "canonical": true,
+      "value": {
+        "$schema": "https://egohygiene.github.io/identity/contracts/v1/usage.schema.json",
+        "accessibility": {
+          "governance": {
+            "approval": "approve-empathy-usage",
+            "provenance": {
+              "capturedAt": "2026-08-27T12:03:00Z",
+              "method": "human-authored",
+              "source": ".identity/brief.md"
+            },
+            "state": "approved",
+            "subject": "usage:empathy",
+            "visibility": "public"
+          },
+          "rules": [
+            "Honor reduced motion",
+            "Provide contextual alternative text"
+          ],
+          "summary": "Identity must preserve readable text, sufficient contrast, and meaning without color alone."
+        },
+        "assets": [
+          {
+            "availability": "public",
+            "downloadName": "empathy-mark.svg",
+            "governance": {
+              "approval": "approve-empathy-usage",
+              "provenance": {
+                "capturedAt": "2026-08-27T12:03:00Z",
+                "method": "human-authored",
+                "source": ".identity/governance/provenance.json#mark"
+              },
+              "state": "approved",
+              "subject": "usage:empathy",
+              "visibility": "public"
+            },
+            "id": "mark",
+            "kind": "mark",
+            "label": "Empathy resonance mark",
+            "notes": "Use only the approved source or generated projections.",
+            "path": ".identity/sources/mark.svg",
+            "replacement": null,
+            "status": "active"
+          }
+        ],
+        "legal": {
+          "attribution": "Preserve the governed attribution when distributing the mark.",
+          "copyright": "Copyright 2026 Ego Hygiene.",
+          "governance": {
+            "approval": "approve-empathy-usage",
+            "provenance": {
+              "capturedAt": "2026-08-27T12:03:00Z",
+              "method": "human-authored",
+              "source": ".identity/governance/provenance.json#mark"
+            },
+            "state": "approved",
+            "subject": "usage:empathy",
+            "visibility": "public"
+          },
+          "thirdPartyLicenses": [
+            {
+              "attribution": "Copyright 2026 Ego Hygiene",
+              "name": "Empathy mark",
+              "spdx": "MIT"
+            }
+          ],
+          "trademark": "Empathy names and marks identify this project without implying endorsement."
+        },
+        "schema": "identity.usage/v1",
+        "sections": [
+          {
+            "description": "Keep the mark spacious and readable.",
+            "id": "resonance-mark",
+            "rules": [
+              {
+                "category": "mark",
+                "contexts": [
+                  "documentation",
+                  "product-ui"
+                ],
+                "details": [
+                  "Minimum standalone size: 16 CSS pixels"
+                ],
+                "governance": {
+                  "approval": "approve-empathy-usage",
+                  "provenance": {
+                    "capturedAt": "2026-08-27T12:03:00Z",
+                    "method": "human-authored",
+                    "source": ".identity/brief.md"
+                  },
+                  "state": "approved",
+                  "subject": "usage:empathy",
+                  "visibility": "public"
+                },
+                "id": "mark-clear-space",
+                "instruction": "Keep one quarter of the mark width clear on every side.",
+                "kind": "do",
+                "rationale": "Space preserves the distinct presences represented by the mark."
+              }
+            ],
+            "title": "Resonance mark"
+          }
+        ]
+      }
+    }
+  },
+  "support": {
+    "motion": {
+      "status": "declared"
+    },
+    "imagery": {
+      "status": "not-declared"
+    },
+    "mascot": {
+      "status": "not-declared"
+    }
+  },
+  "packages": [
+    {
+      "id": "brand-kit-archive",
+      "label": "Complete Brand Kit",
+      "path": "packages/brand-kit/brand-kit.zip",
+      "mediaType": "application/zip",
+      "intendedUse": "Versioned offline archive of approved generated assets."
+    },
+    {
+      "id": "design-tokens",
+      "label": "Design tokens",
+      "path": "packages/tokens/tokens.json",
+      "mediaType": "application/json",
+      "intendedUse": "DTCG-compatible semantic token projection."
+    },
+    {
+      "id": "public-metadata",
+      "label": "Public metadata",
+      "path": "packages/metadata/metadata.json",
+      "mediaType": "application/json",
+      "intendedUse": "Project metadata for public integrations."
+    },
+    {
+      "id": "guidance",
+      "label": "Voice and usage guidance",
+      "path": "packages/guidance/README.md",
+      "mediaType": "text/markdown",
+      "intendedUse": "Human-readable projection of canonical guidance."
+    }
+  ],
+  "downloads": [
+    {
+      "id": "core-mark-svg",
+      "label": "Core Mark Svg",
+      "path": "brand/mark.svg",
+      "mediaType": "image/svg+xml",
+      "profile": "core",
+      "sourceAssetId": "mark",
+      "sourceSha256": "db6de6b198f6a64e1fa9dcb6b678318927c4b1e08696c3bfc47d6d6d958070a6",
+      "dimensions": "64 × 64 SVG viewBox units"
+    },
+    {
+      "id": "github-social-preview",
+      "label": "Github Social Preview",
+      "path": "github/social-preview.png",
+      "mediaType": "image/png",
+      "profile": "github",
+      "sourceAssetId": "mark",
+      "sourceSha256": "db6de6b198f6a64e1fa9dcb6b678318927c4b1e08696c3bfc47d6d6d958070a6",
+      "dimensions": "1280 × 640 pixels"
+    },
+    {
+      "id": "pwa-icon-192",
+      "label": "Pwa Icon 192",
+      "path": "pwa/icon-192.png",
+      "mediaType": "image/png",
+      "profile": "pwa",
+      "sourceAssetId": "mark",
+      "sourceSha256": "db6de6b198f6a64e1fa9dcb6b678318927c4b1e08696c3bfc47d6d6d958070a6",
+      "dimensions": "192 × 192 pixels"
+    },
+    {
+      "id": "pwa-icon-512",
+      "label": "Pwa Icon 512",
+      "path": "pwa/icon-512.png",
+      "mediaType": "image/png",
+      "profile": "pwa",
+      "sourceAssetId": "mark",
+      "sourceSha256": "db6de6b198f6a64e1fa9dcb6b678318927c4b1e08696c3bfc47d6d6d958070a6",
+      "dimensions": "512 × 512 pixels"
+    },
+    {
+      "id": "pwa-maskable-512",
+      "label": "Pwa Maskable 512",
+      "path": "pwa/icon-maskable-512.png",
+      "mediaType": "image/png",
+      "profile": "pwa",
+      "sourceAssetId": "mark",
+      "sourceSha256": "db6de6b198f6a64e1fa9dcb6b678318927c4b1e08696c3bfc47d6d6d958070a6",
+      "dimensions": "512 × 512 pixels"
+    },
+    {
+      "id": "social-card-1200x630",
+      "label": "Social Card 1200x630",
+      "path": "social/card-1200x630.png",
+      "mediaType": "image/png",
+      "profile": "social",
+      "sourceAssetId": "mark",
+      "sourceSha256": "db6de6b198f6a64e1fa9dcb6b678318927c4b1e08696c3bfc47d6d6d958070a6",
+      "dimensions": "1200 × 630 pixels"
+    },
+    {
+      "id": "web-favicon-32",
+      "label": "Web Favicon 32",
+      "path": "web/favicon-32.png",
+      "mediaType": "image/png",
+      "profile": "web",
+      "sourceAssetId": "mark",
+      "sourceSha256": "db6de6b198f6a64e1fa9dcb6b678318927c4b1e08696c3bfc47d6d6d958070a6",
+      "dimensions": "32 × 32 pixels"
+    },
+    {
+      "id": "web-favicon-64",
+      "label": "Web Favicon 64",
+      "path": "web/favicon-64.png",
+      "mediaType": "image/png",
+      "profile": "web",
+      "sourceAssetId": "mark",
+      "sourceSha256": "db6de6b198f6a64e1fa9dcb6b678318927c4b1e08696c3bfc47d6d6d958070a6",
+      "dimensions": "64 × 64 pixels"
+    },
+    {
+      "id": "web-favicon-svg",
+      "label": "Web Favicon Svg",
+      "path": "web/favicon.svg",
+      "mediaType": "image/svg+xml",
+      "profile": "web",
+      "sourceAssetId": "mark",
+      "sourceSha256": "db6de6b198f6a64e1fa9dcb6b678318927c4b1e08696c3bfc47d6d6d958070a6",
+      "dimensions": "64 × 64 SVG viewBox units"
+    }
+  ]
+}

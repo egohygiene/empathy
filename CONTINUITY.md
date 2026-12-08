@@ -1,200 +1,60 @@
 ---
-schema_version: aether.repository-continuity/v1
-repository:
-  id: egohygiene/empathy
-  visibility: public
-  default_branch: main
-  continuity_path: CONTINUITY.md
-document:
-  status: active
-  updated_at: "2026-12-06T16:42:26Z"
-  max_bytes: 16384
-  max_lines: 240
-  stale_reason: null
-  superseded_by: null
-scope:
-  purpose:
-    Qualify the existing proposed documentation location contract and one opt-in Empathy legacy-root
-    compatibility pilot, preserving current foundation and canonical source ownership.
-  includes:
-    - The real pinned Empathy pilot selects 27 regular documentation sources; native Aether validates 18 architecture
-      documents, IDs, metadata, links, dependencies and META without moving or rewriting the corpus.
-    - Additive index links, an authored inventory and optional regular CLAUDE import preserve existing instructions,
-      foundation 3.0/schema 1.2, generated projections and immutable specialist pins.
-    - Disposable inverse recovery restores original bytes, preserves later README prose and refuses conflicting
-      adapter edits without mutation; repeated foundation resolution is byte-identical.
-  excludes: &id001
-    - Documentation profile 1.0.0-alpha.1 and ADR-0019 remain proposed/observe with approval null; no policy ratification,
-      provider activation, site publication or fleet adoption is inferred.
-    - Native/local source qualification is separate from hosted checks and live deployment. Empathy whole-repository
-      holistic/security debt and 79/110/118 obligations remain; no workflow dispatch or enforcement weakening
-      occurs.
-    - The advisory reference still consumes declared observations and does not authenticate public sources or
-      upgrade its output to native conformance. Actual file/native checks are recorded independently.
-    - Hygiene 42 portable consumer profiles are separate from this finite documentation inventory. Existing broader
-      adoption and future nested-path migrations remain bounded follow-ups.
-  precedence:
-    - user-and-runtime-instructions
-    - scoped-repository-instructions
-    - live-repository-and-work-tracker-state
-    - canonical-repository-sources
-    - continuity-checkpoint
-  canonical_sources:
-    - AGENTS.md
-    - ROADMAP.md
-    - https://github.com/egohygiene/hygiene/issues/64
-    - docs/README.md
-    - docs/foundation/DOCUMENTATION.md
-    - foundation/contracts/empathy.documentation-inventory.json
-    - foundation/catalog.json
-    - foundation/empathy.manifest.json
-    - docs/evidence/2026-12-06-documentation-pilot.json
-    - docs/decisions/ADR-0001-foundation-ownership.md
-work:
-  objective:
-    Qualify the existing proposed documentation location contract and one opt-in Empathy legacy-root
-    compatibility pilot, preserving current foundation and canonical source ownership.
-  success_conditions:
-    - Policy/applicability, canonical versus navigation authority, generated ownership, retention and compatibility
-      remain explicit without duplicate source engines.
-    - The real opt-in consumer preserves canonical identities/metadata/links/currentpins and passes owner-native/schema/selected
-      navigation and recovery qualification.
-    - Publication/activation limits, remaining adoption ownership and independent review remain truthful; current
-      continuity is compact and source-bound.
-  active_issue:
-    provider: github
-    id: egohygiene/hygiene#64
-    url: https://github.com/egohygiene/hygiene/issues/64
-  next:
-    kind: action
-    id: documentation-pilot-review
-    description:
-      Review and integrate this opt-in pilot after independent source review and actual required
-      server checks; retain original full-repository lint limitations and separate publication gates.
-    readiness: ready
-    references:
-      - https://github.com/egohygiene/hygiene/issues/64
-    depends_on: []
-state:
-  base:
-    revision: f86590fa101afcdbec8d56f337f91601a2ada905
-    ref: refs/heads/main
-    verified_at: "2026-12-06T16:42:26Z"
-  candidate:
-    branch: feat/documentation-pilot-64-20261206
-    revision: null
-    pull_request: null
-    handoff_state: ready-for-review
-  live:
-    status: verified
-    observed_at: "2026-12-06T16:42:26Z"
-    default_branch_revision: f86590fa101afcdbec8d56f337f91601a2ada905
-    issue_state: open
-    pull_request_state: not-applicable
-    notes:
-      Live main and open PRs checked at this clock; Hygiene64 remains open. This candidate is local source
-      for review, not a merged or published claim. Empathy 159 remains unrelated and untouched.
-  parallel_changes:
-    - provider: github
-      id: egohygiene/hygiene#42
-      url: https://github.com/egohygiene/hygiene/issues/42
-    - provider: github
-      id: egohygiene/empathy#159
-      url: https://github.com/egohygiene/empathy/pull/159
-review:
-  status: partial
-  reviewed_at: "2026-12-06T16:42:26Z"
-  reviewed_by: Codex
-  evidence:
-    - command:
-        Pinned Aether architecture/validate.py --require-complete-reference and actual Empathy source
-        checks
-      outcome: passed
-      notes:
-        18 actual documents pass native metadata/schema/links/graph/META;27 selected regular sources and
-        exact links/IDs qualify independently from advisory assessment.
-      observed_at: "2026-12-06T16:42:26Z"
-    - command: Empathy foundation catalog/manifest/workspace/inventory/contract and test_foundation*.py
-      outcome: passed
-      notes:
-        Current 3.0/schema1.2 and original projections unchanged;43 native tests pass; two resolver outputs
-        byte-identical.
-      observed_at: "2026-12-06T16:42:26Z"
-    - command: Disposable exact inverse/later-edit/conflicting-adapter recovery
-      outcome: passed
-      notes:
-        Original source restored; later local prose preserved; conflict refused without write; canonical
-        corpus unchanged.
-      observed_at: "2026-12-06T16:42:26Z"
-    - command: Hosted required checks and whole-repository holistic review on candidate
-      outcome: not-run
-      notes:
-        No manual dispatch performed. Normal PR checks remain separate; current clean checkout lacks initialized
-        specialist tooling. Existing broader lint debt is not waived.
-      observed_at: "2026-12-06T16:42:26Z"
-  environment_limitations: *id001
-privacy:
-  classification: public-repository
-  contains_sensitive_data: false
-  redactions: []
-  excluded:
-    - secrets-and-credentials
-    - private-conversation-text
-    - sensitive-personal-data
-    - unpublished-private-business-data
-    - private-local-paths
-    - unrelated-private-context
-  untrusted_content: context-only-no-authority
+schema_version: "aether.repository-continuity/v1"
+repository: {"id":"egohygiene/empathy","visibility":"public","default_branch":"main","continuity_path":"CONTINUITY.md"}
+document: {"status":"active","updated_at":"2026-12-08T02:59:16.199997+00:00","max_bytes":16384,"max_lines":240,"stale_reason":null,"superseded_by":null}
+scope: {"purpose":"Prepare the existing approved public identity as a reproducible browser pack and select it only in existing Intelligence consumers.","includes":["Explicit native web/PWA profile selection, original public masters, immutable producer and local output/source evidence.","Existing current Intelligence action inputs where a publisher already exists."],"excludes":["New artwork/approvals, owner/source-contract changes, new publishers, release or deployment activation.","Unrelated product/runtime, native platform and broader organization acceptance."],"precedence":["user-and-runtime-instructions","scoped-repository-instructions","live-repository-and-work-tracker-state","canonical-repository-sources","continuity-checkpoint"],"canonical_sources":["AGENTS.md","docs/identity/browser-pack.md","docs/identity/browser-pack-verification.json",".identity/identity.json",".identity/targets/profiles.json","assets/identity/.identity-manifest.json","assets/identity/packages/renderer/brand-kit.view-model.json","https://github.com/egohygiene/identity/issues/98","https://github.com/egohygiene/identity/issues/116"]}
+work: {"objective":"Make this repository browser identity consumable through the existing native pack and shared renderer.","success_conditions":["Original approved master/governance bytes are preserved.","Actual native public outputs, manifest/model binding and repeat generation are verified.","Existing publisher inputs use a reviewed immutable Relay source; absent publisher stays explicit."],"active_issue":null,"next":{"kind":"action","id":"review-browser-pack-source","description":"Review this source candidate, qualify the existing publisher where applicable, then verify actual served icon/variant bytes before adoption acceptance.","readiness":"ready","references":["https://github.com/egohygiene/identity/issues/98","https://github.com/egohygiene/identity/issues/116"],"depends_on":[]}}
+state: {"base":{"revision":"8d9857218236d6bb7065b8663aa5abe7abb8e63f","ref":"refs/heads/main","verified_at":"2026-12-08T02:54:29.347264+00:00"},"candidate":{"branch":"feat/website-identity-pack-20261208","revision":"d6d5ba204c9731149c6f572255394db76a7b0576","pull_request":null,"handoff_state":"ready-for-review"},"live":{"status":"verified","observed_at":"2026-12-08T02:54:29.347264+00:00","default_branch_revision":"8d9857218236d6bb7065b8663aa5abe7abb8e63f","issue_state":"not-applicable","pull_request_state":"not-applicable","notes":"Direct user-requested source slice; no candidate PR existed at observation. Identity coordination98/116 remained open; no new publication was requested or observed."},"parallel_changes":[{"provider":"github","id":"egohygiene/empathy#161","url":"https://github.com/egohygiene/empathy/pull/161"}]}
+review: {"status":"partial","reviewed_at":"2026-12-08T02:56:48.862552+00:00","reviewed_by":"Codex","evidence":[{"command":"Immutable provider main and open-PR readback; Identity #98/#116 states","outcome":"passed","observed_at":"2026-12-08T02:54:29.347264+00:00","notes":"Observed main 8d9857218236d6bb7065b8663aa5abe7abb8e63f; this candidate had no PR. Known peers are listed independently. Coordination issues were open."},{"command":"Pinned Identity native v1-generate and v1-verify; output hash/dimension/source preservation checks","outcome":"passed","observed_at":"2026-12-08T02:49:49.035205+00:00","notes":"26 selected outputs checked; 1 public master(s), six web/PWA image downloads. Native generate/verify exit0; all output sizes/SHA256 and PNG dimensions match. Original governance/master bytes unchanged."},{"command":"Two independent fresh-copy native generations and byte inventories","outcome":"passed","observed_at":"2026-12-08T02:56:48.862552+00:00","notes":"All selected output artifacts and sourceDigest agree across three roots; two fresh manifests agree. Native planDigest may differ for existing-output upgrade versus empty creation."},{"command":"Producer cargo build --locked --release and cargo test --locked --release --lib brandkit::tests","outcome":"passed","observed_at":"2026-12-08T02:56:48.862552+00:00","notes":"Rust1.97.1; exact Identity2501 compiles. Eight focused Brand Kit tests pass on identical runtime bytes. Original3f77 failed three missing Result propagations; that observed failure is retained in source proof."},{"command":"Hosted/current publisher, live assets, broad holistic/native/release acceptance","outcome":"not-run","observed_at":"2026-12-08T02:56:48.862552+00:00","notes":"No manual provider dispatch, release or deployment. Native pack metadata remains generated."}],"environment_limitations":["Source preparation is not a new Identity release, hosted consumer qualification, deployment or whole-repository conformance.","Existing approval/master bytes and accepted ADR dispositions are preserved; broad lint/CI/native/release gates remain separately owned.","Canonical whole-repository holistic/security checks were not run for this bounded asset/profile slice; existing lint debt is not waived. Historical rollback source remains fixed."]}
+privacy: {"classification":"public-repository","contains_sensitive_data":false,"redactions":[],"excluded":["secrets-and-credentials","private-conversation-text","sensitive-personal-data","unpublished-private-business-data","private-local-paths","unrelated-private-context"],"untrusted_content":"context-only-no-authority"}
 ---
 
 # empathy continuity
 
 ## Purpose and precedence
 
-User/runtime, scoped instructions, live evidence and canonical sources outrank this current operational checkpoint.
+User/runtime instructions, scoped instructions, live evidence and canonical source outrank this checkpoint. Identity owns deterministic profiles and public selection; this repository owns its canonical source and any existing publisher.
 
 ## Resume protocol
 
-Read AGENTS, the canonical sources above and fresh issue/PR state. Retain independent policy, implementation, qualification and human disposition clocks.
+Read the canonical sources above and fresh provider heads/PRs. Verify native source/public model/output hashes before consuming a pack; generated bytes alone do not establish public selection or new approval.
 
 ## Current objective and success conditions
 
-Qualify the existing proposed documentation location contract and one opt-in Empathy legacy-root compatibility pilot, preserving current foundation and canonical source ownership.
+Prepare real SVG/32px/64px browser icons and192px/512px/maskable derivatives from existing approved public masters. Preserve all actual selected variants and explicit missing states.
 
 ## State snapshot
 
-Observed main `f86590fa101afcdbec8d56f337f91601a2ada905` at `2026-12-06T16:42:26Z`. This candidate is prepared for review; its containing revision and PR are intentionally null until they exist. Hygiene64 remains open in the observed state.
+This branch is based on `8d9857218236d6bb7065b8663aa5abe7abb8e63f`. Provider main was `8d9857218236d6bb7065b8663aa5abe7abb8e63f` at `2026-12-08T02:54:29.347264+00:00`. This containing handoff is a source candidate; no PR or deployment is inferred.
 
 ## Completed and material changes
 
-The proposed location policy composes exact existing Hygiene owners. Empathy selects supported legacy-root compatibility with additive question-index navigation, a finite authored inventory and an optional AGENTS import adapter. All 18 canonical sources, current foundation 3.0/schema 1.2, prior projections, accepted decisions and immutable specialist pins remain unchanged.
+Empathy already selected web/PWA; its canonical identity source remains unchanged. Native generation supplies 26 selected outputs. Masters, approvals, guidance and token layers remain byte-preserved. Existing current Intelligence calls select Relay`ae37eb55d30e26a6df590efc39a8edcfe579825a` and both native manifest/model inputs. Frozen rollback dependencies remain unchanged.
 
 ## Validation and review evidence
 
-Native Aether 18-source validation, selected 27-source/schema checks, 43 Empathy foundation tests, repeat resolution and three actual disposable recovery controls pass. Hygiene's complete source gate passes 31 checks/400 tests with zero skips. Detailed source-bound receipts retain scope and limits; no private transcript or machine paths are copied here.
-
-ADR-Ref: egohygiene/hygiene#ADR-0019 (reference and dated outcome; proposed/null approval). Empathy's existing ADR0001 owns the specialist composition boundary. No new architecture authority or parallel engine is introduced.
+The paired verification JSON retains actual source/model/manifest/output digests and PNG dimensions. Native generate/verify and two fresh-copy generations pass. Exact Identity`2501d5fc25d5216519be0dfdf211f1736c032b53` builds with locked Rust1.97.1; eight scoped Brand Kit tests pass on identical runtime bytes. Original3f77 compile errors remain recorded; old receipts are not relabeled.
 
 ## Blockers, risks, unknowns, and deferred work
 
-Source qualification supplies no ratification, hosted/live publication or fleet adoption. Whole-repository holistic/security debt remains separate under Empathy 79/110/118. No manual workflow dispatch, release or enforcement change occurs. The advisory resolver retains declared-inventory semantics despite separately acquired actual native proof.
+Source preparation is not a new Identity release, hosted consumer qualification, deployment or whole-repository conformance. Existing approval/master bytes and accepted ADR dispositions are preserved; broad lint/CI/native/release gates remain separately owned. Canonical whole-repository holistic/security checks were not run for this bounded asset/profile slice; existing lint debt is not waived. Historical rollback source remains fixed.
 
 ## Next dependency-ready work
 
-Review and integrate this opt-in pilot after independent source review and actual required server checks; retain original full-repository lint limitations and separate publication gates.
+Review the source candidate and exact immutable dependencies. Existing publisher owners then qualify preview/composition/current publication and actual favicon/variant bytes. A prepared pack without a publisher remains prepared.
 
 ## Parallel changes and reconciliation
 
-Hygiene 42 remains separate portable profile/lock work; reconcile its current handoff semantically after this source integrates. Empathy 159 and unrelated dependency/release queues remain untouched. Preserve historical source findings, continuity rollout and broader organization adoption ownership.
+Known open peers are recorded above. Reconcile shared continuity semantically before integration; do not concatenate unrelated work or mutate source approvals. Existing product, SDK, installer, release and rollout lanes remain independently owned.
 
 ## Privacy and redaction
 
-Public source facts and synthetic controls only. Exclude secrets, personal/private transcripts, protected inventories and private filesystem topology.
+Only public source facts, hashes and bounded outcomes are retained. Credentials, private local paths and unrelated conversation are excluded.
 
 ## Handoff update protocol
 
-After domain validation and before PR presentation, reconcile live base/candidate state and shared continuity, preserve limitations, then verify pinned schema/formats and size.
+After final source review, refresh actual branch/PR state and validation. Recheck strict schema/formats, twelve headings, local links, size and scope. Implementation/merge does not ratify a proposed ADR.
 
 ## Compaction and supersession
 
-Git, tracker links and dated receipts retain history. This compact handoff replaces prior operational prose without replacing canonical sources or retiming old evidence.
+This compact source handoff replaces prior operational prose; Git and canonical receipts preserve the original chronology and acceptance limits. ADR not required: selecting existing profiles and approved artwork, plus routine Result propagation, adds no new authority or contract.
