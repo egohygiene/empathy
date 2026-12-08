@@ -1,0 +1,78 @@
+{
+  "schema": "identity.brand-kit-package/v1",
+  "version": "1.0.0",
+  "projectId": "empathy",
+  "sourceDigest": "296d915aa8b54b5e600089393205490bff0a0b343bbeaa252f774738a78c4fde",
+  "profiles": [
+    "core",
+    "web",
+    "pwa",
+    "github",
+    "docs",
+    "social",
+    "tokens",
+    "metadata"
+  ],
+  "files": {
+    "brand/mark.svg": {
+      "sha256": "db6de6b198f6a64e1fa9dcb6b678318927c4b1e08696c3bfc47d6d6d958070a6",
+      "bytes": 333
+    },
+    "docs/document.css": {
+      "sha256": "8aee221038de4005dfdae1e63af03c325009c0b0452ca4a1019aeac0498e6e85",
+      "bytes": 655
+    },
+    "github/social-preview.png": {
+      "sha256": "de38bf51df05d28c5ed89e583f0128659a2a59535d74e2bad556a0b9ed7394ff",
+      "bytes": 12391
+    },
+    "guidance/README.md": {
+      "sha256": "cdf7465380b00a10c1ad0b227572010ba71152d681e0dae91d1b68d44718889a",
+      "bytes": 7399
+    },
+    "metadata/metadata.json": {
+      "sha256": "5209cb35f1d92168f2cbcf9ba652f91e92c882372e676ae545b9caf032fd5d13",
+      "bytes": 232
+    },
+    "metadata/open-graph.html": {
+      "sha256": "1ade5cc1f4e26f13c28416ae8173e269a8756fed2388b880b0ebd00a640cdb7b",
+      "bytes": 417
+    },
+    "pwa/icon-192.png": {
+      "sha256": "ed9291397d611e39645f7e8b9ef859c4db07123b5de8d48e770d33b0ddffc118",
+      "bytes": 5009
+    },
+    "pwa/icon-512.png": {
+      "sha256": "af7b134257d811918a69ead539fb9f5a875cda87a6ab7aedd3e3bb7cff03879a",
+      "bytes": 13259
+    },
+    "pwa/icon-maskable-512.png": {
+      "sha256": "a40c0787e70570a4b58a1c432900d8cbd3f48b40d97deba029fad9f7fba2210c",
+      "bytes": 9646
+    },
+    "social/card-1200x630.png": {
+      "sha256": "17818277159b4f6c0d4ff3c75ed85d7164a5e576117e8d0f64bd2afe56565623",
+      "bytes": 12171
+    },
+    "tokens/tailwind.theme.json": {
+      "sha256": "9f9391e8e1cbee4ed905a19a6ad721c037b37cc23b5bb7a7f30dddc8594ce140",
+      "bytes": 363
+    },
+    "tokens/tokens.css": {
+      "sha256": "b8caaff6e73bcbe69125c2069342f86d6f6e162998f28136431e393e6560e33b",
+      "bytes": 376
+    },
+    "tokens/tokens.d.ts": {
+      "sha256": "3e8f23156481845d31e3964c302887c503da69041a2e5af3779ddd08a75290ea",
+      "bytes": 344
+    },
+    "tokens/tokens.js": {
+      "sha256": "4ecc65f53722fe932b2fba028595c666d69c39477cf2dffb395a0d71e6cf0766",
+      "bytes": 874
+    },
+    "tokens/tokens.json": {
+      "sha256": "e0bc421093f98b47dbfbff0f03b49a05e35a645f790195c68cd4393a68103a8e",
+      "bytes": 3368
+    }
+  }
+}

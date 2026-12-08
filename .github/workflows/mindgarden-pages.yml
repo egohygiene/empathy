@@ -304,9 +304,11 @@ jobs:
       - name: Generate repository intelligence dashboard
         id: intelligence
         if: matrix.mode == 'current'
-        # Reviewed calm UI generator; current consumer qualification is separate.
-        uses: egohygiene/relay/actions/repository-intelligence@5de708368b42601e140c58f4ab8f305fe2dc5c82
+        # Reviewed immutable source candidate; current consumer qualification is separate.
+        uses: egohygiene/relay/actions/repository-intelligence@ae37eb55d30e26a6df590efc39a8edcfe579825a
         with:
+          identity-manifest: "assets/identity/.identity-manifest.json"
+          identity-model: "assets/identity/packages/renderer/brand-kit.view-model.json"
           output-directory: ".cache/mindgarden/site/intelligence"
           work-directory: ".cache/mindgarden/repository-intelligence"
           reports-directory: "${{ steps.report_selection.outputs.reports-directory || '.reports' }}"
@@ -330,8 +332,10 @@ jobs:
       - name: Rebuild identical Repository Intelligence inputs
         id: intelligence_duplicate
         if: matrix.mode == 'current'
-        uses: egohygiene/relay/actions/repository-intelligence@5de708368b42601e140c58f4ab8f305fe2dc5c82
+        uses: egohygiene/relay/actions/repository-intelligence@ae37eb55d30e26a6df590efc39a8edcfe579825a
         with:
+          identity-manifest: "assets/identity/.identity-manifest.json"
+          identity-model: "assets/identity/packages/renderer/brand-kit.view-model.json"
           output-directory: ".cache/mindgarden/site/intelligence"
           work-directory: ".cache/mindgarden/repository-intelligence"
           reports-directory: "${{ steps.report_selection.outputs.reports-directory || '.reports' }}"
