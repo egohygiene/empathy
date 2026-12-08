@@ -1,5 +1,5 @@
 {
-  "commit": "0d55602a223144c89a8bdd9fdeb3d3d539f63149",
+  "commit": "91cc65565c0d0e41a7cdee163f3026824ce3a0bd",
   "execution": {
     "message": "Canonical OSV JSON and SARIF outputs were validated.",
     "state": "success"
@@ -18,15 +18,15 @@
     "total": 843
   },
   "freshness": {
-    "expires_at": "2026-12-16T11:47:04Z",
+    "expires_at": "2026-12-16T11:57:24Z",
     "stale_after_days": 8
   },
-  "generated_at": "2026-12-08T11:47:04Z",
+  "generated_at": "2026-12-08T11:57:24Z",
   "links": {
-    "detail": "https://github.com/egohygiene/empathy/tree/0d55602a223144c89a8bdd9fdeb3d3d539f63149/.reports/osv",
+    "detail": "https://github.com/egohygiene/empathy/tree/91cc65565c0d0e41a7cdee163f3026824ce3a0bd/.reports/osv",
     "security": "https://github.com/egohygiene/empathy/security/code-scanning",
-    "source": "https://github.com/egohygiene/empathy/commit/0d55602a223144c89a8bdd9fdeb3d3d539f63149",
-    "workflow": "https://github.com/egohygiene/empathy/actions/runs/48052837368"
+    "source": "https://github.com/egohygiene/empathy/commit/91cc65565c0d0e41a7cdee163f3026824ce3a0bd",
+    "workflow": "https://github.com/egohygiene/empathy/actions/runs/48054637612"
   },
   "osv": {
     "discovery": {
@@ -168,7 +168,7 @@
       },
       "vulnerabilities": 843
     },
-    "scan_duration_seconds": 29,
+    "scan_duration_seconds": 25,
     "scanner": {
       "name": "osv-scanner",
       "version": "2.5.0"
@@ -184,7 +184,7 @@
   "provenance": {
     "event": "push",
     "run_attempt": 1,
-    "run_id": "48052837368",
+    "run_id": "48054637612",
     "workflow": "\ud83d\udd0d OSV Vulnerability Scan"
   },
   "repository": "egohygiene/empathy",

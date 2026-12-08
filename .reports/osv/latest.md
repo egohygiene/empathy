@@ -1,10 +1,10 @@
 # OSV Vulnerability Scan
 
-- Generated: `2026-12-08T11-46-35Z`
+- Generated: `2026-12-08T11-56-58Z`
 - Repository: `egohygiene/empathy`
-- Commit: `0d55602a223144c89a8bdd9fdeb3d3d539f63149`
+- Commit: `91cc65565c0d0e41a7cdee163f3026824ce3a0bd`
 - Severity gate: `high`
-- Duration: `29s`
+- Duration: `25s`
 
 ## Findings
 
