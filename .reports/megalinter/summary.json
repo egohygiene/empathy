@@ -1,5 +1,5 @@
 {
-  "commit": "8688538ed5202cbbb63f41a0eb432a6d1a65ba46",
+  "commit": "ac000695b10ed09020ad95e618f5900e26e409ea",
   "execution": {
     "message": "MegaLinter returned a failing runner status.",
     "state": "failure"
@@ -12,26 +12,26 @@
     "total": 31
   },
   "freshness": {
-    "expires_at": "2026-12-17T08:11:10Z",
+    "expires_at": "2026-12-17T19:28:37Z",
     "stale_after_days": 8
   },
-  "generated_at": "2026-12-09T08:11:10Z",
+  "generated_at": "2026-12-09T19:28:37Z",
   "links": {
-    "detail": "https://github.com/egohygiene/empathy/tree/8688538ed5202cbbb63f41a0eb432a6d1a65ba46/.reports/megalinter",
+    "detail": "https://github.com/egohygiene/empathy/tree/ac000695b10ed09020ad95e618f5900e26e409ea/.reports/megalinter",
     "security": "https://github.com/egohygiene/empathy/security/code-scanning",
-    "source": "https://github.com/egohygiene/empathy/commit/8688538ed5202cbbb63f41a0eb432a6d1a65ba46",
-    "workflow": "https://github.com/egohygiene/empathy/actions/runs/48257166287"
+    "source": "https://github.com/egohygiene/empathy/commit/ac000695b10ed09020ad95e618f5900e26e409ea",
+    "workflow": "https://github.com/egohygiene/empathy/actions/runs/48384670958"
   },
   "megalinter": {
     "diagnostics": {
-      "errors": 74926,
+      "errors": 74929,
       "warnings": 17
     },
     "execution_error_tools": [],
     "finding_tools": [
       {
         "enforcement": "advisory",
-        "errors": 2770,
+        "errors": 2772,
         "id": "COPYPASTE_JSCPD",
         "status": "warning",
         "warnings": 0
@@ -192,7 +192,7 @@
       },
       {
         "enforcement": "blocking",
-        "errors": 188,
+        "errors": 189,
         "id": "SPELL_LYCHEE",
         "status": "error",
         "warnings": 0
@@ -262,9 +262,9 @@
   },
   "producer": "megalinter",
   "provenance": {
-    "event": "push",
+    "event": "schedule",
     "run_attempt": 1,
-    "run_id": "48257166287",
+    "run_id": "48384670958",
     "workflow": "MegaLinter"
   },
   "repository": "egohygiene/empathy",

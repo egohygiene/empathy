@@ -4,56 +4,56 @@
 
 |  Descriptor   |                                                Linter                                                |Files|Fixed|Errors|Max errors|Warnings|Elapsed time|
 |---------------|------------------------------------------------------------------------------------------------------|----:|----:|-----:|---------:|-------:|-----------:|
-|✅ ACTION      |[actionlint](https://megalinter.io/10.2.0/descriptors/action_actionlint)                              |   19|     |     0|          |       0|       0.54s|
-|✅ ANSIBLE     |[ansible-lint](https://megalinter.io/10.2.0/descriptors/ansible_ansible_lint)                         |  yes|     |    no|          |      no|       7.34s|
-|✅ BASH        |[bash-exec](https://megalinter.io/10.2.0/descriptors/bash_bash_exec)                                  |   12|     |     0|          |       0|       0.06s|
-|✅ BASH        |[shellcheck](https://megalinter.io/10.2.0/descriptors/bash_shellcheck)                                |   12|     |     0|          |       0|       2.05s|
-|✅ BASH        |[shfmt](https://megalinter.io/10.2.0/descriptors/bash_shfmt)                                          |   12|     |     0|          |       0|        0.1s|
-|⚠️ COPYPASTE   |[jscpd](https://megalinter.io/10.2.0/descriptors/copypaste_jscpd)                                     |  yes|     |  2770|          |      no|      21.48s|
-|❌ CSS         |[stylelint](https://megalinter.io/10.2.0/descriptors/css_stylelint)                                   |   25|     |   335|          |       0|       2.12s|
-|❌ DOCKERFILE  |[hadolint](https://megalinter.io/10.2.0/descriptors/dockerfile_hadolint)                              |    2|     |     1|          |       0|       0.25s|
-|❌ EDITORCONFIG|[editorconfig-checker](https://megalinter.io/10.2.0/descriptors/editorconfig_editorconfig_checker)    | 2279|     |     1|          |       0|        2.6s|
-|❌ HTML        |[htmlhint](https://megalinter.io/10.2.0/descriptors/html_htmlhint)                                    |   17|     |   357|          |       0|       1.17s|
-|❌ JAVASCRIPT  |[eslint](https://megalinter.io/10.2.0/descriptors/javascript_eslint)                                  |    3|     |     1|          |       0|       1.25s|
-|❌ JAVASCRIPT  |[prettier](https://megalinter.io/10.2.0/descriptors/javascript_prettier)                              |    3|     |     1|          |       0|       0.29s|
-|❌ JSON        |[jsonlint](https://megalinter.io/10.2.0/descriptors/json_jsonlint)                                    |  226|     |     1|          |       0|       0.24s|
-|❌ JSON        |[npm-package-json-lint](https://megalinter.io/10.2.0/descriptors/json_npm_package_json_lint)          |  yes|     |     1|          |      no|       0.55s|
-|❌ JSON        |[prettier](https://megalinter.io/10.2.0/descriptors/json_prettier)                                    |  226|     |     1|          |       0|       2.85s|
-|❌ JSON        |[v8r](https://megalinter.io/10.2.0/descriptors/json_v8r)                                              |  226|     |     1|          |       0|      115.3s|
-|❌ LATEX       |[chktex](https://megalinter.io/10.2.0/descriptors/latex_chktex)                                       |  298|     | 67774|          |       0|     182.98s|
-|❌ MARKDOWN    |[markdownlint](https://megalinter.io/10.2.0/descriptors/markdown_markdownlint)                        |  338|     |   407|          |       0|       3.13s|
-|⚠️ MARKDOWN    |[markdown-table-formatter](https://megalinter.io/10.2.0/descriptors/markdown_markdown_table_formatter)|  338|     |     1|          |       0|       0.66s|
-|✅ PERL        |[perlcritic](https://megalinter.io/10.2.0/descriptors/perl_perlcritic)                                |    4|     |     0|          |       0|       0.93s|
-|✅ POWERSHELL  |[powershell](https://megalinter.io/10.2.0/descriptors/powershell_powershell)                          |    1|     |     0|          |       0|        1.0s|
-|✅ POWERSHELL  |[powershell_formatter](https://megalinter.io/10.2.0/descriptors/powershell_powershell_formatter)      |    1|     |     0|          |       0|       0.62s|
-|❌ PYTHON      |[bandit](https://megalinter.io/10.2.0/descriptors/python_bandit)                                      |   82|     |     3|          |       0|       3.08s|
-|✅ PYTHON      |[mypy](https://megalinter.io/10.2.0/descriptors/python_mypy)                                          |  yes|     |    no|          |      no|      16.36s|
-|⚠️ PYTHON      |[pylint](https://megalinter.io/10.2.0/descriptors/python_pylint)                                      |   82|     |   289|          |       0|      19.93s|
-|✅ PYTHON      |[pyright](https://megalinter.io/10.2.0/descriptors/python_pyright)                                    |  yes|     |    no|          |      no|       1.52s|
-|❌ PYTHON      |[ruff](https://megalinter.io/10.2.0/descriptors/python_ruff)                                          |   82|     |   716|          |       0|       6.08s|
-|❌ PYTHON      |[ruff-format](https://megalinter.io/10.2.0/descriptors/python_ruff_format)                            |   82|     |     1|          |       0|       0.09s|
-|✅ REPOSITORY  |[betterleaks](https://megalinter.io/10.2.0/descriptors/repository_betterleaks)                        |  yes|     |    no|          |      no|       2.61s|
-|⚠️ REPOSITORY  |[checkov](https://megalinter.io/10.2.0/descriptors/repository_checkov)                                |  yes|     |    58|          |      no|      58.89s|
-|✅ REPOSITORY  |[dustilock](https://megalinter.io/10.2.0/descriptors/repository_dustilock)                            |  yes|     |    no|          |      no|      10.04s|
-|⚠️ REPOSITORY  |[grype](https://megalinter.io/10.2.0/descriptors/repository_grype)                                    |  yes|     |   672|          |      no|     164.39s|
-|✅ REPOSITORY  |[ls-lint](https://megalinter.io/10.2.0/descriptors/repository_ls_lint)                                |  yes|     |    no|          |      no|       1.18s|
-|❌ REPOSITORY  |[secretlint](https://megalinter.io/10.2.0/descriptors/repository_secretlint)                          |  yes|     |     1|          |      no|      15.19s|
-|✅ REPOSITORY  |[syft](https://megalinter.io/10.2.0/descriptors/repository_syft)                                      |  yes|     |    no|          |      no|      12.71s|
-|⚠️ REPOSITORY  |[trivy](https://megalinter.io/10.2.0/descriptors/repository_trivy)                                    |  yes|     |     1|          |      no|      10.01s|
-|✅ REPOSITORY  |[trivy-sbom](https://megalinter.io/10.2.0/descriptors/repository_trivy_sbom)                          |  yes|     |    no|          |      no|      91.06s|
-|✅ REPOSITORY  |[trufflehog](https://megalinter.io/10.2.0/descriptors/repository_trufflehog)                          |  yes|     |    no|          |      no|      16.09s|
-|✅ RUBY        |[rubocop](https://megalinter.io/10.2.0/descriptors/ruby_rubocop)                                      |    1|     |     0|          |       0|       2.78s|
-|❌ RUST        |[clippy](https://megalinter.io/10.2.0/descriptors/rust_clippy)                                        |  yes|     |     1|          |      no|       0.61s|
-|❌ SPELL       |[lychee](https://megalinter.io/10.2.0/descriptors/spell_lychee)                                       |  805|     |   188|          |       0|     102.35s|
-|⚠️ SPELL       |[proselint](https://megalinter.io/10.2.0/descriptors/spell_proselint)                                 |  362|     |  1124|          |       0|      10.54s|
-|⚠️ SPELL       |[vale](https://megalinter.io/10.2.0/descriptors/spell_vale)                                           |  362|     |     1|          |       0|        1.3s|
-|❌ TSX         |[eslint](https://megalinter.io/10.2.0/descriptors/tsx_eslint)                                         |   88|     |     1|          |       0|       0.68s|
-|❌ TYPESCRIPT  |[eslint](https://megalinter.io/10.2.0/descriptors/typescript_eslint)                                  |  146|     |     1|          |       0|       0.78s|
-|❌ TYPESCRIPT  |[prettier](https://megalinter.io/10.2.0/descriptors/typescript_prettier)                              |  146|     |     1|          |       0|       3.92s|
-|✅ XML         |[xmllint](https://megalinter.io/10.2.0/descriptors/xml_xmllint)                                       |    5|     |     0|          |       0|       0.31s|
-|❌ YAML        |[prettier](https://megalinter.io/10.2.0/descriptors/yaml_prettier)                                    |  195|     |     1|          |      17|       2.89s|
-|✅ YAML        |[v8r](https://megalinter.io/10.2.0/descriptors/yaml_v8r)                                              |  195|     |     0|          |       0|      70.71s|
-|❌ YAML        |[yamllint](https://megalinter.io/10.2.0/descriptors/yaml_yamllint)                                    |  195|     |   215|          |       0|      17.98s|
+|✅ ACTION      |[actionlint](https://megalinter.io/10.2.0/descriptors/action_actionlint)                              |   19|     |     0|          |       0|       0.53s|
+|✅ ANSIBLE     |[ansible-lint](https://megalinter.io/10.2.0/descriptors/ansible_ansible_lint)                         |  yes|     |    no|          |      no|       6.54s|
+|✅ BASH        |[bash-exec](https://megalinter.io/10.2.0/descriptors/bash_bash_exec)                                  |   12|     |     0|          |       0|       0.07s|
+|✅ BASH        |[shellcheck](https://megalinter.io/10.2.0/descriptors/bash_shellcheck)                                |   12|     |     0|          |       0|       1.81s|
+|✅ BASH        |[shfmt](https://megalinter.io/10.2.0/descriptors/bash_shfmt)                                          |   12|     |     0|          |       0|       0.03s|
+|⚠️ COPYPASTE   |[jscpd](https://megalinter.io/10.2.0/descriptors/copypaste_jscpd)                                     |  yes|     |  2772|          |      no|      22.34s|
+|❌ CSS         |[stylelint](https://megalinter.io/10.2.0/descriptors/css_stylelint)                                   |   25|     |   335|          |       0|       2.05s|
+|❌ DOCKERFILE  |[hadolint](https://megalinter.io/10.2.0/descriptors/dockerfile_hadolint)                              |    2|     |     1|          |       0|       0.21s|
+|❌ EDITORCONFIG|[editorconfig-checker](https://megalinter.io/10.2.0/descriptors/editorconfig_editorconfig_checker)    | 2279|     |     1|          |       0|       2.32s|
+|❌ HTML        |[htmlhint](https://megalinter.io/10.2.0/descriptors/html_htmlhint)                                    |   17|     |   357|          |       0|       1.07s|
+|❌ JAVASCRIPT  |[eslint](https://megalinter.io/10.2.0/descriptors/javascript_eslint)                                  |    3|     |     1|          |       0|        1.4s|
+|❌ JAVASCRIPT  |[prettier](https://megalinter.io/10.2.0/descriptors/javascript_prettier)                              |    3|     |     1|          |       0|       0.35s|
+|❌ JSON        |[jsonlint](https://megalinter.io/10.2.0/descriptors/json_jsonlint)                                    |  226|     |     1|          |       0|       0.23s|
+|❌ JSON        |[npm-package-json-lint](https://megalinter.io/10.2.0/descriptors/json_npm_package_json_lint)          |  yes|     |     1|          |      no|       0.63s|
+|❌ JSON        |[prettier](https://megalinter.io/10.2.0/descriptors/json_prettier)                                    |  226|     |     1|          |       0|       2.89s|
+|❌ JSON        |[v8r](https://megalinter.io/10.2.0/descriptors/json_v8r)                                              |  226|     |     1|          |       0|     106.16s|
+|❌ LATEX       |[chktex](https://megalinter.io/10.2.0/descriptors/latex_chktex)                                       |  298|     | 67774|          |       0|     173.16s|
+|❌ MARKDOWN    |[markdownlint](https://megalinter.io/10.2.0/descriptors/markdown_markdownlint)                        |  338|     |   407|          |       0|       3.12s|
+|⚠️ MARKDOWN    |[markdown-table-formatter](https://megalinter.io/10.2.0/descriptors/markdown_markdown_table_formatter)|  338|     |     1|          |       0|       0.53s|
+|✅ PERL        |[perlcritic](https://megalinter.io/10.2.0/descriptors/perl_perlcritic)                                |    4|     |     0|          |       0|       0.94s|
+|✅ POWERSHELL  |[powershell](https://megalinter.io/10.2.0/descriptors/powershell_powershell)                          |    1|     |     0|          |       0|       1.04s|
+|✅ POWERSHELL  |[powershell_formatter](https://megalinter.io/10.2.0/descriptors/powershell_powershell_formatter)      |    1|     |     0|          |       0|       0.67s|
+|❌ PYTHON      |[bandit](https://megalinter.io/10.2.0/descriptors/python_bandit)                                      |   82|     |     3|          |       0|       3.85s|
+|✅ PYTHON      |[mypy](https://megalinter.io/10.2.0/descriptors/python_mypy)                                          |  yes|     |    no|          |      no|      15.38s|
+|⚠️ PYTHON      |[pylint](https://megalinter.io/10.2.0/descriptors/python_pylint)                                      |   82|     |   289|          |       0|      19.42s|
+|✅ PYTHON      |[pyright](https://megalinter.io/10.2.0/descriptors/python_pyright)                                    |  yes|     |    no|          |      no|       1.49s|
+|❌ PYTHON      |[ruff](https://megalinter.io/10.2.0/descriptors/python_ruff)                                          |   82|     |   716|          |       0|       5.82s|
+|❌ PYTHON      |[ruff-format](https://megalinter.io/10.2.0/descriptors/python_ruff_format)                            |   82|     |     1|          |       0|       0.07s|
+|✅ REPOSITORY  |[betterleaks](https://megalinter.io/10.2.0/descriptors/repository_betterleaks)                        |  yes|     |    no|          |      no|       2.06s|
+|⚠️ REPOSITORY  |[checkov](https://megalinter.io/10.2.0/descriptors/repository_checkov)                                |  yes|     |    58|          |      no|      53.42s|
+|✅ REPOSITORY  |[dustilock](https://megalinter.io/10.2.0/descriptors/repository_dustilock)                            |  yes|     |    no|          |      no|      15.14s|
+|⚠️ REPOSITORY  |[grype](https://megalinter.io/10.2.0/descriptors/repository_grype)                                    |  yes|     |   672|          |      no|     157.64s|
+|✅ REPOSITORY  |[ls-lint](https://megalinter.io/10.2.0/descriptors/repository_ls_lint)                                |  yes|     |    no|          |      no|       1.09s|
+|❌ REPOSITORY  |[secretlint](https://megalinter.io/10.2.0/descriptors/repository_secretlint)                          |  yes|     |     1|          |      no|      13.27s|
+|✅ REPOSITORY  |[syft](https://megalinter.io/10.2.0/descriptors/repository_syft)                                      |  yes|     |    no|          |      no|       7.79s|
+|⚠️ REPOSITORY  |[trivy](https://megalinter.io/10.2.0/descriptors/repository_trivy)                                    |  yes|     |     1|          |      no|      21.21s|
+|✅ REPOSITORY  |[trivy-sbom](https://megalinter.io/10.2.0/descriptors/repository_trivy_sbom)                          |  yes|     |    no|          |      no|      89.66s|
+|✅ REPOSITORY  |[trufflehog](https://megalinter.io/10.2.0/descriptors/repository_trufflehog)                          |  yes|     |    no|          |      no|       8.78s|
+|✅ RUBY        |[rubocop](https://megalinter.io/10.2.0/descriptors/ruby_rubocop)                                      |    1|     |     0|          |       0|       2.86s|
+|❌ RUST        |[clippy](https://megalinter.io/10.2.0/descriptors/rust_clippy)                                        |  yes|     |     1|          |      no|       0.43s|
+|❌ SPELL       |[lychee](https://megalinter.io/10.2.0/descriptors/spell_lychee)                                       |  805|     |   189|          |       0|     111.56s|
+|⚠️ SPELL       |[proselint](https://megalinter.io/10.2.0/descriptors/spell_proselint)                                 |  362|     |  1124|          |       0|        9.2s|
+|⚠️ SPELL       |[vale](https://megalinter.io/10.2.0/descriptors/spell_vale)                                           |  362|     |     1|          |       0|       1.18s|
+|❌ TSX         |[eslint](https://megalinter.io/10.2.0/descriptors/tsx_eslint)                                         |   88|     |     1|          |       0|       0.48s|
+|❌ TYPESCRIPT  |[eslint](https://megalinter.io/10.2.0/descriptors/typescript_eslint)                                  |  146|     |     1|          |       0|       0.46s|
+|❌ TYPESCRIPT  |[prettier](https://megalinter.io/10.2.0/descriptors/typescript_prettier)                              |  146|     |     1|          |       0|       4.17s|
+|✅ XML         |[xmllint](https://megalinter.io/10.2.0/descriptors/xml_xmllint)                                       |    5|     |     0|          |       0|       0.32s|
+|❌ YAML        |[prettier](https://megalinter.io/10.2.0/descriptors/yaml_prettier)                                    |  195|     |     1|          |      17|        3.3s|
+|✅ YAML        |[v8r](https://megalinter.io/10.2.0/descriptors/yaml_v8r)                                              |  195|     |     0|          |       0|      65.56s|
+|❌ YAML        |[yamllint](https://megalinter.io/10.2.0/descriptors/yaml_yamllint)                                    |  195|     |   215|          |       0|      16.96s|
 
 ## Detailed Issues
 
@@ -116,7 +116,7 @@
 [manager]	WARNING	Test in comment: argv is not a test name or id, ignoring
 [manager]	WARNING	Test in comment: no is not a test name or id, ignoring
 [manager]	WARNING	Test in comment: shell is not a test name or id, ignoring
-Run started:2026-12-09 08:07:35.090310+00:00
+Run started:2026-12-09 19:25:13.978887+00:00
 
 Test results:
 >> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
@@ -1161,7 +1161,7 @@ Require stack:
     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
     at Module.require (node:internal/modules/cjs/loader:1713:12)
     at require (node:internal/modules/helpers:318:16)
-    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1796803520860:25:21
+    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1796844181491:25:21
     at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
 
 
@@ -1202,7 +1202,7 @@ Require stack:
     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
     at Module.require (node:internal/modules/cjs/loader:1713:12)
     at require (node:internal/modules/helpers:318:16)
-    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1796803520860:25:21
+    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1796844181491:25:21
     at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
 
 
@@ -1242,7 +1242,7 @@ Require stack:
     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
     at Module.require (node:internal/modules/cjs/loader:1713:12)
     at require (node:internal/modules/helpers:318:16)
-    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1796803520860:25:21
+    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1796844181491:25:21
     at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
 
 
@@ -1276,7 +1276,7 @@ holon/packs/react-vite/template/infra/docker/Dockerfile:9 DL3025 warning: Use ar
 <summary>❌ HTML / htmlhint - 357 errors</summary>
 
 ```
-^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
+The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
       L52 |<span class="index_main"><a href="help.html">DOCS</a></span>
                 ^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
       L53 |<div class="index_indent">
@@ -1594,9 +1594,9 @@ holon/packs/react-vite/template/infra/docker/Dockerfile:9 DL3025 warning: Use ar
 
    Config loaded: egolint/.config/lint/html/htmlhint.json
 
-Scanned 17 files, found 357 errors in 12 files (99 ms)
+Scanned 17 files, found 357 errors in 12 files (124 ms)
 
-(Truncated to last 25806 characters out of 67198)
+(Truncated to last 25806 characters out of 67199)
 ```
 
 </details>
@@ -1717,12 +1717,10 @@ Unexpected token "/"
 </details>
 
 <details>
-<summary>❌ SPELL / lychee - 188 errors</summary>
+<summary>❌ SPELL / lychee - 189 errors</summary>
 
 ```
-ect
-[ERROR] file://holon/packs/readme/templates/profile/%7B%7BLAYER_THREE_EVIDENCE_URL%7D%7D (at 128:59) | File not found. Check if file exists and path is correct
-[ERROR] file://holon/packs/readme/templates/profile/%7B%7BLAYER_TWO_EVIDENCE_URL%7D%7D (at 127:55) | File not found. Check if file exists and path is correct
+acks/readme/templates/profile/%7B%7BLAYER_TWO_EVIDENCE_URL%7D%7D (at 127:55) | File not found. Check if file exists and path is correct
 [ERROR] file://holon/packs/readme/templates/profile/%7B%7BPLATFORM_EVIDENCE_URL%7D%7D (at 138:64) | File not found. Check if file exists and path is correct
 [ERROR] file://holon/packs/readme/templates/profile/%7B%7BPORTFOLIO_URL%7D%7D (at 40:1) | File not found. Check if file exists and path is correct
 [ERROR] file://holon/packs/readme/templates/profile/%7B%7BPROFESSIONAL_PROFILE_URL%7D%7D (at 40:61) | File not found. Check if file exists and path is correct
@@ -1782,8 +1780,13 @@ Errors in mindgarden/contracts/publish-profile.schema.json
 [ERROR] https://github/ (at 42:20) | Connection failed. Check network connectivity and firewall settings
 
 Errors in package.json
-[404] https://egohygiene.io/ (at 17:16) | Error (cached)
+[404] https://egohygiene.io/ (at 17:16) | Rejected status code: 404 Not Found
 [404] https://egohygiene.io/ (at 30:13) | Error (cached)
+
+Redirects in package.json
+https://github.com/egohygiene/empathy.git --[301]--> https://github.com/egohygiene/empathy
+https://json.schemastore.org/package.json --[301]--> https://www.schemastore.org/package.json
+
 
 Errors in schemas/repository-foundation-catalog.v1.schema.json
 [404] https://egohygiene.io/schemas/empathy/repository-foundation-catalog.v1.schema.json (at 3:11) | Rejected status code: 404 Not Found
@@ -1804,14 +1807,14 @@ Host: github.com
   Total requests: 477
   Successful: 461 (96.6%)
   Client errors (4xx): 16
-  Median response time: 478ms
+  Median response time: 492ms
   Cache hit rate: 35.0%
   Cache hits: 167, misses: 310
 
 Host: json.schemastore.org
   Total requests: 99
   Successful: 99 (100.0%)
-  Median response time: 130ms
+  Median response time: 72ms
   Cache hit rate: 88.9%
   Cache hits: 88, misses: 11
 
@@ -1819,7 +1822,7 @@ Host: megalinter.io
   Total requests: 75
   Successful: 74 (98.7%)
   Client errors (4xx): 1
-  Median response time: 78ms
+  Median response time: 46ms
   Cache hit rate: 5.3%
   Cache hits: 4, misses: 71
 
@@ -1827,7 +1830,7 @@ Host: raw.githubusercontent.com
   Total requests: 39
   Successful: 38 (97.4%)
   Client errors (4xx): 1
-  Median response time: 93ms
+  Median response time: 61ms
   Cache hit rate: 30.8%
   Cache hits: 12, misses: 27
 
@@ -1835,21 +1838,21 @@ Host: egohygiene.github.io
   Total requests: 26
   Successful: 19 (73.1%)
   Client errors (4xx): 7
-  Median response time: 109ms
+  Median response time: 76ms
   Cache hit rate: 61.5%
   Cache hits: 16, misses: 10
 
 Host: img.shields.io
   Total requests: 21
   Successful: 21 (100.0%)
-  Median response time: 107ms
+  Median response time: 155ms
   Cache hit rate: 4.8%
   Cache hits: 1, misses: 20
 
 Host: json-schema.org
   Total requests: 19
   Successful: 19 (100.0%)
-  Median response time: 318ms
+  Median response time: 69ms
   Cache hit rate: 94.7%
   Cache hits: 18, misses: 1
 
@@ -1857,7 +1860,7 @@ Host: creativecommons.org
   Total requests: 15
   Successful: 14 (93.3%)
   Client errors (4xx): 1
-  Median response time: 252ms
+  Median response time: 162ms
   Cache hit rate: 66.7%
   Cache hits: 10, misses: 5
 
@@ -1865,85 +1868,85 @@ Host: egohygiene.io
   Total requests: 13
   Successful: 7 (53.8%)
   Client errors (4xx): 6
-  Median response time: 50ms
+  Median response time: 37ms
   Cache hit rate: 53.8%
   Cache hits: 7, misses: 6
 
 Host: taskfile.dev
   Total requests: 12
   Successful: 12 (100.0%)
-  Median response time: 129ms
+  Median response time: 37ms
   Cache hit rate: 75.0%
   Cache hits: 9, misses: 3
-
-Host: www.overleaf.com
-  Total requests: 11
-  Successful: 11 (100.0%)
-  Median response time: 81ms
-  Cache hit rate: 9.1%
-  Cache hits: 1, misses: 10
 
 Host: www.schemastore.org
   Total requests: 11
   Successful: 11 (100.0%)
-  Median response time: 65ms
+  Median response time: 29ms
   Cache hit rate: 36.4%
   Cache hits: 4, misses: 7
+
+Host: www.overleaf.com
+  Total requests: 11
+  Successful: 11 (100.0%)
+  Median response time: 51ms
+  Cache hit rate: 9.1%
+  Cache hits: 1, misses: 10
 
 Host: docs.github.com
   Total requests: 10
   Successful: 8 (80.0%)
   Client errors (4xx): 2
-  Median response time: 324ms
+  Median response time: 50ms
   Cache hit rate: 20.0%
   Cache hits: 2, misses: 8
 
 Host: sourceforge.net
   Total requests: 9
   Successful: 9 (100.0%)
-  Median response time: 522ms
+  Median response time: 503ms
   Cache hit rate: 55.6%
   Cache hits: 5, misses: 4
 
 Host: scripts.sil.org
   Total requests: 9
   Successful: 9 (100.0%)
-  Median response time: 521ms
+  Median response time: 833ms
   Cache hit rate: 88.9%
   Cache hits: 8, misses: 1
 
 Host: i.creativecommons.org
   Total requests: 8
   Successful: 8 (100.0%)
-  Median response time: 165ms
+  Median response time: 120ms
   Cache hit rate: 87.5%
   Cache hits: 7, misses: 1
 
 Host: www.latextemplates.com
   Total requests: 7
   Successful: 7 (100.0%)
-  Median response time: 77ms
+  Median response time: 207ms
   Cache hit rate: 42.9%
   Cache hits: 3, misses: 4
-
-Host: jdujava.github.io
-  Total requests: 6
-  Successful: 6 (100.0%)
-  Median response time: 179ms
-  Cache hit rate: 50.0%
-  Cache hits: 3, misses: 3
 
 Host: www.latex-project.org
   Total requests: 6
   Successful: 6 (100.0%)
-  Median response time: 501ms
+  Median response time: 437ms
+  Cache hit rate: 50.0%
+  Cache hits: 3, misses: 3
+
+Host: jdujava.github.io
+  Total requests: 6
+  Successful: 6 (100.0%)
+  Median response time: 127ms
   Cache hit rate: 50.0%
   Cache hits: 3, misses: 3
 
 Host: sflogo.sourceforge.net
   Total requests: 6
   Successful: 6 (100.0%)
-  Median response time: 183ms
+  Median response time: 178ms
   Cache hit rate: 66.7%
   Cache hits: 4, misses: 2
 
@@ -1951,7 +1954,7 @@ Host: git-scm.com
   Total requests: 5
   Successful: 4 (80.0%)
   Client errors (4xx): 1
-  Median response time: 66ms
+  Median response time: 72ms
   Cache hit rate: 40.0%
   Cache hits: 2, misses: 3
 
@@ -1959,12 +1962,12 @@ Host: api.github.com
   Total requests: 4
   Successful: 3 (75.0%)
   Client errors (4xx): 1
-  Median response time: 114ms
+  Median response time: 128ms
 
 Host: www.fontawesome.io
   Total requests: 4
   Successful: 4 (100.0%)
-  Median response time: 218ms
+  Median response time: 232ms
   Cache hit rate: 75.0%
   Cache hits: 3, misses: 1
 
@@ -1972,38 +1975,36 @@ Host: registry.npmjs.org
   Total requests: 4
   Successful: 3 (75.0%)
   Client errors (4xx): 1
-  Median response time: 165ms
+  Median response time: 156ms
   Cache hit rate: 25.0%
   Cache hits: 1, misses: 3
-
-Host: vite.dev
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 149ms
-
-Host: www.checkov.io
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 121ms
-  Cache hit rate: 33.3%
-  Cache hits: 1, misses: 2
 
 Host: api.star-history.com
   Total requests: 3
   Successful: 3 (100.0%)
-  Median response time: 625ms
+  Median response time: 796ms
   Cache hit rate: 33.3%
   Cache hits: 1, misses: 2
 
-Host: dart.dev
+Host: www.ctan.org
   Total requests: 3
   Successful: 3 (100.0%)
-  Median response time: 76ms
+  Median response time: 609ms
+
+Host: vite.dev
+  Total requests: 3
+  Successful: 3 (100.0%)
+  Median response time: 42ms
+
+Host: i.imgur.com
+  Total requests: 3
+  Successful: 3 (100.0%)
+  Median response time: 149ms
 
 Host: www.apache.org
   Total requests: 3
   Successful: 3 (100.0%)
-  Median response time: 77ms
+  Median response time: 125ms
   Cache hit rate: 33.3%
   Cache hits: 1, misses: 2
 
@@ -2016,312 +2017,244 @@ Host: www.apostrophiclab.com
 Host: pypi.org
   Total requests: 3
   Successful: 3 (100.0%)
-  Median response time: 46ms
+  Median response time: 17ms
 
-Host: i.imgur.com
+Host: dart.dev
   Total requests: 3
   Successful: 3 (100.0%)
-  Median response time: 13ms
+  Median response time: 128ms
 
-Host: www.ctan.org
+Host: www.checkov.io
   Total requests: 3
   Successful: 3 (100.0%)
-  Median response time: 729ms
-
-Host: www.amazon.ca
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 78ms
-
-Host: typedoc.org
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 64ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: unpkg.com
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 82ms
-
-Host: yamllint.readthedocs.io
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 73ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: eslint.org
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 142ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: paypal.me
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 882ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: info.arxiv.org
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 161ms
-
-Host: www.vel.nz
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 620ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: www.nongnu.org
-  Total requests: 2
-  Successful: 1 (50.0%)
-  Rate limited: 1 (429 Too Many Requests)
-  Median response time: 167ms
+  Median response time: 70ms
+  Cache hit rate: 33.3%
+  Cache hits: 1, misses: 2
 
 Host: docs.ansible.com
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 55ms
+  Median response time: 122ms
 
-Host: commons.wikimedia.org
+Host: developer.salesforce.com
+  Total requests: 2
+  Successful: 1 (50.0%)
+  Client errors (4xx): 1
+  Median response time: 101ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: www.sharelatex.com
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 80ms
+  Median response time: 77ms
+
+Host: aquasecurity.github.io
+  Total requests: 2
+  Successful: 1 (50.0%)
+  Client errors (4xx): 1
+  Median response time: 498ms
+
+Host: typedoc.org
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 55ms
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
 
 Host: en.wikipedia.org
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 165ms
+  Median response time: 141ms
 
-Host: www.sharelatex.com
+Host: www.nongnu.org
+  Total requests: 2
+  Successful: 1 (50.0%)
+  Rate limited: 1 (429 Too Many Requests)
+  Median response time: 123ms
+
+Host: web.archive.org
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 176ms
+  Median response time: 3251ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
 
-Host: www.cyrius.com
+Host: tex.stackexchange.com
+  Total requests: 2
+  Successful: 0 (0.0%)
+  Client errors (4xx): 2
+  Median response time: 93ms
+
+Host: reuse.software
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 404ms
+  Median response time: 706ms
+
+Host: info.arxiv.org
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 69ms
+
+Host: www.vel.nz
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 658ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: www.amazon.ca
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 115ms
+
+Host: unpkg.com
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 133ms
+
+Host: femto-physique.fr
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 248ms
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
 
 Host: prettier.io
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 270ms
+  Median response time: 278ms
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
 
-Host: web.archive.org
+Host: commons.wikimedia.org
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 4443ms
+  Median response time: 73ms
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
 
 Host: arxiv.org
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 38ms
-
-Host: aquasecurity.github.io
-  Total requests: 2
-  Successful: 1 (50.0%)
-  Client errors (4xx): 1
-  Median response time: 132ms
-
-Host: tex.stackexchange.com
-  Total requests: 2
-  Successful: 0 (0.0%)
-  Client errors (4xx): 2
-  Median response time: 102ms
-
-Host: www.mff.cuni.cz
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 624ms
-
-Host: reuse.software
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 854ms
-
-Host: clang.llvm.org
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 177ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: femto-physique.fr
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 461ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: developer.salesforce.com
-  Total requests: 2
-  Successful: 1 (50.0%)
-  Client errors (4xx): 1
-  Median response time: 76ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
+  Median response time: 26ms
 
 Host: oss.anchore.com
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 249ms
+  Median response time: 290ms
 
-Host: zizmor.sh
+Host: www.mff.cuni.cz
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 544ms
+
+Host: clang.llvm.org
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 230ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: www.cyrius.com
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 326ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: eslint.org
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 167ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: yamllint.readthedocs.io
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 120ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: paypal.me
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 611ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: www.businessinsider.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 150ms
-
-Host: debarghyadas.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 319ms
-
-Host: www.hadilaksono.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 152ms
-
-Host: prowritingaid.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 201ms
-
-Host: clearlydefined.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 315ms
+  Median response time: 120ms
 
 Host: www.wnd.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 97ms
-
-Host: docs.stoplight.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 349ms
-
-Host: realm.github.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 132ms
-
-Host: turborepo.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 263ms
-
-Host: www.smashingmagazine.com
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 198ms
-
-Host: github.blog
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 382ms
-
-Host: htmlhint.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 136ms
-
-Host: fontawesome.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 40ms
-
-Host: stylelint.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 266ms
-
-Host: ansible.readthedocs.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 184ms
-
-Host: developercertificate.org
-  Total requests: 1
-  Successful: 1 (100.0%)
   Median response time: 79ms
 
-Host: sahiljhawar.in
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 171ms
-
-Host: golangci-lint.run
+Host: cyclonedx.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 84ms
-
-Host: trivy.dev
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 376ms
-
-Host: docs.rubocop.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 160ms
-
-Host: install.python-poetry.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 114ms
-
-Host: chris48s.github.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 251ms
-
-Host: latexindentpl.readthedocs.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 454ms
-
-Host: kiwiirc.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 523ms
-
-Host: www.ssw.com.au
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 1896ms
-
-Host: micahrich.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 460ms
-
-Host: checkstyle.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 131ms
+  Median response time: 253ms
 
 Host: psalm.dev
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 207ms
+  Median response time: 243ms
+
+Host: www.tilburgsciencehub.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 857ms
+
+Host: fonts.google.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 205ms
+
+Host: micahrich.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 273ms
+
+Host: ansible.readthedocs.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 245ms
+
+Host: tug.ctan.org
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 318ms
+
+Host: rubystyle.guide
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 123ms
+
+Host: goss.rocks
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 140ms
+
+Host: autofix.ci
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 225ms
+
+Host: git-lfs.github.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 76ms
+
+Host: intellij-support.jetbrains.com
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 67ms
 
 Host: apostrophiclab.pedroreina.net
   Total requests: 1
@@ -2329,267 +2262,328 @@ Host: apostrophiclab.pedroreina.net
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
 
-Host: thetechresume.com
+Host: docs.stoplight.io
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 289ms
+  Median response time: 288ms
 
-Host: google.github.io
+Host: developercertificate.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 385ms
+  Median response time: 250ms
 
-Host: www.chrisbehr.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 216ms
-
-Host: openapi.vercel.sh
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 114ms
-
-Host: www.indeed.com
+Host: sahiljhawar.in
   Total requests: 1
   Successful: 0 (0.0%)
   Client errors (4xx): 1
-  Median response time: 63ms
+  Median response time: 105ms
 
-Host: www.tylerfinck.com
+Host: dev.to
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 2020ms
+  Median response time: 33ms
 
-Host: www.grammarly.com
+Host: www.hadilaksono.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 218ms
+  Median response time: 248ms
 
-Host: osv.dev
+Host: www.linkedin.com
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Median response time: 206ms
+
+Host: realm.github.io
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 409ms
-
-Host: semver.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 224ms
-
-Host: phpstan.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 116ms
-
-Host: docker.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 136ms
-
-Host: resumake.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 215ms
+  Median response time: 59ms
 
 Host: enhancv.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 159ms
-
-Host: fonts.google.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 341ms
-
-Host: scancode-toolkit.readthedocs.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 142ms
-
-Host: api.clearlydefined.io
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 346ms
-
-Host: trufflesecurity.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 463ms
-
-Host: pnpm.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 163ms
-
-Host: www.reddit.com
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 82ms
-
-Host: img.youtube.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 198ms
-
-Host: securityscorecards.dev
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 168ms
-
-Host: hemingwayapp.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 118ms
-
-Host: autofix.ci
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 196ms
-
-Host: goss.rocks
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 468ms
-
-Host: git-lfs.github.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 175ms
-
-Host: biomejs.dev
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 389ms
-
-Host: mirrors.ctan.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 532ms
-
-Host: rubocop.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 158ms
-
-Host: licensebuttons.net
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 14ms
-
-Host: rubystyle.guide
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 197ms
-
-Host: cyclonedx.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 112ms
-
-Host: intellij-support.jetbrains.com
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 111ms
-
-Host: api.scorecard.dev
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 129ms
-
-Host: www.writelatex.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 172ms
-
-Host: raku.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 782ms
-
-Host: www.latofonts.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 594ms
-
-Host: recodehive.github.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 150ms
+  Median response time: 63ms
 
 Host: agentskills.io
   Total requests: 1
   Successful: 1 (100.0%)
   Median response time: 152ms
 
-Host: www.tilburgsciencehub.com
+Host: www.ssw.com.au
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 1496ms
+  Median response time: 1699ms
 
-Host: pmd.github.io
+Host: www.writelatex.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 134ms
+  Median response time: 145ms
 
-Host: protobuf.dev
+Host: kiwiirc.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 121ms
+  Median response time: 448ms
 
-Host: ls-lint.org
+Host: www.grammarly.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 283ms
+  Median response time: 166ms
 
-Host: tug.ctan.org
+Host: biomejs.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 105ms
+
+Host: htmlhint.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 238ms
+
+Host: www.reddit.com
   Total requests: 1
   Successful: 0 (0.0%)
   Client errors (4xx): 1
-  Median response time: 254ms
+  Median response time: 27ms
 
-Host: www.linkedin.com
+Host: hemingwayapp.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 166ms
+
+Host: prowritingaid.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 260ms
+
+Host: checkstyle.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 98ms
+
+Host: www.tylerfinck.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 1408ms
+
+Host: www.smashingmagazine.com
   Total requests: 1
   Successful: 0 (0.0%)
-  Median response time: 200ms
+  Client errors (4xx): 1
+  Median response time: 218ms
 
-Host: v3.tailwindcss.com
+Host: chris48s.github.io
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 116ms
+  Median response time: 72ms
 
-Host: dev.to
+Host: docs.rubocop.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 78ms
+  Median response time: 62ms
 
-Host: www.businessinsider.com
+Host: www.latofonts.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 107ms
+  Median response time: 566ms
+
+Host: licensebuttons.net
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 12ms
+
+Host: phpstan.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 44ms
 
 Host: www.rubyschema.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 150ms
+  Median response time: 209ms
 
-Host: www.paypal.me
+Host: latexindentpl.readthedocs.io
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 488ms
+  Median response time: 298ms
+
+Host: api.clearlydefined.io
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 159ms
+
+Host: pnpm.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 102ms
+
+Host: scancode-toolkit.readthedocs.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 322ms
+
+Host: github.blog
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 48ms
+
+Host: google.github.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 48ms
+
+Host: fontawesome.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 53ms
+
+Host: trufflesecurity.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 656ms
+
+Host: protobuf.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 138ms
+
+Host: rubocop.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 79ms
+
+Host: trivy.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 206ms
+
+Host: www.indeed.com
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 28ms
+
+Host: recodehive.github.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 83ms
+
+Host: resumake.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 269ms
+
+Host: thetechresume.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 250ms
+
+Host: zizmor.sh
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 88ms
 
 Host: humanstxt.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 608ms
+  Median response time: 509ms
 
-Host: github
-  Total requests: 0
-  Successful: 0 (100.0%)
+Host: ls-lint.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 282ms
 
-Host: x-access-token
+Host: install.python-poetry.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 204ms
+
+Host: www.chrisbehr.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 161ms
+
+Host: v3.tailwindcss.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 168ms
+
+Host: securityscorecards.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 128ms
+
+Host: raku.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 456ms
+
+Host: img.youtube.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 43ms
+
+Host: osv.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 125ms
+
+Host: pmd.github.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 44ms
+
+Host: semver.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 69ms
+
+Host: golangci-lint.run
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 166ms
+
+Host: turborepo.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 163ms
+
+Host: api.scorecard.dev
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 134ms
+
+Host: www.paypal.me
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 565ms
+
+Host: docker.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 47ms
+
+Host: debarghyadas.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 284ms
+
+Host: stylelint.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 132ms
+
+Host: clearlydefined.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 143ms
+
+Host: openapi.vercel.sh
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 89ms
+
+Host: www.youtube.com
   Total requests: 0
   Successful: 0 (100.0%)
 
@@ -2597,15 +2591,23 @@ Host: 2by22.blog
   Total requests: 0
   Successful: 0 (100.0%)
 
-Host: www.businessinsider.my
-  Total requests: 0
-  Successful: 0 (100.0%)
-
 Host: texdoc.net
   Total requests: 0
   Successful: 0 (100.0%)
 
-Host: www.youtube.com
+Host: www.businessinsider.my
+  Total requests: 0
+  Successful: 0 (100.0%)
+
+Host: mirrors.ctan.org
+  Total requests: 0
+  Successful: 0 (100.0%)
+
+Host: github
+  Total requests: 0
+  Successful: 0 (100.0%)
+
+Host: x-access-token
   Total requests: 0
   Successful: 0 (100.0%)
 
@@ -2617,7 +2619,7 @@ Host: egohygiene.dev
   Total requests: 0
   Successful: 0 (100.0%)
 
-(Truncated to last 25806 characters out of 242022)
+(Truncated to last 25806 characters out of 242159)
 ```
 
 </details>
@@ -4927,75 +4929,75 @@ pnpm-workspace.yaml
 raform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 337
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-09 08:06:19,915 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 338
+2026-12-09 19:23:57,721 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 338
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-09 08:06:19,915 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 363
+2026-12-09 19:23:57,721 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 363
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-09 08:06:19,915 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 364
+2026-12-09 19:23:57,721 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 364
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-09 08:06:19,915 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 381
+2026-12-09 19:23:57,721 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 381
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-09 08:06:19,915 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 382
+2026-12-09 19:23:57,721 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 382
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-09 08:06:19,915 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 409
+2026-12-09 19:23:57,721 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 409
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-09 08:06:19,915 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 410
+2026-12-09 19:23:57,724 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 410
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-09 08:06:19,918 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 427
+2026-12-09 19:23:57,725 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 427
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-09 08:06:19,919 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 428
+2026-12-09 19:23:57,725 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 428
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-09 08:06:19,919 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 457
+2026-12-09 19:23:57,725 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 457
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-09 08:06:19,919 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 458
+2026-12-09 19:23:57,725 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 458
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-09 08:06:20,166 [MainThread  ] [INFO ]  Creating vertices
-2026-12-09 08:06:20,166 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 0 vertices
-2026-12-09 08:06:20,166 [MainThread  ] [INFO ]  Creating edges
-2026-12-09 08:06:20,166 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 0 edges
-2026-12-09 08:06:20,218 [MainThread  ] [INFO ]  Starting download of modules of length 0
-2026-12-09 08:06:20,306 [MainThread  ] [INFO ]  creating Kubernetes graph
-2026-12-09 08:06:20,358 [MainThread  ] [INFO ]  Successfully created Kubernetes graph
-2026-12-09 08:06:20,388 [MainThread  ] [INFO ]  Creating Serverless graph
-2026-12-09 08:06:20,389 [MainThread  ] [INFO ]  Successfully created Serverless graph (0 vertices)
-2026-12-09 08:06:20,515 [MainThread  ] [INFO ]  creating CloudFormation graph
-2026-12-09 08:06:20,516 [MainThread  ] [INFO ]  [CloudformationLocalGraph] created 1 vertices
-2026-12-09 08:06:20,533 [MainThread  ] [INFO ]  Creating ARM graph
-2026-12-09 08:06:20,539 [MainThread  ] [INFO ]  Successfully created ARM graph
-2026-12-09 08:06:20,541 [MainThread  ] [INFO ]  [CloudformationLocalGraph] created 0 edges
-2026-12-09 08:06:20,541 [MainThread  ] [INFO ]  Rendering variables, graph has 1 vertices and 0 edges
-2026-12-09 08:06:20,547 [MainThread  ] [INFO ]  Successfully created CloudFormation graph
-2026-12-09 08:06:20,568 [MainThread  ] [INFO ]  Creating Dockerfile graph
-2026-12-09 08:06:20,581 [MainThread  ] [INFO ]  Successfully created Dockerfile graph
-2026-12-09 08:06:20,883 [MainThread  ] [INFO ]  Building graph from parsed module
-2026-12-09 08:06:20,888 [MainThread  ] [INFO ]  Creating vertices
-2026-12-09 08:06:20,888 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 12 vertices
-2026-12-09 08:06:20,893 [MainThread  ] [INFO ]  Creating edges
-2026-12-09 08:06:20,894 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 4 edges
-2026-12-09 08:06:20,894 [MainThread  ] [INFO ]  Rendering variables, graph has 12 vertices and 4 edges
-2026-12-09 08:06:20,950 [MainThread  ] [INFO ]  Building cross variable edges
-2026-12-09 08:06:20,950 [MainThread  ] [INFO ]  Found 0 cross variable edges
-2026-12-09 08:06:20,950 [MainThread  ] [INFO ]  Building S3 edges name references
-2026-12-09 08:06:20,950 [MainThread  ] [INFO ]  Found 0 S3 name references edges
-2026-12-09 08:06:41,557 [MainThread  ] [INFO ]  Creating GitHubActions graph
-2026-12-09 08:06:41,558 [MainThread  ] [INFO ]  Successfully created GitHubActions graph
-2026-12-09 08:06:42,141 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/vacuum/openapi.yml has the wrong type <class 'dict'>
-2026-12-09 08:06:42,142 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/kubernetes/valid-deployment.yml has the wrong type <class 'dict'>
-2026-12-09 08:06:42,142 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml has the wrong type <class 'dict'>
-2026-12-09 08:06:42,142 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/tekton-lint/task.yaml has the wrong type <class 'dict'>
-2026-12-09 08:06:42,142 [MainThread  ] [INFO ]  Creating Ansible graph
-2026-12-09 08:06:42,143 [MainThread  ] [INFO ]  Successfully created Ansible graph
+2026-12-09 19:23:57,911 [MainThread  ] [INFO ]  Starting download of modules of length 0
+2026-12-09 19:23:58,018 [MainThread  ] [INFO ]  Creating Serverless graph
+2026-12-09 19:23:58,018 [MainThread  ] [INFO ]  Successfully created Serverless graph (0 vertices)
+2026-12-09 19:23:58,054 [MainThread  ] [INFO ]  Creating ARM graph
+2026-12-09 19:23:58,070 [MainThread  ] [INFO ]  Successfully created ARM graph
+2026-12-09 19:23:58,076 [MainThread  ] [INFO ]  creating Kubernetes graph
+2026-12-09 19:23:58,104 [MainThread  ] [INFO ]  Creating Dockerfile graph
+2026-12-09 19:23:58,113 [MainThread  ] [INFO ]  Successfully created Dockerfile graph
+2026-12-09 19:23:58,117 [MainThread  ] [INFO ]  Successfully created Kubernetes graph
+2026-12-09 19:23:58,192 [MainThread  ] [INFO ]  creating CloudFormation graph
+2026-12-09 19:23:58,195 [MainThread  ] [INFO ]  Creating vertices
+2026-12-09 19:23:58,196 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 0 vertices
+2026-12-09 19:23:58,196 [MainThread  ] [INFO ]  Creating edges
+2026-12-09 19:23:58,196 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 0 edges
+2026-12-09 19:23:58,208 [MainThread  ] [INFO ]  [CloudformationLocalGraph] created 1 vertices
+2026-12-09 19:23:58,209 [MainThread  ] [INFO ]  [CloudformationLocalGraph] created 0 edges
+2026-12-09 19:23:58,209 [MainThread  ] [INFO ]  Rendering variables, graph has 1 vertices and 0 edges
+2026-12-09 19:23:58,223 [MainThread  ] [INFO ]  Successfully created CloudFormation graph
+2026-12-09 19:23:58,535 [MainThread  ] [INFO ]  Building graph from parsed module
+2026-12-09 19:23:58,557 [MainThread  ] [INFO ]  Creating vertices
+2026-12-09 19:23:58,557 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 12 vertices
+2026-12-09 19:23:58,557 [MainThread  ] [INFO ]  Creating edges
+2026-12-09 19:23:58,559 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 4 edges
+2026-12-09 19:23:58,559 [MainThread  ] [INFO ]  Rendering variables, graph has 12 vertices and 4 edges
+2026-12-09 19:23:58,577 [MainThread  ] [INFO ]  Building cross variable edges
+2026-12-09 19:23:58,577 [MainThread  ] [INFO ]  Found 0 cross variable edges
+2026-12-09 19:23:58,577 [MainThread  ] [INFO ]  Building S3 edges name references
+2026-12-09 19:23:58,577 [MainThread  ] [INFO ]  Found 0 S3 name references edges
+2026-12-09 19:24:17,493 [MainThread  ] [INFO ]  Creating GitHubActions graph
+2026-12-09 19:24:17,494 [MainThread  ] [INFO ]  Successfully created GitHubActions graph
+2026-12-09 19:24:17,573 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/vacuum/openapi.yml has the wrong type <class 'dict'>
+2026-12-09 19:24:17,576 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/kubernetes/valid-deployment.yml has the wrong type <class 'dict'>
+2026-12-09 19:24:17,576 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml has the wrong type <class 'dict'>
+2026-12-09 19:24:17,577 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/tekton-lint/task.yaml has the wrong type <class 'dict'>
+2026-12-09 19:24:17,577 [MainThread  ] [INFO ]  Creating Ansible graph
+2026-12-09 19:24:17,577 [MainThread  ] [INFO ]  Successfully created Ansible graph
 cloudformation scan results:
 
 Passed checks: 7, Failed checks: 2, Skipped checks: 0
@@ -5008,6 +5010,22 @@ Check: CKV_AWS_21: "Ensure the S3 bucket has versioning enabled"
 	FAILED for resource: AWS::S3::Bucket.ExampleBucket
 	File: /egolint/tests/fixtures/cloudformation/valid-template.yml:7-20
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-16-enable-versioning
+terraform_plan scan results:
+
+Passed checks: 0, Failed checks: 0, Skipped checks: 0, Parsing errors: 18
+
+dockerfile scan results:
+
+Passed checks: 53, Failed checks: 2, Skipped checks: 0
+
+Check: CKV_DOCKER_3: "Ensure that a user for the container has been created"
+	FAILED for resource: /holon/packs/react-vite/template/infra/docker/Dockerfile.
+	File: /holon/packs/react-vite/template/infra/docker/Dockerfile:1-9
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-a-user-for-the-container-has-been-created
+Check: CKV_DOCKER_2: "Ensure that HEALTHCHECK instructions have been added to container images"
+	FAILED for resource: /egolint/tests/fixtures/hadolint/Dockerfile.
+	File: /egolint/tests/fixtures/hadolint/Dockerfile:1-14
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-healthcheck-instructions-have-been-added-to-container-images
 kubernetes scan results:
 
 Passed checks: 164, Failed checks: 44, Skipped checks: 0
@@ -5186,22 +5204,6 @@ Check: CKV2_K8S_6: "Minimize the admission of pods which lack an associated Netw
 Check: CKV2_K8S_6: "Minimize the admission of pods which lack an associated NetworkPolicy"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-terraform_plan scan results:
-
-Passed checks: 0, Failed checks: 0, Skipped checks: 0, Parsing errors: 18
-
-dockerfile scan results:
-
-Passed checks: 53, Failed checks: 2, Skipped checks: 0
-
-Check: CKV_DOCKER_2: "Ensure that HEALTHCHECK instructions have been added to container images"
-	FAILED for resource: /egolint/tests/fixtures/hadolint/Dockerfile.
-	File: /egolint/tests/fixtures/hadolint/Dockerfile:1-14
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-healthcheck-instructions-have-been-added-to-container-images
-Check: CKV_DOCKER_3: "Ensure that a user for the container has been created"
-	FAILED for resource: /holon/packs/react-vite/template/infra/docker/Dockerfile.
-	File: /holon/packs/react-vite/template/infra/docker/Dockerfile:1-9
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-a-user-for-the-container-has-been-created
 terraform scan results:
 
 Passed checks: 9, Failed checks: 6, Skipped checks: 0
@@ -5423,7 +5425,7 @@ smol-toml                    1.8.0                                     1.9.0    
 tornado                      6.5.8                                     6.5.9       python         GHSA-3hv7-mjh2-fv65  Medium    N/A           N/A           
 esbuild                      0.27.7                                    0.28.1      npm            GHSA-g7r4-m6w7-qqqr  Low       N/A           N/A           
 setuptools                   84.0.0                                    84.1.0      python         GHSA-xmj3-9gf7-h52w  Low       N/A           N/A
-[0163] ERROR discovered vulnerabilities at or above the severity threshold
+[0156] ERROR discovered vulnerabilities at or above the severity threshold
 
 (Truncated to last 25806 characters out of 106542)
 ```
@@ -5431,7 +5433,7 @@ setuptools                   84.0.0                                    84.1.0   
 </details>
 
 <details>
-<summary>⚠️ COPYPASTE / jscpd - 2770 errors</summary>
+<summary>⚠️ COPYPASTE / jscpd - 2772 errors</summary>
 
 ```
 - egolint/.editorconfig [1:1 - 88:15] (88 lines, 257 tokens)
@@ -5696,7 +5698,7 @@ Clone found (python)
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ makefile     │ 6              │ 340         │ 2930         │ 1            │ 6 (1.76%)        │ 71 (2.42%)        │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ markdown     │ 1744           │ 333160      │ 3989340      │ 524          │ 9759 (2.93%)     │ 98017 (2.46%)     │
+│ markdown     │ 1744           │ 333160      │ 3989340      │ 526          │ 9811 (2.94%)     │ 97674 (2.45%)     │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ markup       │ 99             │ 10543       │ 115791       │ 55           │ 1111 (10.54%)    │ 7828 (6.76%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
@@ -5756,14 +5758,14 @@ Clone found (python)
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ yaml         │ 555            │ 43246       │ 331076       │ 470          │ 10121 (23.40%)   │ 111198 (33.59%)   │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ Total:       │ 4720           │ 676174      │ 7324472      │ 2770         │ 53770 (7.95%)    │ 631326 (8.62%)    │
+│ Total:       │ 4720           │ 676174      │ 7324472      │ 2772         │ 53822 (7.96%)    │ 630983 (8.61%)    │
 └──────────────┴────────────────┴─────────────┴──────────────┴──────────────┴──────────────────┴───────────────────┘
-Found 2770 clones.
+Found 2772 clones.
 HTML report saved to .reports/megalinter/copy-paste/jscpd-report.html
 ERROR: jscpd found too many duplicates (8.0%) over threshold (3.0%)
-time: 12.58s
+time: 11.66s
 
-(Truncated to last 25806 characters out of 628187)
+(Truncated to last 25806 characters out of 628662)
 ```
 
 </details>
@@ -6262,19 +6264,104 @@ Your code has been rated at 9.66/10
 <summary>⚠️ REPOSITORY / trivy - 1 error</summary>
 
 ```
-2026-12-09T08:06:55Z	INFO	Loaded	file_path="egolint/.config/security/trivy/trivy.yaml"
-2026-12-09T08:06:55Z	INFO	[vulndb] Need to update DB
-2026-12-09T08:06:55Z	INFO	[vulndb] Downloading vulnerability DB...
-2026-12-09T08:06:55Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
-7.12 MiB / 146.20 MiB [--->__________________________________________________________] 4.87% ? p/s ?37.17 MiB / 146.20 MiB [--------------->____________________________________________] 25.42% ? p/s ?61.98 MiB / 146.20 MiB [------------------------->__________________________________] 42.39% ? p/s ?88.97 MiB / 146.20 MiB [--------------------------->__________________] 60.86% 136.36 MiB p/s ETA 0s117.24 MiB / 146.20 MiB [------------------------------------>________] 80.19% 136.36 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 136.36 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 133.70 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 133.70 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 133.70 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 125.07 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 125.07 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 125.07 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 117.00 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 117.00 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 117.00 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 109.45 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 109.45 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 109.45 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 102.39 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 102.39 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [------------------------------------------->] 100.00% 102.39 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 95.79 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 95.79 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 95.79 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 89.61 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 89.61 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 89.61 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 83.83 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 83.83 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 83.83 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 78.42 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 78.42 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 78.42 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 73.36 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 73.36 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 73.36 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 68.63 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 68.63 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 68.63 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 64.20 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 64.20 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 64.20 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 60.06 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 60.06 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-------------------------------------------->] 100.00% 60.06 MiB p/s ETA 0s146.20 MiB / 146.20 MiB [-----------------------------------------------] 100.00% 16.27 MiB p/s 9.2s2026-12-09T08:07:05Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
-2026-12-09T08:07:05Z	FATAL	Fatal error	run error: init error: DB error: failed to download vulnerability DB: failed to update downloaded_at: unable to get metadata: file open error: open .cache/trivy/db/metadata.json: no such file or directory
+2026-12-09T19:24:31Z	INFO	Loaded	file_path="egolint/.config/security/trivy/trivy.yaml"
+2026-12-09T19:24:31Z	INFO	[vulndb] Need to update DB
+2026-12-09T19:24:31Z	INFO	[vulndb] Downloading vulnerability DB...
+2026-12-09T19:24:31Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+26.76 MiB / 146.66 MiB [---------->_________________________________________________] 18.24% ? p/s ?65.77 MiB / 146.66 MiB [-------------------------->_________________________________] 44.84% ? p/s ?107.96 MiB / 146.66 MiB [------------------------------------------->_______________] 73.61% ? p/s ?146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 200.09 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 200.09 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 200.09 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 187.18 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 187.18 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 187.18 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 175.10 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 175.10 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 175.10 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 163.81 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 163.81 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 163.81 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 153.24 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 153.24 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 153.24 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 143.35 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 143.35 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 143.35 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 134.10 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 134.10 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 134.10 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 125.45 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 125.45 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 125.45 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 117.36 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 117.36 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 117.36 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 109.79 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 109.79 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 109.79 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 102.70 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 102.70 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 102.70 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 96.08 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 96.08 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 96.08 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 89.88 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 89.88 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 89.88 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 84.08 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 84.08 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 84.08 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 78.66 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 78.66 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 78.66 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 73.58 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-------------------------------------------->] 100.00% 73.58 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------------] 100.00% 14.95 MiB p/s 10s2026-12-09T19:24:44Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2026-12-09T19:24:44Z	INFO	[vuln] Vulnerability scanning is enabled
+2026-12-09T19:24:44Z	INFO	[misconfig] Misconfiguration scanning is enabled
+2026-12-09T19:24:44Z	INFO	[checks-client] Need to update the checks bundle
+2026-12-09T19:24:44Z	INFO	[checks-client] Downloading the checks bundle...
+234.57 KiB / 234.57 KiB [------------------------------------------------------] 100.00% ? p/s 100ms2026-12-09T19:24:50Z	INFO	[pnpm] Run "pnpm install" to collect the license information of packages	dir="egolint/node_modules"
+2026-12-09T19:24:50Z	INFO	[pnpm] Run "pnpm install" to collect the license information of packages	dir="node_modules"
+2026-12-09T19:24:51Z	INFO	[terraform scanner] Scanning root module	file_path="egolint/tests/fixtures/kics/terraform"
+2026-12-09T19:24:51Z	INFO	[terraform scanner] Scanning root module	file_path="egolint/tests/fixtures/negative/terraform-fmt"
+2026-12-09T19:24:51Z	INFO	[terraform scanner] Scanning root module	file_path="egolint/tests/fixtures/tflint"
+2026-12-09T19:24:51Z	INFO	[npm] Run "npm install" to collect the license information of packages	dir=".staging/tools/emoji-precache/node_modules"
+2026-12-09T19:24:51Z	ERROR	[dockerfile scanner] Failed to parse file	file_path=".devcontainer/Dockerfile" err="dockerfile parse error: file with no instructions"
 
+📣 Notices:
+  - Version 0.77.0 of Trivy is now available, current version is 0.76.1
 
-[REPOSITORY_TRIVY_ERROR_DB_DOWNLOAD_FAILED] trivy could not download or refresh its vulnerability database from the configured registry.
-Workarounds:
-  - Retry the run; this is often transient.
-  - Set `TRIVY_DB_REPOSITORY` to an alternative mirror (e.g. an internal registry or AWS ECR Public Gallery).
-  - Pre-populate `~/.cache/trivy` in CI.
+To suppress version checks, run Trivy scans with the --skip-version-check flag
+
+panic: runtime error: invalid memory address or nil pointer dereference
+[signal SIGSEGV: segmentation violation code=0x1 addr=0x0 pc=0x251265c]
+
+goroutine 1 [running]:
+github.com/moby/buildkit/frontend/dockerfile/linter.(*Linter).WithMergedConfig(0x0, 0x2ddd3bba6280)
+	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.34.0/frontend/dockerfile/linter/linter.go:74 +0x3c
+github.com/moby/buildkit/frontend/dockerfile/linter.(*Linter).WithMergedConfigFromComments(0x0, {0x2ddd37b0c880?, 0x0?, 0x20?})
+	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.34.0/frontend/dockerfile/linter/linter.go:118 +0x12e
+github.com/moby/buildkit/frontend/dockerfile/instructions.ParseInstructionWithLinter(0x2ddd3c974640, 0x2ddd3b757ec0?)
+	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.34.0/frontend/dockerfile/instructions/parse.go:73 +0x57
+github.com/moby/buildkit/frontend/dockerfile/instructions.ParseInstruction(...)
+	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.34.0/frontend/dockerfile/instructions/parse.go:68
+github.com/aquasecurity/trivy/pkg/iac/scanners/dockerfile/parser.(*Parser).parseInstruction(0x2ddd3c426d08, 0x2ddd3c974640)
+	/home/runner/work/trivy/trivy/pkg/iac/scanners/dockerfile/parser/parser.go:118 +0x3b
+github.com/aquasecurity/trivy/pkg/iac/scanners/dockerfile/parser.(*Parser).Parse(0x2ddd3c426d08, {0x9839fe8?, 0x2ddd3dd741d3?}, {0xa7bc960?, 0x2ddd3b757ec0?}, {0x2ddd3993bc70, 0x43})
+	/home/runner/work/trivy/trivy/pkg/iac/scanners/dockerfile/parser/parser.go:55 +0x225
+github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).parseFS.func1({0xa8164d8, 0x2ddd3b159e00}, {0x0, 0x0})
+	/home/runner/work/trivy/trivy/pkg/iac/scanners/generic/scanner.go:167 +0x243
+io/fs.walkDir({0xa7bd400, 0x2ddd3b5c31e8}, {0x2ddd3993bc70, 0x43}, {0xa8164d8, 0x2ddd3b159e00}, 0x2ddd38b4cd98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:73 +0x6c
+io/fs.walkDir({0xa7bd400, 0x2ddd3b5c31e8}, {0x2ddd3dd741b0, 0x2d}, {0xa8164d8, 0x2ddd3cf0c3e8}, 0x2ddd38b4cd98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
+io/fs.walkDir({0xa7bd400, 0x2ddd3b5c31e8}, {0x2ddd3dd21950, 0x22}, {0xa8164d8, 0x2ddd3cf0b2e8}, 0x2ddd38b4cd98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
+io/fs.walkDir({0xa7bd400, 0x2ddd3b5c31e8}, {0x2ddd3e3dda70, 0x17}, {0xa8164d8, 0x2ddd3cf0b068}, 0x2ddd38b4cd98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
+io/fs.walkDir({0xa7bd400, 0x2ddd3b5c31e8}, {0x2ddd3db7c9a0, 0x8}, {0xa8164d8, 0x2ddd3cf0af28}, 0x2ddd38b4cd98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
+io/fs.walkDir({0xa7bd400, 0x2ddd3b5c31e8}, {0x5a64210, 0x1}, {0xa815e10, 0x2ddd3cf03930}, 0x2ddd38b4cd98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
+io/fs.WalkDir({0xa7bd400, 0x2ddd3b5c31e8}, {0x5a64210, 0x1}, 0x2ddd38b4cd98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:122 +0x9a
+github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).parseFS(0x5acbe00, {0xa815ba8, 0x2ddd3d5d6870}, {0xa7bd400, 0x2ddd3b5c31e8}, {0x5a64210, 0x1})
+	/home/runner/work/trivy/trivy/pkg/iac/scanners/generic/scanner.go:176 +0xd8
+github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).ScanFS(0x5acbe00, {0xa815ba8, 0x2ddd3d5d6870}, {0xa7bd400, 0x2ddd3b5c31e8}, {0x5a64210, 0x1?})
+	/home/runner/work/trivy/trivy/pkg/iac/scanners/generic/scanner.go:107 +0x5e
+github.com/aquasecurity/trivy/pkg/misconf.(*Scanner).Scan(0x2ddd3c4f5500, {0xa815c50, 0x2ddd3739a150}, {0xa7bd400, 0x2ddd3b517038})
+	/home/runner/work/trivy/trivy/pkg/misconf/scanner.go:159 +0x2a3
+github.com/aquasecurity/trivy/pkg/fanal/analyzer/config.(*Analyzer).PostAnalyze(0x2ddd3c51a1e0, {0xa815c50?, 0x2ddd3739a150?}, {{0xa7bd400, 0x2ddd3b517038}, {0x0, 0x0, 0x0}, {0x0, 0x0, ...}})
+	/home/runner/work/trivy/trivy/pkg/fanal/analyzer/config/config.go:44 +0x45
+github.com/aquasecurity/trivy/pkg/fanal/analyzer.AnalyzerGroup.postAnalyze({0x2ddd3c42abd0, {0x2ddd3bd20a00, 0x20, 0x20}, {0x2ddd3bd20c00, 0x19, 0x20}, 0x2ddd3c4ef1a0, {0x2ddd3788cf37, 0x7}}, ...)
+	/home/runner/work/trivy/trivy/pkg/fanal/analyzer/analyzer.go:362 +0x72
+github.com/aquasecurity/trivy/pkg/fanal/analyzer.AnalyzerGroup.PostAnalyze({0x2ddd3c42abd0, {0x2ddd3bd20a00, 0x20, 0x20}, {0x2ddd3bd20c00, 0x19, 0x20}, 0x2ddd3c4ef1a0, {0x2ddd3788cf37, 0x7}}, ...)
+	/home/runner/work/trivy/trivy/pkg/fanal/analyzer/analyzer.go:592 +0x576
+github.com/aquasecurity/trivy/pkg/fanal/artifact/local.Artifact.Inspect({{0x7ffe96013100, 0x1}, 0x2ddd3c42b480, {0x7c51d7dccac8, 0x2ddd3a7267e0}, {0xa7bd360, 0xac23a80}, {0x2ddd3c42abd0, {0x2ddd3bd20a00, 0x20, ...}, ...}, ...}, ...)
+	/home/runner/work/trivy/trivy/pkg/fanal/artifact/local/fs.go:241 +0xa49
+github.com/aquasecurity/trivy/pkg/scan.Service.ScanArtifact({{_, _}, {_, _}}, {_, _}, {{0x2ddd37f82360, 0x2, 0x2}, {0x2ddd37fa4100, ...}, ...})
+	/home/runner/work/trivy/trivy/pkg/scan/service.go:52 +0xf9
+github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scan(_, {_, _}, {{{0x7ffe96012f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...}, ...)
+	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:710 +0x4de
+github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scanArtifact(_, {_, _}, {{{0x7ffe96012f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...}, ...)
+	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:302 +0xb7
+github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scanFS(_, {_, _}, {{{0x7ffe96012f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...})
+	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:247 +0xc6
+github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).ScanFilesystem(_, {_, _}, {{{0x7ffe96012f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...})
+	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:227 +0x205
+github.com/aquasecurity/trivy/pkg/commands/artifact.run({_, _}, {{{0x7ffe96012f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, 0x8bb2c97000, ...}, ...}, ...)
+	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:450 +0x76e
+github.com/aquasecurity/trivy/pkg/commands/artifact.Run({_, _}, {{{0x7ffe96012f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, 0x8bb2c97000, ...}, ...}, ...)
+	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:409 +0x1ff
+github.com/aquasecurity/trivy/pkg/commands.NewFilesystemCommand.func2(0x2ddd37740f08, {0x2ddd37c41c08, 0x1, 0x31})
+	/home/runner/work/trivy/trivy/pkg/commands/app.go:399 +0x17f
+github.com/spf13/cobra.(*Command).execute(0x2ddd37740f08, {0x2ddd37c41888, 0x31, 0x31})
+	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1015 +0xb3c
+github.com/spf13/cobra.(*Command).ExecuteC(0x2ddd37775808)
+	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1148 +0x450
+github.com/spf13/cobra.(*Command).Execute(...)
+	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1071
+github.com/spf13/cobra.(*Command).ExecuteContext(...)
+	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1064
+github.com/aquasecurity/trivy/pkg/commands.Run({0xa815f60, 0x2ddd375c8b80})
+	/home/runner/work/trivy/trivy/pkg/commands/run.go:23 +0x67
+main.run()
+	/home/runner/work/trivy/trivy/cmd/trivy/main.go:48 +0x17b
+main.main()
+	/home/runner/work/trivy/trivy/cmd/trivy/main.go:19 +0x1f
 ```
 
 </details>

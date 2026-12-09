@@ -3,14 +3,14 @@
  "dataLicense": "CC0-1.0",
  "SPDXID": "SPDXRef-DOCUMENT",
  "name": "egohygiene",
- "documentNamespace": "https://anchore.com/syft/dir/egohygiene-064abf7f-af2e-4ae0-8c8d-8bfff2ce7515",
+ "documentNamespace": "https://anchore.com/syft/dir/egohygiene-426a9bc5-d67f-4870-af72-afe9ea6f5e0b",
  "creationInfo": {
   "licenseListVersion": "3.29",
   "creators": [
    "Organization: Anchore, Inc",
    "Tool: syft-1.55.0"
   ],
-  "created": "2026-12-09T08:09:02Z"
+  "created": "2026-12-09T19:26:34Z"
  },
  "packages": [
   {
