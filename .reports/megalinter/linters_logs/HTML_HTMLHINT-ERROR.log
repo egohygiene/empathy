@@ -777,5 +777,5 @@ Linter raw log:
 
    Config loaded: egolint/.config/lint/html/htmlhint.json
 
-Scanned 17 files, found 357 errors in 12 files (108 ms)
+Scanned 17 files, found 357 errors in 12 files (99 ms)
 

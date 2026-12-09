@@ -335,7 +335,7 @@ Clone found (yaml)
    .github/workflows/ossf-scorecard.yml [191:50 - 198:22]
 Clone found (yaml)
  - .github/workflows/mindgarden-pages.yml [52:49 - 57:87] (6 lines, 117 tokens)
-   .github/workflows/mindgarden-pages.yml [588:46 - 593:87]
+   .github/workflows/mindgarden-pages.yml [606:46 - 611:87]
 Clone found (yaml)
  - .github/workflows/mindgarden-pages.yml [74:1 - 84:9] (11 lines, 62 tokens)
    .github/workflows/repository-intelligence.yml [64:1 - 74:9]
@@ -352,17 +352,17 @@ Clone found (yaml)
  - .github/workflows/mindgarden-pages.yml [315:1 - 324:27] (10 lines, 77 tokens)
    .github/workflows/repository-intelligence.yml [148:1 - 157:27]
 Clone found (yaml)
- - .github/workflows/mindgarden-pages.yml [431:1 - 440:23] (10 lines, 202 tokens)
-   .github/workflows/mindgarden-pages.yml [444:1 - 453:23]
+ - .github/workflows/mindgarden-pages.yml [445:1 - 454:23] (10 lines, 202 tokens)
+   .github/workflows/mindgarden-pages.yml [458:1 - 467:23]
 Clone found (yaml)
- - .github/workflows/mindgarden-pages.yml [560:116 - 565:32] (6 lines, 56 tokens)
+ - .github/workflows/mindgarden-pages.yml [578:116 - 583:32] (6 lines, 56 tokens)
    .github/workflows/repository-intelligence.yml [240:57 - 245:32]
 Clone found (yaml)
- - .github/workflows/mindgarden-pages.yml [586:58 - 594:12] (9 lines, 195 tokens)
-   .github/workflows/mindgarden-pages.yml [615:77 - 623:12]
+ - .github/workflows/mindgarden-pages.yml [604:58 - 612:12] (9 lines, 195 tokens)
+   .github/workflows/mindgarden-pages.yml [633:77 - 641:12]
 Clone found (yaml)
- - .github/workflows/mindgarden-pages.yml [586:38 - 594:12] (9 lines, 202 tokens)
-   .github/workflows/mindgarden-pages.yml [692:68 - 700:12]
+ - .github/workflows/mindgarden-pages.yml [604:38 - 612:12] (9 lines, 202 tokens)
+   .github/workflows/mindgarden-pages.yml [710:68 - 718:12]
 Clone found (yaml)
  - .github/workflows/osv-scan.yml [335:1 - 344:22] (10 lines, 85 tokens)
    .github/workflows/osv-scan.yml [359:1 - 368:22]
@@ -835,8 +835,14 @@ Clone found (markdown)
  - .staging/.github/agents/awesome/specification.agent.md:markdown [31:1 - 117:110] (87 lines, 1159 tokens)
    .staging/.github/skills/update-specification/SKILL.md:markdown [29:1 - 115:110]
 Clone found (markdown)
+ - .staging/.github/agents/awesome/specification.agent.md:markdown [33:25 - 58:4] (26 lines, 281 tokens)
+   .staging/.github/skills/create-specification/SKILL.md:markdown [31:25 - 56:4]
+Clone found (markdown)
  - .staging/.github/agents/awesome/specification.agent.md:markdown [59:1 - 116:2] (58 lines, 795 tokens)
    .staging/.github/skills/create-specification/SKILL.md:markdown [57:1 - 114:5]
+Clone found (markdown)
+ - .staging/.github/agents/awesome/specification.agent.md:markdown [112:31 - 117:110] (6 lines, 86 tokens)
+   .staging/.github/skills/update-specification/SKILL.md:markdown [110:31 - 115:110]
 Clone found (markdown)
  - .staging/.github/agents/awesome/specification.agent.md:markdown [120:1 - 128:4] (9 lines, 77 tokens)
    .staging/.github/skills/create-specification/SKILL.md:markdown [118:1 - 127:4]
@@ -1497,9 +1503,6 @@ Clone found (txt)
 Clone found (markdown)
  - .staging/.github/skills/create-specification/SKILL.md:markdown [8:75 - 22:119] (15 lines, 285 tokens)
    .staging/.github/skills/update-specification/SKILL.md:markdown [8:123 - 22:119]
-Clone found (markdown)
- - .staging/.github/skills/create-specification/SKILL.md:markdown [10:136 - 16:53] (7 lines, 112 tokens)
-   .staging/.github/skills/update-specification/SKILL.md:markdown [10:136 - 16:53]
 Clone found (markdown)
  - .staging/.github/skills/create-spring-boot-java-project/SKILL.md:markdown [6:26 - 31:43] (26 lines, 237 tokens)
    .staging/.github/skills/create-spring-boot-kotlin-project/SKILL.md:markdown [6:28 - 31:43]
@@ -3693,9 +3696,6 @@ Clone found (markdown)
 Clone found (markdown)
  - .staging/.opencode/commands/speckit.analyze.md:markdown [215:49 - 239:88] (25 lines, 195 tokens)
    .staging/.opencode/commands/speckit.taskstoissues.md:markdown [82:49 - 106:88]
-Clone found (markdown)
- - .staging/.opencode/commands/speckit.analyze.md:markdown [226:8 - 241:2] (16 lines, 111 tokens)
-   .staging/.opencode/commands/speckit.checklist.md:markdown [359:8 - 372:88]
 Clone found (markdown)
  - .staging/.opencode/commands/speckit.clarify.md:markdown [44:25 - 53:11] (10 lines, 92 tokens)
    .staging/.opencode/commands/speckit.constitution.md:markdown [44:25 - 53:11]
@@ -8294,7 +8294,7 @@ Clone found (python)
    tests/test_website_baseline.py [22:1 - 26:9]
 Clone found (python)
  - tests/test_repository_intelligence_workflows.py [197:1 - 204:68] (8 lines, 58 tokens)
-   tests/test_repository_intelligence_workflows.py [775:1 - 782:68]
+   tests/test_repository_intelligence_workflows.py [779:1 - 786:68]
 Clone found (python)
  - tests/test_staging_diff_gate.py [127:1 - 132:9] (6 lines, 57 tokens)
    tests/test_staging_diff_gate.py [134:1 - 139:9]
@@ -8387,7 +8387,7 @@ Clone found (python)
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ makefile     │ 6              │ 340         │ 2930         │ 1            │ 6 (1.76%)        │ 71 (2.42%)        │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ markdown     │ 1744           │ 332934      │ 3987642      │ 524          │ 9750 (2.93%)     │ 97873 (2.45%)     │
+│ markdown     │ 1744           │ 333160      │ 3989340      │ 524          │ 9759 (2.93%)     │ 98017 (2.46%)     │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ markup       │ 99             │ 10543       │ 115791       │ 55           │ 1111 (10.54%)    │ 7828 (6.76%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
@@ -8411,7 +8411,7 @@ Clone found (python)
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ protobuf     │ 1              │ 31          │ 99           │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ python       │ 322            │ 56447       │ 473052       │ 134          │ 1264 (2.24%)     │ 12532 (2.65%)     │
+│ python       │ 322            │ 56451       │ 473093       │ 134          │ 1264 (2.24%)     │ 12532 (2.65%)     │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ r            │ 2              │ 28          │ 289          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
@@ -8445,12 +8445,12 @@ Clone found (python)
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ vue          │ 3              │ 32          │ 392          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ yaml         │ 555            │ 43074       │ 329096       │ 470          │ 10121 (23.50%)   │ 111198 (33.79%)   │
+│ yaml         │ 555            │ 43246       │ 331076       │ 470          │ 10121 (23.40%)   │ 111198 (33.59%)   │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ Total:       │ 4720           │ 675772      │ 7320753      │ 2770         │ 53761 (7.96%)    │ 631182 (8.62%)    │
+│ Total:       │ 4720           │ 676174      │ 7324472      │ 2770         │ 53770 (7.95%)    │ 631326 (8.62%)    │
 └──────────────┴────────────────┴─────────────┴──────────────┴──────────────┴──────────────────┴───────────────────┘
 Found 2770 clones.
 HTML report saved to .reports/megalinter/copy-paste/jscpd-report.html
 ERROR: jscpd found too many duplicates (8.0%) over threshold (3.0%)
-time: 10.83s
+time: 12.58s
 
