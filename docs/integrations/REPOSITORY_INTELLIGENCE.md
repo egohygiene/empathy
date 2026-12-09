@@ -5,11 +5,12 @@ Mindgarden/Quartz site, its Pages deployment, and publication evidence. This is
 the publication contract established by the completed
 [Empathy #94](https://github.com/egohygiene/empathy/issues/94) canary and
 [Relay #33](https://github.com/egohygiene/relay/issues/33).
-Current generator qualification belongs to
+Historical current-generator qualification is recorded in the closed
 [Empathy #105](https://github.com/egohygiene/empathy/issues/105).
+The new source/retention candidate below keeps that acceptance separate.
 The [calmer UI adoption](REPOSITORY_INTELLIGENCE_CALM_UI.md) selects a new
-current generator while preserving the accepted historical qualification and
-the independent helper, report writer and rollback pins.
+current generator while preserving the accepted historical qualification,
+report-normalizer producers and frozen rollback selections.
 The [exact-source artifact checkpoint](REPOSITORY_INTELLIGENCE_ARTIFACT_REPORTS.md)
 documents optional manual selection of reviewed same-source normalized producer
 artifacts and artifact-only scan mode for a frozen proof cycle.
@@ -28,12 +29,87 @@ retains its historical capture selection and qualification limits. The
 retains the preceding source selection. Historical acceptance
 evidence remains bound to its original revisions; #94 stays completed.
 
+## Current owner alignment and local qualification
+
+This source candidate selects one current Relay owner,
+`7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17`, for the composed/duplicate/standalone
+builders, captures, typed review feed, retained seed and provenance operations.
+The current expected-owner fields and fixture checkout select the same source.
+This final owner includes the merged Compare presentation and bounded PR-page
+repairs; its full Git tree is the qualified combined source
+`165ccb9081d9cd61ed30bc198913603cf53465e3`.
+This repairs the preceding builder `652711b0` versus expected `5de7083` mismatch;
+strict source, digest, visibility, scheduling and recovery checks remain required.
+The fixed `b71b0904` rollback and unrelated normalized-report producer pins stay
+unchanged. This records an existing specialist-consumption repair under ADR-0001;
+no architecture or human decision is accepted by source selection.
+
+The earlier F-owner local preflight read actual public metadata for source
+`749719937ad8f9d35c7d88eaf84c61cd799ba9b5` at `2026-12-09T06:07:06Z`.
+The original 256-commit Journey plan composes with Work, Health, Releases and
+declared dependencies through the exact Search attribution profile. Git/history
+and check applicability remain partial; Roadmap, Decisions and deployment
+collection remain uncollected. The local PR capture failed before receiving a
+page, so `pull_requests.collection` remains `failed`, with unknown freshness.
+The exact native retained-pair action correctly refuses this capture: a valid
+partial model is not an eligible seed when a domain collection has failed.
+The original capture and clock are retained; its cause is unverified.
+
+A separate final-owner capture of the same immutable source at
+`2026-12-09T07:19:00Z` completes issue, PR, check and release pagination within
+the unchanged budgets. PRs use three 50-record pages. The exact native
+Work/Health/Releases, dependencies and original 256-commit Journey plan composes
+successfully with the same Search lock. Issues and PRs are observed, Git/history
+and check applicability remain partial, and unrequested domains stay uncollected.
+Local seed preparation retains this new pair and creates the exact three-file
+candidate. Its explicit run/attempt values are transport fixtures; no actual
+provider upload is claimed. The first-seed comparison remains `unavailable`
+because no baseline is selected, while native retention is `retained`.
+
+The existing nonempty review-plan path remains selected. Its empty report arrays
+produce four explicit unavailable Audit/Sanity models; the historical Hygiene
+496 admission clock and absence of human ratification remain unchanged. The
+selected typed-feed closure was checked byte-for-byte against the earlier
+`41fe97bc` owner. Native/source replay and focused policy/provenance/report checks
+are local qualification. Actual same-run upload, main publisher, retained artifact
+and live fleet acceptance are the next checkpoints. A successful provider capture
+must independently qualify for retention; no failed domain is relabeled or bypassed.
+
+## Standalone fleet snapshot seed
+
+The current Mindgarden build attempts to retain its exact normalized source pair after
+the duplicate-build check, using the existing Relay retained-pair action at
+the same `7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17` source as the builder.
+This step requires current mode and a successful, nonempty same-run public
+capture upload. PR, trusted producer refresh and historical rollback paths
+retain their existing no-seed behavior.
+
+The ordinary artifact contains only `projection.json`, `snapshot.json` and
+`snapshot-bundle.json` under `egohygiene.relay.snapshot-artifact-bundle/v1`.
+It selects `search-attribution-v1` and its exact normalization lock
+`d5c915f16d3ca6cbe8ab5899f586aeb2ffc3f11ec9b91cd57935f0b8015e4830`,
+retains the actual source-capture clock, and has 30-day retention. Its separate
+operational receipt records the actual upload outcome. No existing baseline is
+selected, and no Intelligence directory is passed for Compare recomposition.
+
+The existing sanitized build report maps a missing or non-success expected
+`snapshot_seed` action outcome to `EMRI-008`. It reads the action outcome,
+which alone proves neither native retention eligibility nor an actual upload.
+Relay's fleet receiver requires the real three-file artifact, its separate
+native eligibility/upload evidence, and a successful whole producer run. It must still
+verify the exact public catalog membership, repository/source/run/attempt,
+artifact name, ZIP digest, original pair bytes and lifetime before selecting it.
+An uploaded site or a source merge is not that acceptance evidence. Actual
+native retention, provider upload and fleet acquisition remain qualification
+checkpoints under [Relay #153](https://github.com/egohygiene/relay/issues/153)
+and [Pace #13](https://github.com/egohygiene/pace/issues/13).
+
 ## Immutable inputs and ownership
 
 | Input                                | Reviewed revision                          | Role                                                                                                                                     |
 | ------------------------------------ | ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Relay current UI generator           | `652711b0eae7f01dffad6ddc12df67bab6cd93c6` | Current composed, duplicate and standalone generator; native identity and organization return navigation; new consumer publication remains separate |
-| Relay retained source/report helpers | `41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b` | Existing captures, typed review-feed, provenance and report contracts; preceding S4 generator qualification remains historical           |
+| Relay current UI generator           | `7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17` | Current composed, duplicate and standalone generator; native identity and organization return navigation; new consumer publication remains separate |
+| Relay current source/feed/provenance helpers | `7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17` | Matching source capture, typed feed, retained-pair and composition/receipt operations; historical qualification stays separate |
 | Previous typed-review-feed selection | `d7c60473626f8dcc901210a208ad01a6474e8c1d` | Documentation-only successor of the original typed-feed source; historical source and negative/control evidence                          |
 | Original typed-review-feed source    | `5d27be5ce1599df883e31f14cd894eb18622c18c` | Historical PR #125 source and comparison receipt; executable owner bytes equal the previous documentation-only successor                 |
 | Previous public-source selection     | `981ddf4367c67fcd625e54321d95bab027f6c0f2` | Historical Work/Health/Releases integration; no replacement rollback or qualification claim                                              |

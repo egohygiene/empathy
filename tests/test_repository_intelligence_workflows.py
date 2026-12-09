@@ -34,7 +34,7 @@ if TYPE_CHECKING:
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = REPOSITORY_ROOT / ".github/workflows"
-RELAY_REVISION = "652711b0eae7f01dffad6ddc12df67bab6cd93c6"
+RELAY_REVISION = "7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17"
 RESULTS = ("success", "failure", "cancelled", "skipped")
 PRODUCERS = ("MegaLinter", "OpenSSF Scorecard", "🔍 OSV Vulnerability Scan")
 
@@ -588,12 +588,16 @@ class RepositoryIntelligenceWorkflowTests(unittest.TestCase):
             self.assertEqual("pages_artifact" in report["observed"], publish == "true")
             self.assertEqual("rollback_checkout" in report["observed"], mode == "rollback-v1.4")
             self.assertEqual("canonical_baseline" in report["observed"], mode == "current")
+            self.assertEqual(
+                "snapshot_seed" in report["observed"], mode == "current" and capture == "true"
+            )
             for stage, code in (
                 ("helper_tools", "EMRI-001"),
                 ("runtime", "EMRI-004"),
                 ("review_artifact", "EMRI-008"),
                 ("provenance_artifact", "EMRI-008"),
                 ("report_selection_receipt", "EMRI-008"),
+                ("snapshot_seed", "EMRI-008"),
                 ("pages_artifact", "EMRI-009"),
                 ("configure_pages", "EMRI-009"),
                 ("rollback_checkout", "EMRI-002"),
