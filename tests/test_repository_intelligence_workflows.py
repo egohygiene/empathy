@@ -34,7 +34,7 @@ if TYPE_CHECKING:
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = REPOSITORY_ROOT / ".github/workflows"
-RELAY_REVISION = "ed6c596d461aa7b8da18d73f948e8e49f3d7e761"
+RELAY_REVISION = "7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17"
 RESULTS = ("success", "failure", "cancelled", "skipped")
 PRODUCERS = ("MegaLinter", "OpenSSF Scorecard", "🔍 OSV Vulnerability Scan")
 

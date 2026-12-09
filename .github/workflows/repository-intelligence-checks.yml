@@ -26,7 +26,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: egohygiene/relay
-          ref: ed6c596d461aa7b8da18d73f948e8e49f3d7e761
+          ref: 7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17
           path: .cache/relay-contract
           persist-credentials: false
       - name: Install exact contract validation tools
@@ -88,7 +88,7 @@ jobs:
           report = {
               "schema": "egohygiene.empathy.repository-intelligence-contract-tests/v1",
               "consumer_revision": os.environ["GITHUB_SHA"],
-              "relay_revision": "ed6c596d461aa7b8da18d73f948e8e49f3d7e761",
+              "relay_revision": "7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17",
               "run": {"id": int(os.environ["GITHUB_RUN_ID"]), "attempt": int(os.environ["GITHUB_RUN_ATTEMPT"])},
               "tests": result.testsRun,
               "failures": len(result.failures),

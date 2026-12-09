@@ -41,7 +41,7 @@ concurrency:
 env:
   TZ: UTC
   CANONICAL_ORIGIN: "https://egohygiene.github.io/empathy/"
-  RELAY_REVISION: "ed6c596d461aa7b8da18d73f948e8e49f3d7e761"
+  RELAY_REVISION: "7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17"
   ROLLBACK_REVISION: "254185272ab27b6858b8b0393af6549c205c9a8d"
   ROLLBACK_RELAY_REVISION: "b71b090406a3a9e4cd9f107e9d14a623bbecb127"
   ROLLBACK_SITE_DIGEST: "sha256:1e92a0a74c154bbc3c339a6ef1764852bfcceba1a58b294e238b4a0331f94498"
@@ -229,7 +229,7 @@ jobs:
       - name: Capture consumer routes before composition
         id: baseline
         if: matrix.mode == 'current'
-        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@ed6c596d461aa7b8da18d73f948e8e49f3d7e761
+        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17
         with:
           operation: capture-baseline
           site-directory: .cache/mindgarden/site
@@ -247,7 +247,7 @@ jobs:
       - name: Capture public Work, Health and Releases sources
         id: public_sources
         if: matrix.mode == 'current' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
-        uses: egohygiene/relay/actions/repository-intelligence-github-sources@ed6c596d461aa7b8da18d73f948e8e49f3d7e761
+        uses: egohygiene/relay/actions/repository-intelligence-github-sources@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17
         with:
           github-token: "${{ github.token }}"
           include-titles: "true"
@@ -274,7 +274,7 @@ jobs:
         id: review_feed
         if: matrix.mode == 'current' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
         # Reviewed typed feed source; original report times and human authority remain separate.
-        uses: egohygiene/relay/actions/repository-intelligence-review-feed@ed6c596d461aa7b8da18d73f948e8e49f3d7e761
+        uses: egohygiene/relay/actions/repository-intelligence-review-feed@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17
         with:
           source-root: "."
           plan: "${{ inputs.review-plan || '.config/repository-intelligence/review-plan.json' }}"
@@ -305,7 +305,7 @@ jobs:
         id: intelligence
         if: matrix.mode == 'current'
         # Reviewed immutable source candidate; current consumer qualification is separate.
-        uses: egohygiene/relay/actions/repository-intelligence@ed6c596d461aa7b8da18d73f948e8e49f3d7e761
+        uses: egohygiene/relay/actions/repository-intelligence@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17
         with:
           identity-manifest: "assets/identity/.identity-manifest.json"
           identity-model: "assets/identity/packages/renderer/brand-kit.view-model.json"
@@ -333,7 +333,7 @@ jobs:
       - name: Rebuild identical Repository Intelligence inputs
         id: intelligence_duplicate
         if: matrix.mode == 'current'
-        uses: egohygiene/relay/actions/repository-intelligence@ed6c596d461aa7b8da18d73f948e8e49f3d7e761
+        uses: egohygiene/relay/actions/repository-intelligence@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17
         with:
           identity-manifest: "assets/identity/.identity-manifest.json"
           identity-model: "assets/identity/packages/renderer/brand-kit.view-model.json"
@@ -368,7 +368,7 @@ jobs:
           ${{ matrix.mode == 'current' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') &&
           steps.source_capture_upload.outcome == 'success' &&
           steps.source_capture_upload.outputs.artifact-id != '' }}
-        uses: egohygiene/relay/actions/repository-intelligence-compare-artifact@ed6c596d461aa7b8da18d73f948e8e49f3d7e761
+        uses: egohygiene/relay/actions/repository-intelligence-compare-artifact@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17
         with:
           source-directory: "${{ github.workspace }}/.cache/mindgarden/repository-intelligence/sources"
           as-of: "${{ steps.public_sources.outputs.as-of }}"
@@ -392,14 +392,14 @@ jobs:
       - name: Verify current provenance and Quartz non-clobber boundary
         id: composition
         if: matrix.mode == 'current'
-        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@ed6c596d461aa7b8da18d73f948e8e49f3d7e761
+        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17
         with:
           operation: verify-composition
           site-directory: .cache/mindgarden/site
           intelligence-directory: .cache/mindgarden/site/intelligence
           evidence-directory: .cache/mindgarden/publication
           consumer-revision: "${{ steps.identity.outputs.represented-revision }}"
-          relay-revision: "ed6c596d461aa7b8da18d73f948e8e49f3d7e761"
+          relay-revision: "7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17"
           required-routes: >-
             ["/","/intelligence/","/intelligence/now/","/intelligence/roadmap/",
             "/intelligence/decisions/","/intelligence/journey/","/intelligence/dependencies/",
@@ -655,14 +655,14 @@ jobs:
       - name: Record current deployment receipt
         id: receipt
         if: needs.build.outputs.deployment-mode == 'current'
-        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@ed6c596d461aa7b8da18d73f948e8e49f3d7e761
+        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17
         with:
           operation: record-receipt
           site-directory: .cache/mindgarden/site
           intelligence-directory: .cache/mindgarden/site/intelligence
           evidence-directory: .cache/mindgarden/publication
           consumer-revision: "${{ needs.build.outputs.represented-revision }}"
-          relay-revision: "ed6c596d461aa7b8da18d73f948e8e49f3d7e761"
+          relay-revision: "7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17"
           workflow-run-id: "${{ github.run_id }}"
           workflow-run-attempt: "${{ github.run_attempt }}"
           deployment-environment: github-pages

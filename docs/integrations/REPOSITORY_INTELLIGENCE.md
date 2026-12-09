@@ -32,16 +32,19 @@ evidence remains bound to its original revisions; #94 stays completed.
 ## Current owner alignment and local qualification
 
 This source candidate selects one current Relay owner,
-`ed6c596d461aa7b8da18d73f948e8e49f3d7e761`, for the composed/duplicate/standalone
+`7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17`, for the composed/duplicate/standalone
 builders, captures, typed review feed, retained seed and provenance operations.
 The current expected-owner fields and fixture checkout select the same source.
+This final owner includes the merged Compare presentation and bounded PR-page
+repairs; its full Git tree is the qualified combined source
+`165ccb9081d9cd61ed30bc198913603cf53465e3`.
 This repairs the preceding builder `652711b0` versus expected `5de7083` mismatch;
 strict source, digest, visibility, scheduling and recovery checks remain required.
 The fixed `b71b0904` rollback and unrelated normalized-report producer pins stay
 unchanged. This records an existing specialist-consumption repair under ADR-0001;
 no architecture or human decision is accepted by source selection.
 
-Local preflight read actual public metadata for source
+The earlier F-owner local preflight read actual public metadata for source
 `749719937ad8f9d35c7d88eaf84c61cd799ba9b5` at `2026-12-09T06:07:06Z`.
 The original 256-commit Journey plan composes with Work, Health, Releases and
 declared dependencies through the exact Search attribution profile. Git/history
@@ -51,6 +54,17 @@ page, so `pull_requests.collection` remains `failed`, with unknown freshness.
 The exact native retained-pair action correctly refuses this capture: a valid
 partial model is not an eligible seed when a domain collection has failed.
 The original capture and clock are retained; its cause is unverified.
+
+A separate final-owner capture of the same immutable source at
+`2026-12-09T07:19:00Z` completes issue, PR, check and release pagination within
+the unchanged budgets. PRs use three 50-record pages. The exact native
+Work/Health/Releases, dependencies and original 256-commit Journey plan composes
+successfully with the same Search lock. Issues and PRs are observed, Git/history
+and check applicability remain partial, and unrequested domains stay uncollected.
+Local seed preparation retains this new pair and creates the exact three-file
+candidate. Its explicit run/attempt values are transport fixtures; no actual
+provider upload is claimed. The first-seed comparison remains `unavailable`
+because no baseline is selected, while native retention is `retained`.
 
 The existing nonempty review-plan path remains selected. Its empty report arrays
 produce four explicit unavailable Audit/Sanity models; the historical Hygiene
@@ -63,9 +77,9 @@ must independently qualify for retention; no failed domain is relabeled or bypas
 
 ## Standalone fleet snapshot seed
 
-The current Mindgarden build retains its exact normalized source pair after
+The current Mindgarden build attempts to retain its exact normalized source pair after
 the duplicate-build check, using the existing Relay retained-pair action at
-the same `ed6c596d461aa7b8da18d73f948e8e49f3d7e761` source as the builder.
+the same `7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17` source as the builder.
 This step requires current mode and a successful, nonempty same-run public
 capture upload. PR, trusted producer refresh and historical rollback paths
 retain their existing no-seed behavior.
@@ -78,8 +92,11 @@ retains the actual source-capture clock, and has 30-day retention. Its separate
 operational receipt records the actual upload outcome. No existing baseline is
 selected, and no Intelligence directory is passed for Compare recomposition.
 
-The existing sanitized build report treats a missing or failed expected seed
-as artifact-retention failure `EMRI-008`. Relay's fleet receiver must still
+The existing sanitized build report maps a missing or non-success expected
+`snapshot_seed` action outcome to `EMRI-008`. It reads the action outcome,
+which alone proves neither native retention eligibility nor an actual upload.
+Relay's fleet receiver requires the real three-file artifact, its separate
+native eligibility/upload evidence, and a successful whole producer run. It must still
 verify the exact public catalog membership, repository/source/run/attempt,
 artifact name, ZIP digest, original pair bytes and lifetime before selecting it.
 An uploaded site or a source merge is not that acceptance evidence. Actual
@@ -91,8 +108,8 @@ and [Pace #13](https://github.com/egohygiene/pace/issues/13).
 
 | Input                                | Reviewed revision                          | Role                                                                                                                                     |
 | ------------------------------------ | ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Relay current UI generator           | `ed6c596d461aa7b8da18d73f948e8e49f3d7e761` | Current composed, duplicate and standalone generator; native identity and organization return navigation; new consumer publication remains separate |
-| Relay current source/feed/provenance helpers | `ed6c596d461aa7b8da18d73f948e8e49f3d7e761` | Matching source capture, typed feed, retained-pair and composition/receipt operations; historical qualification stays separate |
+| Relay current UI generator           | `7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17` | Current composed, duplicate and standalone generator; native identity and organization return navigation; new consumer publication remains separate |
+| Relay current source/feed/provenance helpers | `7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17` | Matching source capture, typed feed, retained-pair and composition/receipt operations; historical qualification stays separate |
 | Previous typed-review-feed selection | `d7c60473626f8dcc901210a208ad01a6474e8c1d` | Documentation-only successor of the original typed-feed source; historical source and negative/control evidence                          |
 | Original typed-review-feed source    | `5d27be5ce1599df883e31f14cd894eb18622c18c` | Historical PR #125 source and comparison receipt; executable owner bytes equal the previous documentation-only successor                 |
 | Previous public-source selection     | `981ddf4367c67fcd625e54321d95bab027f6c0f2` | Historical Work/Health/Releases integration; no replacement rollback or qualification claim                                              |
