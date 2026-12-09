@@ -368,7 +368,7 @@ jobs:
           ${{ matrix.mode == 'current' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') &&
           steps.source_capture_upload.outcome == 'success' &&
           steps.source_capture_upload.outputs.artifact-id != '' }}
-        uses: egohygiene/relay/actions/repository-intelligence-compare-artifact@652711b0eae7f01dffad6ddc12df67bab6cd93c6
+        uses: egohygiene/relay/actions/repository-intelligence-compare-artifact@ed6c596d461aa7b8da18d73f948e8e49f3d7e761
         with:
           source-directory: "${{ github.workspace }}/.cache/mindgarden/repository-intelligence/sources"
           as-of: "${{ steps.public_sources.outputs.as-of }}"
