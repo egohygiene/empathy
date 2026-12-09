@@ -588,12 +588,16 @@ class RepositoryIntelligenceWorkflowTests(unittest.TestCase):
             self.assertEqual("pages_artifact" in report["observed"], publish == "true")
             self.assertEqual("rollback_checkout" in report["observed"], mode == "rollback-v1.4")
             self.assertEqual("canonical_baseline" in report["observed"], mode == "current")
+            self.assertEqual(
+                "snapshot_seed" in report["observed"], mode == "current" and capture == "true"
+            )
             for stage, code in (
                 ("helper_tools", "EMRI-001"),
                 ("runtime", "EMRI-004"),
                 ("review_artifact", "EMRI-008"),
                 ("provenance_artifact", "EMRI-008"),
                 ("report_selection_receipt", "EMRI-008"),
+                ("snapshot_seed", "EMRI-008"),
                 ("pages_artifact", "EMRI-009"),
                 ("configure_pages", "EMRI-009"),
                 ("rollback_checkout", "EMRI-002"),

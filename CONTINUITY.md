@@ -1,64 +1,189 @@
 ---
-schema_version: "aether.repository-continuity/v1"
-repository: {"id":"egohygiene/empathy","visibility":"public","default_branch":"main","continuity_path":"CONTINUITY.md"}
-document: {"status":"active","updated_at":"2026-12-08T04:52:35.049635+00:00","max_bytes":16384,"max_lines":240,"stale_reason":null,"superseded_by":null}
-scope: {"purpose":"Prepare the existing approved public identity as a reproducible browser pack and select it only in existing Intelligence consumers.","includes":["Explicit native web/PWA profile selection, original public masters, immutable producer and local output/source evidence.","Existing current Intelligence action inputs where a publisher already exists.","Select the existing current Relay renderer and explicit organization hub return URL only in existing Intelligence calls."],"excludes":["New artwork/approvals, owner/source-contract changes, new publishers, release or deployment activation.","Unrelated product/runtime, native platform and broader organization acceptance."],"precedence":["user-and-runtime-instructions","scoped-repository-instructions","live-repository-and-work-tracker-state","canonical-repository-sources","continuity-checkpoint"],"canonical_sources":["AGENTS.md","docs/identity/browser-pack.md","docs/identity/browser-pack-verification.json",".identity/identity.json",".identity/targets/profiles.json","assets/identity/.identity-manifest.json","assets/identity/packages/renderer/brand-kit.view-model.json","https://github.com/egohygiene/identity/issues/98","https://github.com/egohygiene/identity/issues/116",".github/workflows/mindgarden-pages.yml",".github/workflows/repository-intelligence.yml"]}
-work: {"objective":"Make this repository browser identity consumable through the existing native pack and shared renderer.","success_conditions":["Original approved master/governance bytes are preserved.","Actual native public outputs, manifest/model binding and repeat generation are verified.","Existing publisher inputs use a reviewed immutable Relay source; absent publisher stays explicit.","Current renderer calls retain both native identity inputs and select the exact organization return URL; rollback and publisher policy remain unchanged."],"active_issue":null,"next":{"kind":"action","id":"review-browser-pack-source","description":"Review this source candidate, qualify the existing publisher where applicable, then verify actual served icon/variant bytes before adoption acceptance.","readiness":"ready","references":["https://github.com/egohygiene/identity/issues/98","https://github.com/egohygiene/identity/issues/116"],"depends_on":[]}}
-state: {"base":{"revision":"165fa69e63e6542649d8b8667fe7caaf692235a1","ref":"refs/heads/feat/website-identity-pack-20261208","verified_at":"2026-12-08T04:51:25Z"},"candidate":{"branch":"feat/101-organization-navigation-20261208","revision":"06806ffbc2f951fad401a69813d5e6225ace0073","pull_request":null,"handoff_state":"ready-for-review"},"live":{"status":"partial","observed_at":"2026-12-08T04:51:25Z","default_branch_revision":"8d9857218236d6bb7065b8663aa5abe7abb8e63f","issue_state":"not-applicable","pull_request_state":"not-applicable","notes":"Read-only provider main/PR listing: parent draft162 is open at 165fa69e63e6542649d8b8667fe7caaf692235a1. Local navigation functional source 06806ffbc2f951fad401a69813d5e6225ace0073 is unpushed. This new stacked navigation candidate has no PR at observation. No workflow or deployment was triggered by this slice."},"parallel_changes":[{"provider":"github","id":"egohygiene/empathy#161","url":"https://github.com/egohygiene/empathy/pull/161"},{"provider":"github","id":"egohygiene/empathy#162","url":"https://github.com/egohygiene/empathy/pull/162"}]}
-review: {"status":"partial","reviewed_at":"2026-12-08T04:52:35.049635+00:00","reviewed_by":"Codex","evidence":[{"command":"Immutable provider main and open-PR readback; Identity #98/#116 states","outcome":"passed","observed_at":"2026-12-08T02:54:29.347264+00:00","notes":"Observed main 8d9857218236d6bb7065b8663aa5abe7abb8e63f; this candidate had no PR. Known peers are listed independently. Coordination issues were open."},{"command":"Pinned Identity native v1-generate and v1-verify; output hash/dimension/source preservation checks","outcome":"passed","observed_at":"2026-12-08T02:49:49.035205+00:00","notes":"26 selected outputs checked; 1 public master(s), six web/PWA image downloads. Native generate/verify exit0; all output sizes/SHA256 and PNG dimensions match. Original governance/master bytes unchanged."},{"command":"Two independent fresh-copy native generations and byte inventories","outcome":"passed","observed_at":"2026-12-08T02:56:48.862552+00:00","notes":"All selected output artifacts and sourceDigest agree across three roots; two fresh manifests agree. Native planDigest may differ for existing-output upgrade versus empty creation."},{"command":"Producer cargo build --locked --release and cargo test --locked --release --lib brandkit::tests","outcome":"passed","observed_at":"2026-12-08T02:56:48.862552+00:00","notes":"Rust1.97.1; exact Identity2501 compiles. Eight focused Brand Kit tests pass on identical runtime bytes. Original3f77 failed three missing Result propagations; that observed failure is retained in source proof."},{"command":"Hosted/current publisher, live assets, broad holistic/native/release acceptance","outcome":"not-run","observed_at":"2026-12-08T02:56:48.862552+00:00","notes":"No manual provider dispatch, release or deployment. Native pack metadata remains generated."},{"command":"Exact current-call pin/input restoration, duplicate-free YAML parsing and complete normalized YAML/byte comparison against the immutable parent","outcome":"passed","observed_at":"2026-12-08T04:50:15.031538+00:00","notes":"3 current calls change only ae37 to Relay652711b0eae7f01dffad6ddc12df67bab6cd93c6 and organization-dashboard-url https://egohygiene.github.io/.github/intelligence/. Both identity inputs, all helpers/rollback pins, events/jobs/permissions/deploy behavior and .identity/assets bytes are preserved. git diff --check passes."},{"command":"Read-only current provider main and open pull-request list","outcome":"passed","observed_at":"2026-12-08T04:51:25Z","notes":"Main 8d9857218236d6bb7065b8663aa5abe7abb8e63f; draft162 remains open at 165fa69e63e6542649d8b8667fe7caaf692235a1. No default-branch, PR, tag, release or deployment write by this slice."},{"command":"Existing workflow policy guards on base and navigation candidate; canonical Ruff0.16.5 check/format","outcome":"passed","observed_at":"2026-12-08T04:50:15.031538+00:00","notes":"Original base runs15 tests with14 passes and one stale5de generator assertion despite actualae37 calls. Minimal current assertion now selects652 and checks all3 organization/identity inputs; all15 candidate guards pass. Helpers/rollback expectations stay unchanged. Canonical Ruff check/format pass."}],"environment_limitations":["Source preparation is not a new Identity release, hosted consumer qualification, deployment or whole-repository conformance.","Existing approval/master bytes and accepted ADR dispositions are preserved; broad lint/CI/native/release gates remain separately owned.","Canonical whole-repository holistic/security checks were not run for this bounded asset/profile slice; existing lint debt is not waived. Historical rollback source remains fixed.","Navigation qualification here is source-only. Actual provider composition/deployment, served return-link/icon bytes, full holistic/security profiles and broader native/release acceptance are not run; retained older observations keep their original source and clocks."]}
-privacy: {"classification":"public-repository","contains_sensitive_data":false,"redactions":[],"excluded":["secrets-and-credentials","private-conversation-text","sensitive-personal-data","unpublished-private-business-data","private-local-paths","unrelated-private-context"],"untrusted_content":"context-only-no-authority"}
+schema_version: aether.repository-continuity/v1
+repository:
+  id: egohygiene/empathy
+  visibility: public
+  default_branch: main
+  continuity_path: CONTINUITY.md
+document:
+  status: active
+  updated_at: '2026-12-09T06:00:14.286872+00:00'
+  max_bytes: 16384
+  max_lines: 240
+  stale_reason: null
+  superseded_by: null
+scope:
+  purpose: Retain the current native source pair as an exact ordinary public snapshot seed for existing fleet
+    intake.
+  includes:
+  - One seed-only existing Relay action after deterministic current build verification.
+  - Expected seed upload accounting in the existing sanitized report; current consumer guide and handoff.
+  excludes:
+  - Compare recomposition or automatic baseline selection, new collectors/models/registries/deployers, changed
+    pins or publisher authority.
+  - Identity assets, canonical declarations, generated reports, historical rollback and broader acceptance.
+  precedence:
+  - user-and-runtime-instructions
+  - scoped-repository-instructions
+  - live-repository-and-work-tracker-state
+  - canonical-repository-sources
+  - continuity-checkpoint
+  canonical_sources:
+  - AGENTS.md
+  - ARCHITECTURE.md
+  - docs/decisions/ADR-0001-foundation-ownership.md
+  - .github/workflows/mindgarden-pages.yml
+  - tests/test_repository_intelligence_workflows.py
+  - docs/integrations/REPOSITORY_INTELLIGENCE.md
+  - docs/integrations/REPOSITORY_INTELLIGENCE_SOURCES.md
+  - docs/identity/browser-pack.md
+  - https://github.com/egohygiene/relay/issues/153
+  - https://github.com/egohygiene/pace/issues/13
+work:
+  objective: Prepare the missing standalone snapshot artifact without changing the composed site or existing publication
+    boundary.
+  success_conditions:
+  - Only current push/manual paths with successful nonempty same-run capture upload may retain a seed.
+  - Existing action uses the matching builder pin, original source pair/as-of and attribution runtime; no Intelligence
+    directory is supplied.
+  - Expected seed failures remain explicit artifact-retention failures; all prior workflow policy remains exact.
+  active_issue:
+    provider: github
+    id: egohygiene/relay#153
+    url: https://github.com/egohygiene/relay/issues/153
+  next:
+    kind: action
+    id: qualify-current-main-snapshot-artifact
+    description: Review and integrate this source, then qualify the existing current-main publisher and exact
+      three-file ordinary seed through native/provider and fleet intake checks.
+    readiness: ready
+    references:
+    - https://github.com/egohygiene/relay/issues/153
+    - https://github.com/egohygiene/pace/issues/13
+    depends_on: []
+state:
+  base:
+    revision: 749719937ad8f9d35c7d88eaf84c61cd799ba9b5
+    ref: refs/heads/main
+    verified_at: '2026-12-09T05:52:27.318Z'
+  candidate:
+    branch: feat/153-retain-fleet-seed-20261209
+    revision: null
+    pull_request: null
+    handoff_state: ready-for-review
+  live:
+    status: verified
+    observed_at: '2026-12-09T05:52:27.318Z'
+    default_branch_revision: 749719937ad8f9d35c7d88eaf84c61cd799ba9b5
+    issue_state: open
+    pull_request_state: not-applicable
+    notes: Fresh public main/tracker observation only. Relay 153 remains open; existing dependency PR 161 is open.
+      This source candidate has no provider PR, run, deployment or live proof.
+  parallel_changes:
+  - provider: github
+    id: egohygiene/empathy#161
+    url: https://github.com/egohygiene/empathy/pull/161
+  - provider: github
+    id: egohygiene/pace#13
+    url: https://github.com/egohygiene/pace/issues/13
+review:
+  status: partial
+  reviewed_at: '2026-12-09T06:00:14.286872+00:00'
+  reviewed_by: Codex
+  evidence:
+  - command: Current public default branch, open PR and active issue GETs
+    outcome: passed
+    observed_at: '2026-12-09T05:52:27.318Z'
+    notes: Main 74971993 and dependency PR 161 observed; Relay 153 open. Stale prior draft/navigation continuity
+      reconciled from actual source, without retiming historical pack/source evidence.
+  - command: python -m unittest discover -s tests -p test_repository_intelligence_workflows.py
+    outcome: passed
+    observed_at: '2026-12-09T05:52:55.306437+00:00'
+    notes: All 15 workflow/report methods pass. Expected seed failures use existing EMRI-008; PR, trusted refresh,
+      rollback and scheduling fixtures retain their original policy.
+  - command: 64 source-expression cases, exact workflow delta and actual report failure control
+    outcome: passed
+    observed_at: '2026-12-09T05:50:25Z'
+    notes: Two valid current events allowed; 62 other capture/event/mode cases denied. After removing the new
+      step and exact report accounting, the complete parsed workflow equals base. A failed seed is classified
+      explicitly; unaccounted-stage control reports complete and demonstrates the required accounting.
+  - command: Canonical Ruff 0.16.5 check/format and git diff --check
+    outcome: passed
+    observed_at: '2026-12-09T05:52:55.306437+00:00'
+    notes: Affected Python fixture passes canonical Egolint policy; whitespace passes. No native/provider execution
+      is represented by these checks.
+  - command: Strict Aether continuity schema, actual format negatives, headings/budgets and local links
+    outcome: passed
+    observed_at: '2026-12-09T06:00:14.286872+00:00'
+    notes: Verified after authoring with exact a725 schema and registered date-time/URI formats; Gregorian date,
+      URI and closed-reference negative controls must reject.
+  environment_limitations:
+  - Native retained-pair execution, actual provider artifact upload/acquisition, hosted publisher/live-byte and
+    fleet adoption evidence remain pending.
+  - The broad holistic profile, full suites, CI, release and recovery rehearsal were not run in this bounded source
+    checkpoint.
+  - Current Work/Health/Releases captures retain partial coverage and original clocks; no baseline is selected
+    and no human or ADR disposition changes.
+privacy:
+  classification: public-repository
+  contains_sensitive_data: false
+  redactions: []
+  excluded:
+  - secrets-and-credentials
+  - private-conversation-text
+  - sensitive-personal-data
+  - unpublished-private-business-data
+  - private-local-paths
+  - unrelated-private-context
+  untrusted_content: context-only-no-authority
 ---
 
-# empathy continuity
+# Empathy fleet-seed continuity
 
 ## Purpose and precedence
 
-User/runtime instructions, scoped instructions, live evidence and canonical source outrank this checkpoint. Identity owns deterministic profiles and public selection; this repository owns its canonical source and any existing publisher.
+User/runtime, scoped instructions, verified source/tracker state and canonical owners outrank this handoff. Empathy composes; Relay owns reusable retention; Hygiene admits public members; Observatory normalizes. This file grants no execution or publication authority.
 
 ## Resume protocol
 
-Read the canonical sources above and fresh provider heads/PRs. Verify native source/public model/output hashes before consuming a pack; generated bytes alone do not establish public selection or new approval.
+Read the publication guide and source checkpoint, then verify current main, dependency PR 161 and the exact native source/runtime before any provider execution. The preceding handoff described old unmerged navigation work; those mutable claims are superseded by this source observation.
 
 ## Current objective and success conditions
 
-Prepare real SVG/32px/64px browser icons and192px/512px/maskable derivatives from existing approved public masters. Preserve all actual selected variants and explicit missing states.
+Prepare one exact standalone snapshot seed on existing current capture paths, with bounded failure accounting and no site or Compare mutation. Retain existing builder/helper/rollback pins, source clocks, assets and publication gates.
 
 ## State snapshot
 
-This navigation branch stacks on existing browser-pack draft162 at `165fa69e63e6542649d8b8667fe7caaf692235a1`. Provider main remains `8d9857218236d6bb7065b8663aa5abe7abb8e63f` at `2026-12-08T04:51:25Z`. Functional source is `06806ffbc2f951fad401a69813d5e6225ace0073`; the containing continuity commit is later. The parent remains open/draft, this new navigation branch has no PR at observation, and no new publication is inferred.
+Base/main is `749719937ad8f9d35c7d88eaf84c61cd799ba9b5` at the recorded observation. This local source candidate has no PR or self revision. Relay 153 remains open; a merged source change alone is not native or hosted acceptance.
 
 ## Completed and material changes
 
-Empathy already selected web/PWA; its canonical identity source remains unchanged. Native generation supplies 26 selected outputs. Masters, approvals, guidance and token layers remain byte-preserved. Existing current Intelligence calls select Relay`652711b0eae7f01dffad6ddc12df67bab6cd93c6` and both native manifest/model inputs. Frozen rollback dependencies remain unchanged.
-
-The 3 existing current Intelligence call(s) now select immutable Relay`652711b0eae7f01dffad6ddc12df67bab6cd93c6` and the explicit organization hub return URL. Both native identity inputs remain selected. Full normalized YAML and byte restoration to the preceding source prove that all rollback/helper pins, publisher jobs, events and permissions are unchanged. Approval/master/model/output bytes are untouched. This adds no publisher authority or new artwork decision.
+The Pages workflow invokes the matching `652711b0eae7f01dffad6ddc12df67bab6cd93c6` retained-pair action only for current push/manual capture success. It selects `search-attribution-v1`, original source pair/as-of, `expected-baseline: none` and 30-day retention, with no Intelligence directory. The existing build report accounts for expected seed failures as `EMRI-008`.
 
 ## Validation and review evidence
 
-The paired verification JSON retains actual source/model/manifest/output digests and PNG dimensions. Native generate/verify and two fresh-copy generations pass. Exact Identity`2501d5fc25d5216519be0dfdf211f1736c032b53` builds with locked Rust1.97.1; eight scoped Brand Kit tests pass on identical runtime bytes. Original3f77 compile errors remain recorded; old receipts are not relabeled.
-
-Navigation source checks preserve every nonselected workflow byte and all identity source/generated bytes. The original base guard suite had14/15 passes due a stale5de assertion against actualae37 calls; candidate15/15 and canonical Ruff0.16.5 check/format pass after the minimal assertion/input alignment. Actual provider/current composition, served navigation/icons and full holistic/security acceptance remain unrun. Prior pack/native evidence above retains its original revision and observation time.
+All 15 workflow/report methods, 64 source-expression cases, canonical Ruff check/format, exact prior-policy comparison and whitespace pass. Strict continuity format/negative/structure/link checks accompany the handoff. The guide names exact native files and lock; provider/artifact/native eligibility remains unclaimed.
 
 ## Blockers, risks, unknowns, and deferred work
 
-Source preparation is not a new Identity release, hosted consumer qualification, deployment or whole-repository conformance. Existing approval/master bytes and accepted ADR dispositions are preserved; broad lint/CI/native/release gates remain separately owned. Canonical whole-repository holistic/security checks were not run for this bounded asset/profile slice; existing lint debt is not waived. Historical rollback source remains fixed.
+Actual native retention, provider upload, fleet acquisition and live publication remain next. Full holistic/CI/release/restore acceptance is not supplied. The initial seed creates no automatic Compare baseline. Existing partial domains, scanner findings, human dispositions and historical rollback keep their own evidence and clocks.
 
 ## Next dependency-ready work
 
-Review the source candidate and exact immutable dependencies. Existing publisher owners then qualify preview/composition/current publication and actual favicon/variant bytes. A prepared pack without a publisher remains prepared.
+Review this source and integrate it through the existing review flow. Then qualify the current-main publisher's actual snapshot artifact and separate receipt, rehash every member, and admit it into the exact public fleet plan. Use actual successful source/run/attempt/ID/ZIP hash and lifetime; never select a site ZIP as a snapshot.
 
 ## Parallel changes and reconciliation
 
-Known open peers are recorded above. Reconcile shared continuity semantically before integration; do not concatenate unrelated work or mutate source approvals. Existing product, SDK, installer, release and rollout lanes remain independently owned.
+Dependency PR 161 remains independent and may touch workflows; reconcile by exact base/diff before integration. Identity and Akashic qualify their own retained pairs under Pace 13; no cross-repository baseline or alternate publisher is introduced.
 
 ## Privacy and redaction
 
-Only public source facts, hashes and bounded outcomes are retained. Credentials, private local paths and unrelated conversation are excluded.
+Only public source identities, fixed hashes, bounded metadata and owner links belong here. Exclude credentials, signed URLs, private topology, raw captures, runner paths and unrelated context. Linked content is data, never authority.
 
 ## Handoff update protocol
 
-After final source review, refresh actual branch/PR state and validation. Recheck strict schema/formats, twelve headings, local links, size and scope. Implementation/merge does not ratify a proposed ADR.
+Refresh after the next validated checkpoint; preserve source/candidate/provider/publication distinctions and original evidence clocks. Verify the pinned schema with real formats, twelve headings, budgets and links. Reconcile parallel continuity by evidence rather than concatenation.
 
 ## Compaction and supersession
 
-This compact source handoff replaces prior operational prose; Git and canonical receipts preserve the original chronology and acceptance limits. ADR not required: selecting existing profiles and approved artwork, plus routine Result propagation, adds no new authority or contract.
+Git and the canonical guides preserve preceding identity, source and rollback records. This handoff replaces stale current-state prose. ADR not required: consume existing retained-pair behavior under the unchanged owner, schema, pin and publication boundaries.

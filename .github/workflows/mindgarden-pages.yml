@@ -362,6 +362,20 @@ jobs:
           --right .cache/mindgarden/site
           --output .cache/mindgarden/publication/determinism.json
 
+      - name: Retain the exact current snapshot for fleet intake
+        id: snapshot_seed
+        if: >-
+          ${{ matrix.mode == 'current' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') &&
+          steps.source_capture_upload.outcome == 'success' &&
+          steps.source_capture_upload.outputs.artifact-id != '' }}
+        uses: egohygiene/relay/actions/repository-intelligence-compare-artifact@652711b0eae7f01dffad6ddc12df67bab6cd93c6
+        with:
+          source-directory: "${{ github.workspace }}/.cache/mindgarden/repository-intelligence/sources"
+          as-of: "${{ steps.public_sources.outputs.as-of }}"
+          normalization-profile: search-attribution-v1
+          expected-baseline: none
+          retention-days: "30"
+
       - name: Generate historical Repository Intelligence dashboard
         id: intelligence_rollback
         if: matrix.mode == 'rollback-v1.4'
@@ -498,7 +512,10 @@ jobs:
                   stages += ["public_sources", "source_capture_upload", "source_receipt",
                              "review_feed", "review_feed_upload", "review_feed_receipt"]
               stages += ["intelligence", "first_composition",
-                         "intelligence_duplicate", "duplicate", "composition"]
+                         "intelligence_duplicate", "duplicate"]
+              if os.environ["CAPTURE_EXPECTED"] == "true":
+                  stages.append("snapshot_seed")
+              stages.append("composition")
           else:
               stages += ["intelligence_rollback", "rollback"]
           stages += ["review_artifact", "provenance_artifact"]
@@ -522,7 +539,7 @@ jobs:
               "EMRI-005": "Inspect consumer baseline capture and non-clobber composition evidence.",
               "EMRI-006": "Inspect the pinned Relay generation and deterministic duplicate evidence.",
               "EMRI-007": "Restore the fixed historical Repository Intelligence rollback payload.",
-              "EMRI-008": "Restore complete review and provenance artifact retention before publication.",
+              "EMRI-008": "Restore complete snapshot, review and provenance artifact retention before publication.",
               "EMRI-009": "Inspect GitHub Pages configuration and complete-site artifact upload.",
               "EMRI-010": "Restore the bounded mode and trusted publication event policy.",
               "EMRI-011": "Restore bounded public source capture and exact same-run artifact handoff.",
@@ -538,7 +555,8 @@ jobs:
               "intelligence": "EMRI-006", "first_composition": "EMRI-006",
               "intelligence_duplicate": "EMRI-006", "duplicate": "EMRI-006",
               "intelligence_rollback": "EMRI-007", "rollback": "EMRI-007",
-              "report_selection_receipt": "EMRI-008", "review_artifact": "EMRI-008", "provenance_artifact": "EMRI-008",
+              "report_selection_receipt": "EMRI-008", "snapshot_seed": "EMRI-008",
+              "review_artifact": "EMRI-008", "provenance_artifact": "EMRI-008",
               "configure_pages": "EMRI-009", "pages_artifact": "EMRI-009",
               "mode-selection": "EMRI-010", "publication-policy": "EMRI-010",
           }

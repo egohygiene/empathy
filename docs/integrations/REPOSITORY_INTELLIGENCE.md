@@ -28,6 +28,32 @@ retains its historical capture selection and qualification limits. The
 retains the preceding source selection. Historical acceptance
 evidence remains bound to its original revisions; #94 stays completed.
 
+## Standalone fleet snapshot seed
+
+The current Mindgarden build retains its exact normalized source pair after
+the duplicate-build check, using the existing Relay retained-pair action at
+the same `652711b0eae7f01dffad6ddc12df67bab6cd93c6` source as the builder.
+This step requires current mode and a successful, nonempty same-run public
+capture upload. PR, trusted producer refresh and historical rollback paths
+retain their existing no-seed behavior.
+
+The ordinary artifact contains only `projection.json`, `snapshot.json` and
+`snapshot-bundle.json` under `egohygiene.relay.snapshot-artifact-bundle/v1`.
+It selects `search-attribution-v1` and its exact normalization lock
+`d5c915f16d3ca6cbe8ab5899f586aeb2ffc3f11ec9b91cd57935f0b8015e4830`,
+retains the actual source-capture clock, and has 30-day retention. Its separate
+operational receipt records the actual upload outcome. No existing baseline is
+selected, and no Intelligence directory is passed for Compare recomposition.
+
+The existing sanitized build report treats a missing or failed expected seed
+as artifact-retention failure `EMRI-008`. Relay's fleet receiver must still
+verify the exact public catalog membership, repository/source/run/attempt,
+artifact name, ZIP digest, original pair bytes and lifetime before selecting it.
+An uploaded site or a source merge is not that acceptance evidence. Actual
+native retention, provider upload and fleet acquisition remain qualification
+checkpoints under [Relay #153](https://github.com/egohygiene/relay/issues/153)
+and [Pace #13](https://github.com/egohygiene/pace/issues/13).
+
 ## Immutable inputs and ownership
 
 | Input                                | Reviewed revision                          | Role                                                                                                                                     |
