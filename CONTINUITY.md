@@ -13,11 +13,11 @@ document:
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Integrate eight compatible action updates while retaining the reviewed MegaLinter engine/catalog
+  purpose: Integrate compatible action updates while retaining the reviewed MegaLinter engine/catalog
     identity.
   includes:
   - Current baseline source reconciled into the existing dependency PR.
-  - Eight compatible Actions updates; both MegaLinter workflows retain reviewed v10.0.0 commit 15e5b45552097e318c93de385779ce3b1084052c.
+  - Compatible Actions updates; both MegaLinter workflows retain reviewed v10.0.0 commit 15e5b45552097e318c93de385779ce3b1084052c.
   excludes:
   - Generated catalog/ownership changes, report publication and policy activation.
   - Native/hosted/holistic qualification or fabricated reviewed staging-base evidence.
@@ -37,7 +37,7 @@ scope:
   - https://github.com/egohygiene/empathy/issues/105
   - https://github.com/egohygiene/.github/issues/96
 work:
-  objective: Integrate eight compatible action updates while retaining the reviewed MegaLinter engine/catalog
+  objective: Integrate compatible action updates while retaining the reviewed MegaLinter engine/catalog
     identity.
   success_conditions:
   - Workflow engine commit matches the canonical reviewed catalog.
@@ -124,7 +124,7 @@ Read the canonical sources and owner issues below. Recheck main, open PRs and af
 
 ## Current objective and success conditions
 
-Integrate eight compatible action updates while retaining the reviewed MegaLinter engine/catalog identity.
+Integrate compatible action updates while retaining the reviewed MegaLinter engine/catalog identity.
 
 ## State snapshot
 
@@ -132,7 +132,7 @@ At 2026-12-13T01:13:28Z, verified main was 55a91cbfe6d7ad17a63e1b15ff627927ca285
 
 ## Completed and material changes
 
-Reconciles the dependency branch with current main and retains the governed MegaLinter10.0.0 action pin in normal/fix workflows instead of silently changing generated policy catalogs. Eight other compatible Actions updates remain. Historical tracked reports and the sole Intelligence publisher are preserved.
+Reconciles the dependency branch with current main and retains the governed MegaLinter10.0.0 action pin in normal/fix workflows instead of silently changing generated policy catalogs. Other compatible Actions updates remain. Historical tracked reports and the sole Intelligence publisher are preserved.
 
 ## Validation and review evidence
 
