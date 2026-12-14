@@ -1,38 +1,38 @@
 {
-  "commit": "8688538ed5202cbbb63f41a0eb432a6d1a65ba46",
+  "commit": "902f96035602074466f571249d74f427230508ba",
   "execution": {
     "message": "OpenSSF Scorecard produced valid SARIF output.",
     "state": "success"
   },
   "findings": {
-    "advisory": 8,
+    "advisory": 10,
     "blocking": 0,
     "by_severity": {
       "critical": 0,
       "high": 4,
-      "low": 1,
-      "medium": 3,
+      "low": 2,
+      "medium": 4,
       "unknown": 0
     },
     "state": "attention",
-    "total": 8
+    "total": 10
   },
   "freshness": {
-    "expires_at": "2026-12-17T08:04:53Z",
+    "expires_at": "2026-12-22T22:59:21Z",
     "stale_after_days": 8
   },
-  "generated_at": "2026-12-09T08:04:53Z",
+  "generated_at": "2026-12-14T22:59:21Z",
   "links": {
     "detail": "https://scorecard.dev/viewer/?uri=github.com/egohygiene/empathy",
     "security": "https://github.com/egohygiene/empathy/security/code-scanning",
-    "source": "https://github.com/egohygiene/empathy/commit/8688538ed5202cbbb63f41a0eb432a6d1a65ba46",
-    "workflow": "https://github.com/egohygiene/empathy/actions/runs/48257166290"
+    "source": "https://github.com/egohygiene/empathy/commit/902f96035602074466f571249d74f427230508ba",
+    "workflow": "https://github.com/egohygiene/empathy/actions/runs/49414086805"
   },
   "producer": "scorecard",
   "provenance": {
-    "event": "push",
+    "event": "schedule",
     "run_attempt": 1,
-    "run_id": "48257166290",
+    "run_id": "49414086805",
     "workflow": "OpenSSF Scorecard"
   },
   "repository": "egohygiene/empathy",
@@ -43,7 +43,7 @@
     "aggregate_source": "unavailable",
     "api_status": "invalid",
     "check_source": "sarif",
-    "checks_needing_attention": 8,
+    "checks_needing_attention": 10,
     "checks_total": 18,
     "weakest_checks": [
       {
@@ -51,56 +51,70 @@
         "name": "Branch-Protection",
         "risk": "high",
         "score": 0,
-        "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#branch-protection"
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection"
       },
       {
         "id": "CIIBestPracticesID",
         "name": "CII-Best-Practices",
         "risk": "low",
         "score": 0,
-        "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#cii-best-practices"
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices"
       },
       {
         "id": "CodeReviewID",
         "name": "Code-Review",
         "risk": "high",
         "score": 0,
-        "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#code-review"
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review"
       },
       {
         "id": "FuzzingID",
         "name": "Fuzzing",
         "risk": "medium",
         "score": 0,
-        "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#fuzzing"
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing"
       },
       {
         "id": "TokenPermissionsID",
         "name": "Token-Permissions",
         "risk": "high",
         "score": 0,
-        "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#token-permissions"
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions"
       },
       {
         "id": "VulnerabilitiesID",
         "name": "Vulnerabilities",
         "risk": "high",
         "score": 0,
-        "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#vulnerabilities"
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#vulnerabilities"
       },
       {
         "id": "PinnedDependenciesID",
         "name": "Pinned-Dependencies",
         "risk": "medium",
         "score": 4,
-        "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#pinned-dependencies"
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies"
       },
       {
         "id": "SecurityPolicyID",
         "name": "Security-Policy",
         "risk": "medium",
         "score": 4,
-        "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#security-policy"
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
+      },
+      {
+        "id": "CITestsID",
+        "name": "CI-Tests",
+        "risk": "low",
+        "score": 7,
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#ci-tests"
+      },
+      {
+        "id": "SASTID",
+        "name": "SAST",
+        "risk": "medium",
+        "score": 9,
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
       }
     ]
   }
