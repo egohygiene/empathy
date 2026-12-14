@@ -11,7 +11,7 @@ jobs:
     permissions:
       contents: read
     # Portable Relay candidate; preserve the existing intentional failure contract.
-    uses: egohygiene/relay/.github/workflows/repository-intelligence.yml@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17
+    uses: egohygiene/relay/.github/workflows/repository-intelligence.yml@1573d2a9376615223eed44e6e5b787f72b898190
     with:
       max-depth: "21"
       artifact-retention-days: 30

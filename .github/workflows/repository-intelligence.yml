@@ -95,7 +95,7 @@ jobs:
       - name: Capture public Work, Health and Releases sources
         id: public_sources
         if: github.event_name == 'workflow_dispatch'
-        uses: egohygiene/relay/actions/repository-intelligence-github-sources@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17
+        uses: egohygiene/relay/actions/repository-intelligence-github-sources@1573d2a9376615223eed44e6e5b787f72b898190
         with:
           github-token: "${{ github.token }}"
           include-titles: "true"
@@ -115,7 +115,7 @@ jobs:
         id: review_feed
         if: github.event_name == 'workflow_dispatch'
         # Reviewed typed feed source; original report times and human authority remain separate.
-        uses: egohygiene/relay/actions/repository-intelligence-review-feed@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17
+        uses: egohygiene/relay/actions/repository-intelligence-review-feed@1573d2a9376615223eed44e6e5b787f72b898190
         with:
           source-root: "."
           plan: "${{ inputs.review-plan || '.config/repository-intelligence/review-plan.json' }}"
