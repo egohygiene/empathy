@@ -159,7 +159,7 @@
     "@typescript-eslint/eslint-plugin": "^8.65.0",
     "@typescript-eslint/parser": "^8.65.0",
     "@vercel/ncc": "^0.44.1",
-    "@vercel/node": "^5.9.3",
+    "@vercel/node": "^39.0.1",
     "all-contributors-cli": "^6.26.1",
     "browserslist": "^4.28.7",
     "check-dependency-version-consistency": "^6.0.0",
