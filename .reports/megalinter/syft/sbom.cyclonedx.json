@@ -2,17 +2,17 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:d41e29cc-fc83-46ab-8df7-6f4d274492c3",
+  "serialNumber": "urn:uuid:89ede2b0-033c-4fbf-bde8-52da9e93404d",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-09T19:26:35Z",
+    "timestamp": "2026-12-16T16:22:09Z",
     "tools": {
       "components": [
         {
           "type": "application",
           "author": "anchore",
           "name": "syft",
-          "version": "1.55.0"
+          "version": "1.50.0"
         }
       ]
     },
@@ -61026,7 +61026,7 @@
       },
       "name": "@fastify/busboy",
       "version": "2.1.1",
-      "cpe": "cpe:2.3:a:fastify:fastify\\/busyboy:2.1.1:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:\\@fastify\\/busboy:\\@fastify\\/busboy:2.1.1:*:*:*:*:*:*:*",
       "purl": "pkg:npm/%40fastify/busboy@2.1.1",
       "properties": [
         {
@@ -160074,71 +160074,6 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294?package-id=42c4c682224e12d0",
-      "type": "library",
-      "supplier": {
-        "name": "Organization: Ego Hygiene"
-      },
-      "name": "actions/dependency-review-action",
-      "version": "a1d282b36b6f3519aa1f3fc636f609c47dddb294",
-      "cpe": "cpe:2.3:a:actions\\/dependency-review-action:actions\\/dependency-review-action:a1d282b36b6f3519aa1f3fc636f609c47dddb294:*:*:*:*:*:*:*",
-      "purl": "pkg:github/actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294",
-      "properties": [
-        {
-          "name": "syft:package:foundBy",
-          "value": "github-actions-usage-cataloger"
-        },
-        {
-          "name": "syft:package:type",
-          "value": "github-action"
-        },
-        {
-          "name": "syft:package:metadataType",
-          "value": "github-actions-use-statement"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/dependency-review-action:actions\\/dependency_review_action:a1d282b36b6f3519aa1f3fc636f609c47dddb294:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/dependency_review_action:actions\\/dependency-review-action:a1d282b36b6f3519aa1f3fc636f609c47dddb294:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/dependency_review_action:actions\\/dependency_review_action:a1d282b36b6f3519aa1f3fc636f609c47dddb294:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/dependency-review:actions\\/dependency-review-action:a1d282b36b6f3519aa1f3fc636f609c47dddb294:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/dependency-review:actions\\/dependency_review_action:a1d282b36b6f3519aa1f3fc636f609c47dddb294:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/dependency_review:actions\\/dependency-review-action:a1d282b36b6f3519aa1f3fc636f609c47dddb294:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/dependency_review:actions\\/dependency_review_action:a1d282b36b6f3519aa1f3fc636f609c47dddb294:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/dependency:actions\\/dependency-review-action:a1d282b36b6f3519aa1f3fc636f609c47dddb294:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/dependency:actions\\/dependency_review_action:a1d282b36b6f3519aa1f3fc636f609c47dddb294:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:location:0:path",
-          "value": "/.github/workflows/dependency-review.yml"
-        }
-      ]
-    },
-    {
       "bom-ref": "pkg:github/actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294?package-id=343d4515c59b0ec1",
       "type": "library",
       "supplier": {
@@ -160200,6 +160135,71 @@
         {
           "name": "syft:location:0:path",
           "value": "/holon/packs/react-vite/template/.github/workflows/dependency-review.yml"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:github/actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec?package-id=eda44b50d50c59ca",
+      "type": "library",
+      "supplier": {
+        "name": "Organization: Ego Hygiene"
+      },
+      "name": "actions/dependency-review-action",
+      "version": "bbc44d14a204704ccc493733616cd1e93a0321ec",
+      "cpe": "cpe:2.3:a:actions\\/dependency-review-action:actions\\/dependency-review-action:bbc44d14a204704ccc493733616cd1e93a0321ec:*:*:*:*:*:*:*",
+      "purl": "pkg:github/actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "github-actions-usage-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "github-action"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "github-actions-use-statement"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:actions\\/dependency-review-action:actions\\/dependency_review_action:bbc44d14a204704ccc493733616cd1e93a0321ec:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:actions\\/dependency_review_action:actions\\/dependency-review-action:bbc44d14a204704ccc493733616cd1e93a0321ec:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:actions\\/dependency_review_action:actions\\/dependency_review_action:bbc44d14a204704ccc493733616cd1e93a0321ec:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:actions\\/dependency-review:actions\\/dependency-review-action:bbc44d14a204704ccc493733616cd1e93a0321ec:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:actions\\/dependency-review:actions\\/dependency_review_action:bbc44d14a204704ccc493733616cd1e93a0321ec:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:actions\\/dependency_review:actions\\/dependency-review-action:bbc44d14a204704ccc493733616cd1e93a0321ec:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:actions\\/dependency_review:actions\\/dependency_review_action:bbc44d14a204704ccc493733616cd1e93a0321ec:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:actions\\/dependency:actions\\/dependency-review-action:bbc44d14a204704ccc493733616cd1e93a0321ec:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:actions\\/dependency:actions\\/dependency_review_action:bbc44d14a204704ccc493733616cd1e93a0321ec:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/.github/workflows/dependency-review.yml"
         }
       ]
     },
@@ -161997,15 +161997,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1?package-id=4186617ba0f2b5d8",
+      "bom-ref": "pkg:github/actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce?package-id=b004a274e87cf873",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "actions/setup-node",
-      "version": "949feb2413d6458794dcd2491c4babbbce0c15c1",
-      "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*",
-      "purl": "pkg:github/actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+      "version": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+      "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*",
+      "purl": "pkg:github/actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -162021,23 +162021,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -162046,15 +162046,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1?package-id=a3f0d54c7f032321",
+      "bom-ref": "pkg:github/actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce?package-id=5f41181f7f2b3e2e",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "actions/setup-node",
-      "version": "949feb2413d6458794dcd2491c4babbbce0c15c1",
-      "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*",
-      "purl": "pkg:github/actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+      "version": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+      "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*",
+      "purl": "pkg:github/actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -162070,23 +162070,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -162095,15 +162095,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1?package-id=c2b959861ee08c46",
+      "bom-ref": "pkg:github/actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce?package-id=499aa7ac995bb3e7",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "actions/setup-node",
-      "version": "949feb2413d6458794dcd2491c4babbbce0c15c1",
-      "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*",
-      "purl": "pkg:github/actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+      "version": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+      "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*",
+      "purl": "pkg:github/actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -162119,23 +162119,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:949feb2413d6458794dcd2491c4babbbce0c15c1:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -183494,7 +183494,7 @@
       },
       "name": "bluebird",
       "version": "3.7.2",
-      "cpe": "cpe:2.3:a:bluebirdjs:bluebird:3.7.2:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:bluebird:bluebird:3.7.2:*:*:*:*:*:*:*",
       "purl": "pkg:npm/bluebird@3.7.2",
       "properties": [
         {
@@ -183527,7 +183527,7 @@
       },
       "name": "bluebird",
       "version": "3.7.2",
-      "cpe": "cpe:2.3:a:bluebirdjs:bluebird:3.7.2:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:bluebird:bluebird:3.7.2:*:*:*:*:*:*:*",
       "purl": "pkg:npm/bluebird@3.7.2",
       "properties": [
         {
@@ -225263,7 +225263,7 @@
       },
       "name": "egohygiene-clippy-fixture",
       "version": "0.1.0",
-      "cpe": "cpe:2.3:a:egohygiene-clippy-fixture_project:egohygiene-clippy-fixture:0.1.0:*:*:*:*:rust:*:*",
+      "cpe": "cpe:2.3:a:egohygiene-clippy-fixture:egohygiene-clippy-fixture:0.1.0:*:*:*:*:*:*:*",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -225283,47 +225283,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene-clippy-fixture_project:egohygiene_clippy_fixture:0.1.0:*:*:*:*:rust:*:*"
+          "value": "cpe:2.3:a:egohygiene-clippy-fixture:egohygiene_clippy_fixture:0.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene-clippy-fixture:egohygiene-clippy-fixture:0.1.0:*:*:*:*:rust:*:*"
+          "value": "cpe:2.3:a:egohygiene_clippy_fixture:egohygiene-clippy-fixture:0.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene-clippy-fixture:egohygiene_clippy_fixture:0.1.0:*:*:*:*:rust:*:*"
+          "value": "cpe:2.3:a:egohygiene_clippy_fixture:egohygiene_clippy_fixture:0.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene_clippy_fixture:egohygiene-clippy-fixture:0.1.0:*:*:*:*:rust:*:*"
+          "value": "cpe:2.3:a:egohygiene-clippy:egohygiene-clippy-fixture:0.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene_clippy_fixture:egohygiene_clippy_fixture:0.1.0:*:*:*:*:rust:*:*"
+          "value": "cpe:2.3:a:egohygiene-clippy:egohygiene_clippy_fixture:0.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene-clippy:egohygiene-clippy-fixture:0.1.0:*:*:*:*:rust:*:*"
+          "value": "cpe:2.3:a:egohygiene_clippy:egohygiene-clippy-fixture:0.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene-clippy:egohygiene_clippy_fixture:0.1.0:*:*:*:*:rust:*:*"
+          "value": "cpe:2.3:a:egohygiene_clippy:egohygiene_clippy_fixture:0.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene_clippy:egohygiene-clippy-fixture:0.1.0:*:*:*:*:rust:*:*"
+          "value": "cpe:2.3:a:egohygiene:egohygiene-clippy-fixture:0.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene_clippy:egohygiene_clippy_fixture:0.1.0:*:*:*:*:rust:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene:egohygiene-clippy-fixture:0.1.0:*:*:*:*:rust:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene:egohygiene_clippy_fixture:0.1.0:*:*:*:*:rust:*:*"
+          "value": "cpe:2.3:a:egohygiene:egohygiene_clippy_fixture:0.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -225381,15 +225373,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/egohygiene/relay@41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b?package-id=26f92849d4634be1#actions/normalize-repository-report",
+      "bom-ref": "pkg:github/egohygiene/relay@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17?package-id=78500e13d179f746#actions/normalize-repository-report",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "egohygiene/relay/actions/normalize-repository-report",
-      "version": "41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b",
-      "cpe": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository-report:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*",
-      "purl": "pkg:github/egohygiene/relay@41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b#actions/normalize-repository-report",
+      "version": "7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17",
+      "cpe": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository-report:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*",
+      "purl": "pkg:github/egohygiene/relay@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17#actions/normalize-repository-report",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -225405,39 +225397,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository-report:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository-report:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository_report:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository_report:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository_report:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository_report:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -225446,15 +225438,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/egohygiene/relay@41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b?package-id=de040b0bfe05e9d6#actions/normalize-repository-report",
+      "bom-ref": "pkg:github/egohygiene/relay@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17?package-id=df134cd35a20d731#actions/normalize-repository-report",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "egohygiene/relay/actions/normalize-repository-report",
-      "version": "41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b",
-      "cpe": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository-report:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*",
-      "purl": "pkg:github/egohygiene/relay@41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b#actions/normalize-repository-report",
+      "version": "7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17",
+      "cpe": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository-report:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*",
+      "purl": "pkg:github/egohygiene/relay@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17#actions/normalize-repository-report",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -225470,39 +225462,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository-report:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository-report:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository_report:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository_report:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository_report:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository_report:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -225511,15 +225503,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/egohygiene/relay@41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b?package-id=864ddb2d0ee49fba#actions/normalize-repository-report",
+      "bom-ref": "pkg:github/egohygiene/relay@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17?package-id=69941c4e6fa08af4#actions/normalize-repository-report",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "egohygiene/relay/actions/normalize-repository-report",
-      "version": "41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b",
-      "cpe": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository-report:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*",
-      "purl": "pkg:github/egohygiene/relay@41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b#actions/normalize-repository-report",
+      "version": "7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17",
+      "cpe": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository-report:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*",
+      "purl": "pkg:github/egohygiene/relay@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17#actions/normalize-repository-report",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -225535,39 +225527,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository-report:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository-report:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository_report:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository_report:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository_report:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository_report:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize-repository:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize_repository:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize:egohygiene\\/relay\\/actions\\/normalize-repository-report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize:egohygiene\\/relay\\/actions\\/normalize-repository-report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize:egohygiene\\/relay\\/actions\\/normalize_repository_report:41fe97bc69e44fdaff6b6c34ae28e4d2af22e41b:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:egohygiene\\/relay\\/actions\\/normalize:egohygiene\\/relay\\/actions\\/normalize_repository_report:7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -242258,7 +242250,7 @@
       },
       "name": "fflate",
       "version": "0.8.3",
-      "cpe": "cpe:2.3:a:101arrowz:fflate:0.8.3:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:fflate:fflate:0.8.3:*:*:*:*:*:*:*",
       "purl": "pkg:npm/fflate@0.8.3",
       "properties": [
         {
@@ -242291,7 +242283,7 @@
       },
       "name": "fflate",
       "version": "0.8.3",
-      "cpe": "cpe:2.3:a:101arrowz:fflate:0.8.3:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:fflate:fflate:0.8.3:*:*:*:*:*:*:*",
       "purl": "pkg:npm/fflate@0.8.3",
       "properties": [
         {
@@ -255669,15 +255661,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066?package-id=9dc6924affef9b69#analyze",
+      "bom-ref": "pkg:github/github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934?package-id=8377acca65ea117a#analyze",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "github/codeql-action/analyze",
-      "version": "33d7b85da1a04171e211befe2c739303b9a4c066",
-      "cpe": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql-action\\/analyze:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*",
-      "purl": "pkg:github/github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066#analyze",
+      "version": "915412ff23e8b7659517e607487dbeae018f2934",
+      "cpe": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql-action\\/analyze:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*",
+      "purl": "pkg:github/github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934#analyze",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -255693,23 +255685,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql_action\\/analyze:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql_action\\/analyze:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql-action\\/analyze:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql-action\\/analyze:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql_action\\/analyze:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql_action\\/analyze:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/analyze:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/analyze:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/analyze:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/analyze:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -255718,15 +255710,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066?package-id=95beb883eeeda742#init",
+      "bom-ref": "pkg:github/github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934?package-id=8bf4c684f7fee432#init",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "github/codeql-action/init",
-      "version": "33d7b85da1a04171e211befe2c739303b9a4c066",
-      "cpe": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql-action\\/init:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*",
-      "purl": "pkg:github/github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066#init",
+      "version": "915412ff23e8b7659517e607487dbeae018f2934",
+      "cpe": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql-action\\/init:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*",
+      "purl": "pkg:github/github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934#init",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -255742,23 +255734,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql_action\\/init:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql_action\\/init:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql-action\\/init:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql-action\\/init:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql_action\\/init:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql_action\\/init:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/init:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/init:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/init:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/init:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -255767,15 +255759,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066?package-id=b1176583834516de#upload-sarif",
+      "bom-ref": "pkg:github/github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934?package-id=fd9b43c91d3a3959#upload-sarif",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "github/codeql-action/upload-sarif",
-      "version": "33d7b85da1a04171e211befe2c739303b9a4c066",
-      "cpe": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*",
-      "purl": "pkg:github/github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066#upload-sarif",
+      "version": "915412ff23e8b7659517e607487dbeae018f2934",
+      "cpe": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*",
+      "purl": "pkg:github/github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934#upload-sarif",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -255791,39 +255783,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -255832,15 +255824,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066?package-id=a2896edafd1e98bf#upload-sarif",
+      "bom-ref": "pkg:github/github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934?package-id=2d73cd1924bb5564#upload-sarif",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "github/codeql-action/upload-sarif",
-      "version": "33d7b85da1a04171e211befe2c739303b9a4c066",
-      "cpe": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*",
-      "purl": "pkg:github/github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066#upload-sarif",
+      "version": "915412ff23e8b7659517e607487dbeae018f2934",
+      "cpe": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*",
+      "purl": "pkg:github/github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934#upload-sarif",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -255856,39 +255848,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -255897,15 +255889,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066?package-id=43cde42f89a62ac2#upload-sarif",
+      "bom-ref": "pkg:github/github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934?package-id=c2f4f835d7dfb1b8#upload-sarif",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "github/codeql-action/upload-sarif",
-      "version": "33d7b85da1a04171e211befe2c739303b9a4c066",
-      "cpe": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*",
-      "purl": "pkg:github/github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066#upload-sarif",
+      "version": "915412ff23e8b7659517e607487dbeae018f2934",
+      "cpe": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*",
+      "purl": "pkg:github/github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934#upload-sarif",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -255921,39 +255913,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/upload-sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/upload-sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/upload_sarif:33d7b85da1a04171e211befe2c739303b9a4c066:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/upload_sarif:915412ff23e8b7659517e607487dbeae018f2934:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -304853,7 +304845,7 @@
       },
       "name": "ky",
       "version": "1.14.3",
-      "cpe": "cpe:2.3:a:sindresorhus:ky:1.14.3:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:ky:ky:1.14.3:*:*:*:*:*:*:*",
       "purl": "pkg:npm/ky@1.14.3",
       "properties": [
         {
@@ -304886,7 +304878,7 @@
       },
       "name": "ky",
       "version": "1.14.3",
-      "cpe": "cpe:2.3:a:sindresorhus:ky:1.14.3:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:ky:ky:1.14.3:*:*:*:*:*:*:*",
       "purl": "pkg:npm/ky@1.14.3",
       "properties": [
         {
@@ -343792,7 +343784,7 @@
       },
       "name": "msgpack",
       "version": "1.2.1",
-      "cpe": "cpe:2.3:a:msgpack:messagepack:1.2.1:*:*:*:*:python:*:*",
+      "cpe": "cpe:2.3:a:python-msgpack:python-msgpack:1.2.1:*:*:*:*:*:*:*",
       "purl": "pkg:pypi/msgpack@1.2.1",
       "properties": [
         {
@@ -343810,6 +343802,50 @@
         {
           "name": "syft:package:metadataType",
           "value": "python-uv-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-msgpack:python_msgpack:1.2.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_msgpack:python-msgpack:1.2.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_msgpack:python_msgpack:1.2.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:msgpack:python-msgpack:1.2.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:msgpack:python_msgpack:1.2.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-msgpack:msgpack:1.2.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_msgpack:msgpack:1.2.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-msgpack:1.2.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_msgpack:1.2.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:msgpack:msgpack:1.2.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:msgpack:1.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -355569,15 +355605,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/ossf/scorecard-action@fa7117db83c52d787ae5a89f350999701505d78e?package-id=ad7c4dad9cd6bd6d",
+      "bom-ref": "pkg:github/ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5?package-id=922342c7c4278036",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "ossf/scorecard-action",
-      "version": "fa7117db83c52d787ae5a89f350999701505d78e",
-      "cpe": "cpe:2.3:a:ossf\\/scorecard-action:ossf\\/scorecard-action:fa7117db83c52d787ae5a89f350999701505d78e:*:*:*:*:*:*:*",
-      "purl": "pkg:github/ossf/scorecard-action@fa7117db83c52d787ae5a89f350999701505d78e",
+      "version": "23f22cd43608bae7a1f1fa2603d7314dee9538a5",
+      "cpe": "cpe:2.3:a:ossf\\/scorecard-action:ossf\\/scorecard-action:23f22cd43608bae7a1f1fa2603d7314dee9538a5:*:*:*:*:*:*:*",
+      "purl": "pkg:github/ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -355593,23 +355629,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:ossf\\/scorecard-action:ossf\\/scorecard_action:fa7117db83c52d787ae5a89f350999701505d78e:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:ossf\\/scorecard-action:ossf\\/scorecard_action:23f22cd43608bae7a1f1fa2603d7314dee9538a5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:ossf\\/scorecard_action:ossf\\/scorecard-action:fa7117db83c52d787ae5a89f350999701505d78e:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:ossf\\/scorecard_action:ossf\\/scorecard-action:23f22cd43608bae7a1f1fa2603d7314dee9538a5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:ossf\\/scorecard_action:ossf\\/scorecard_action:fa7117db83c52d787ae5a89f350999701505d78e:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:ossf\\/scorecard_action:ossf\\/scorecard_action:23f22cd43608bae7a1f1fa2603d7314dee9538a5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:ossf\\/scorecard:ossf\\/scorecard-action:fa7117db83c52d787ae5a89f350999701505d78e:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:ossf\\/scorecard:ossf\\/scorecard-action:23f22cd43608bae7a1f1fa2603d7314dee9538a5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:ossf\\/scorecard:ossf\\/scorecard_action:fa7117db83c52d787ae5a89f350999701505d78e:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:ossf\\/scorecard:ossf\\/scorecard_action:23f22cd43608bae7a1f1fa2603d7314dee9538a5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -356068,15 +356104,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/oxsecurity/megalinter@f2fe8c1cba37091848df3e524066c8c23ef353ed?package-id=461342cc845f8e18",
+      "bom-ref": "pkg:github/oxsecurity/megalinter@15e5b45552097e318c93de385779ce3b1084052c?package-id=8b8aac745cd3c514",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "oxsecurity/megalinter",
-      "version": "f2fe8c1cba37091848df3e524066c8c23ef353ed",
-      "cpe": "cpe:2.3:a:oxsecurity\\/megalinter:oxsecurity\\/megalinter:f2fe8c1cba37091848df3e524066c8c23ef353ed:*:*:*:*:*:*:*",
-      "purl": "pkg:github/oxsecurity/megalinter@f2fe8c1cba37091848df3e524066c8c23ef353ed",
+      "version": "15e5b45552097e318c93de385779ce3b1084052c",
+      "cpe": "cpe:2.3:a:oxsecurity\\/megalinter:oxsecurity\\/megalinter:15e5b45552097e318c93de385779ce3b1084052c:*:*:*:*:*:*:*",
+      "purl": "pkg:github/oxsecurity/megalinter@15e5b45552097e318c93de385779ce3b1084052c",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -356097,15 +356133,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/oxsecurity/megalinter@f2fe8c1cba37091848df3e524066c8c23ef353ed?package-id=3d1204acecf128cd",
+      "bom-ref": "pkg:github/oxsecurity/megalinter@15e5b45552097e318c93de385779ce3b1084052c?package-id=a81e459479013789",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "oxsecurity/megalinter",
-      "version": "f2fe8c1cba37091848df3e524066c8c23ef353ed",
-      "cpe": "cpe:2.3:a:oxsecurity\\/megalinter:oxsecurity\\/megalinter:f2fe8c1cba37091848df3e524066c8c23ef353ed:*:*:*:*:*:*:*",
-      "purl": "pkg:github/oxsecurity/megalinter@f2fe8c1cba37091848df3e524066c8c23ef353ed",
+      "version": "15e5b45552097e318c93de385779ce3b1084052c",
+      "cpe": "cpe:2.3:a:oxsecurity\\/megalinter:oxsecurity\\/megalinter:15e5b45552097e318c93de385779ce3b1084052c:*:*:*:*:*:*:*",
+      "purl": "pkg:github/oxsecurity/megalinter@15e5b45552097e318c93de385779ce3b1084052c",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -366767,15 +366803,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/peter-evans/create-pull-request@15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8?package-id=48bfdc9a2b565300",
+      "bom-ref": "pkg:github/peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1?package-id=08c154f0883d8738",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "peter-evans/create-pull-request",
-      "version": "15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8",
-      "cpe": "cpe:2.3:a:peter-evans\\/create-pull-request:peter-evans\\/create-pull-request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*",
-      "purl": "pkg:github/peter-evans/create-pull-request@15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8",
+      "version": "3ffccacd46053766916f087ce41d627c0b8cf2d1",
+      "cpe": "cpe:2.3:a:peter-evans\\/create-pull-request:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*",
+      "purl": "pkg:github/peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -366791,55 +366827,55 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:peter-evans\\/create-pull-request:peter_evans\\/create_pull_request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:peter-evans\\/create-pull-request:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:peter_evans\\/create_pull_request:peter-evans\\/create-pull-request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:peter_evans\\/create_pull_request:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:peter_evans\\/create_pull_request:peter_evans\\/create_pull_request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:peter_evans\\/create_pull_request:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:peter-evans\\/create-pull:peter-evans\\/create-pull-request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:peter-evans\\/create-pull:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:peter-evans\\/create-pull:peter_evans\\/create_pull_request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:peter-evans\\/create-pull:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:peter_evans\\/create_pull:peter-evans\\/create-pull-request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:peter_evans\\/create_pull:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:peter_evans\\/create_pull:peter_evans\\/create_pull_request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:peter_evans\\/create_pull:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:peter-evans\\/create:peter-evans\\/create-pull-request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:peter-evans\\/create:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:peter-evans\\/create:peter_evans\\/create_pull_request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:peter-evans\\/create:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:peter_evans\\/create:peter-evans\\/create-pull-request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:peter_evans\\/create:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:peter_evans\\/create:peter_evans\\/create_pull_request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:peter_evans\\/create:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:peter:peter-evans\\/create-pull-request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:peter:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:peter:peter_evans\\/create_pull_request:15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:peter:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -395661,7 +395697,7 @@
       },
       "name": "pydantic-settings",
       "version": "2.10.1",
-      "cpe": "cpe:2.3:a:pydantic:pydantic-settings:2.10.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:python-pydantic-settings:python-pydantic-settings:2.10.1:*:*:*:*:*:*:*",
       "purl": "pkg:pypi/pydantic-settings@2.10.1",
       "properties": [
         {
@@ -395681,6 +395717,130 @@
           "value": "python-poetry-lock-entry"
         },
         {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic-settings:python_pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic_settings:python-pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic_settings:python_pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic-settings:python-pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic-settings:python_pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic_settings:python-pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic_settings:python_pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic-settings:pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic-settings:pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic_settings:pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic_settings:pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:python-pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:python_pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:python-pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:python_pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic-settings:pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic-settings:pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic_settings:pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic_settings:pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:python-pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:python_pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:pydantic-settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:pydantic_settings:2.10.1:*:*:*:*:*:*:*"
+        },
+        {
           "name": "syft:location:0:path",
           "value": "/.staging/devenvironment/containers/services/api/poetry.lock"
         }
@@ -395694,7 +395854,7 @@
       },
       "name": "pydantic-settings",
       "version": "2.15.0",
-      "cpe": "cpe:2.3:a:pydantic:pydantic-settings:2.15.0:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:python-pydantic-settings:python-pydantic-settings:2.15.0:*:*:*:*:*:*:*",
       "purl": "pkg:pypi/pydantic-settings@2.15.0",
       "properties": [
         {
@@ -395712,6 +395872,130 @@
         {
           "name": "syft:package:metadataType",
           "value": "python-uv-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic-settings:python_pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic_settings:python-pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic_settings:python_pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic-settings:python-pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic-settings:python_pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic_settings:python-pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic_settings:python_pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic-settings:pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic-settings:pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic_settings:pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic_settings:pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:python-pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:python_pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:python-pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:python_pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic-settings:pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic-settings:pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic_settings:pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic_settings:pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:python-pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:python_pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:pydantic_settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:pydantic-settings:2.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:pydantic_settings:2.15.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -431730,7 +432014,7 @@
       },
       "name": "sigstore",
       "version": "4.1.1",
-      "cpe": "cpe:2.3:a:sigstore:sigstore:4.1.1:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:sigstore:sigstore:4.1.1:*:*:*:*:*:*:*",
       "purl": "pkg:npm/sigstore@4.1.1",
       "properties": [
         {
@@ -431763,7 +432047,7 @@
       },
       "name": "sigstore",
       "version": "4.1.1",
-      "cpe": "cpe:2.3:a:sigstore:sigstore:4.1.1:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:sigstore:sigstore:4.1.1:*:*:*:*:*:*:*",
       "purl": "pkg:npm/sigstore@4.1.1",
       "properties": [
         {
@@ -440631,15 +440915,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=675ec8afd1aa644d",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=2c490b24d214b242",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -440655,39 +440939,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -440696,15 +440980,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=1fbb0a2f5cda4650",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=600ec4baebcb26a4",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -440720,39 +441004,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -440761,15 +441045,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=b8f6c782dc6e1d1f",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=614f7b59d729ba1f",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -440785,39 +441069,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -440826,15 +441110,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=a8b5820eb2142a04",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=367418bbfe82463d",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -440850,39 +441134,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -440891,15 +441175,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=242e97914788ef80",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=f8aa5a1d700e4d63",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -440915,39 +441199,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -440956,15 +441240,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=0b1870cab765b1a9",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=11a61a23a700ea48",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -440980,39 +441264,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -441021,15 +441305,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=2d8c73aa5b064338",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=6b0d5816d61d7433",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -441045,39 +441329,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -441086,15 +441370,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=ca38232eaa399c41",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=4b37ddb90b4fab39",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -441110,39 +441394,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -441151,15 +441435,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=3a904e37792cf14c",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=9fe0f4b7a6d3053c",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -441175,39 +441459,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -441216,15 +441500,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=9042de8c95a71ce8",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=96f5e255036b4d25",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -441240,39 +441524,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -441281,15 +441565,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=fd09d4e52ed13d5c",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=3417a18859ef95dc",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -441305,39 +441589,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -441346,15 +441630,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=dfd42e4294534113",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=afe9f4089fe42ebf",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -441370,39 +441654,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -441411,15 +441695,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=d67228865e50b4a5",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=d40abac053959f0d",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -441435,39 +441719,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -441476,15 +441760,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=fe24ccf690cfa3ab",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=783991afbb45d58e",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -441500,39 +441784,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -441541,15 +441825,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=fe5eca61b0c2bc90",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=e76ad0d4a42a8b58",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -441565,39 +441849,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -441606,15 +441890,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a?package-id=b5e45f23d07be57d",
+      "bom-ref": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab?package-id=49234c3ddd15713b",
       "type": "library",
       "supplier": {
         "name": "Organization: Ego Hygiene"
       },
       "name": "step-security/harden-runner",
-      "version": "1d88384fd173af6ecb012dfd0264a306b711241a",
-      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*",
-      "purl": "pkg:github/step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a",
+      "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "cpe": "cpe:2.3:a:step-security\\/harden-runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*",
+      "purl": "pkg:github/step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -441630,39 +441914,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden-runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden_runner:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step-security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step_security\\/harden:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step-security\\/harden-runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step-security\\/harden-runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:step:step_security\\/harden_runner:1d88384fd173af6ecb012dfd0264a306b711241a:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:step:step_security\\/harden_runner:a0aec960f8e7f7f2a0335a089fb53d28a4bedeab:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -462224,7 +462508,7 @@
       },
       "name": "type-fest",
       "version": "0.13.1",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:0.13.1:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:0.13.1:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@0.13.1",
       "properties": [
         {
@@ -462242,6 +462526,26 @@
         {
           "name": "syft:package:metadataType",
           "value": "javascript-pnpm-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:0.13.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:0.13.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:0.13.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:0.13.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:0.13.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -462257,7 +462561,7 @@
       },
       "name": "type-fest",
       "version": "0.13.1",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:0.13.1:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:0.13.1:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@0.13.1",
       "properties": [
         {
@@ -462277,6 +462581,26 @@
           "value": "javascript-pnpm-lock-entry"
         },
         {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:0.13.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:0.13.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:0.13.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:0.13.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:0.13.1:*:*:*:*:*:*:*"
+        },
+        {
           "name": "syft:location:0:path",
           "value": "/pnpm-lock.yaml"
         }
@@ -462290,7 +462614,7 @@
       },
       "name": "type-fest",
       "version": "0.18.1",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:0.18.1:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:0.18.1:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@0.18.1",
       "properties": [
         {
@@ -462310,6 +462634,26 @@
           "value": "javascript-pnpm-lock-entry"
         },
         {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:0.18.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:0.18.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:0.18.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:0.18.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:0.18.1:*:*:*:*:*:*:*"
+        },
+        {
           "name": "syft:location:0:path",
           "value": "/egolint/pnpm-lock.yaml"
         }
@@ -462323,7 +462667,7 @@
       },
       "name": "type-fest",
       "version": "0.21.3",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:0.21.3:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:0.21.3:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@0.21.3",
       "properties": [
         {
@@ -462341,6 +462685,26 @@
         {
           "name": "syft:package:metadataType",
           "value": "javascript-pnpm-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:0.21.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:0.21.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:0.21.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:0.21.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:0.21.3:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -462356,7 +462720,7 @@
       },
       "name": "type-fest",
       "version": "0.21.3",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:0.21.3:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:0.21.3:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@0.21.3",
       "properties": [
         {
@@ -462376,6 +462740,26 @@
           "value": "javascript-pnpm-lock-entry"
         },
         {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:0.21.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:0.21.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:0.21.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:0.21.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:0.21.3:*:*:*:*:*:*:*"
+        },
+        {
           "name": "syft:location:0:path",
           "value": "/pnpm-lock.yaml"
         }
@@ -462389,7 +462773,7 @@
       },
       "name": "type-fest",
       "version": "0.6.0",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:0.6.0:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:0.6.0:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@0.6.0",
       "properties": [
         {
@@ -462407,6 +462791,26 @@
         {
           "name": "syft:package:metadataType",
           "value": "javascript-pnpm-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:0.6.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -462422,7 +462826,7 @@
       },
       "name": "type-fest",
       "version": "0.6.0",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:0.6.0:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:0.6.0:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@0.6.0",
       "properties": [
         {
@@ -462442,6 +462846,26 @@
           "value": "javascript-pnpm-lock-entry"
         },
         {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
           "name": "syft:location:0:path",
           "value": "/pnpm-lock.yaml"
         }
@@ -462455,7 +462879,7 @@
       },
       "name": "type-fest",
       "version": "0.8.1",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:0.8.1:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:0.8.1:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@0.8.1",
       "properties": [
         {
@@ -462473,6 +462897,26 @@
         {
           "name": "syft:package:metadataType",
           "value": "javascript-pnpm-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:0.8.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:0.8.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:0.8.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:0.8.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:0.8.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -462488,7 +462932,7 @@
       },
       "name": "type-fest",
       "version": "0.8.1",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:0.8.1:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:0.8.1:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@0.8.1",
       "properties": [
         {
@@ -462508,6 +462952,26 @@
           "value": "javascript-pnpm-lock-entry"
         },
         {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:0.8.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:0.8.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:0.8.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:0.8.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:0.8.1:*:*:*:*:*:*:*"
+        },
+        {
           "name": "syft:location:0:path",
           "value": "/pnpm-lock.yaml"
         }
@@ -462521,7 +462985,7 @@
       },
       "name": "type-fest",
       "version": "1.4.0",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:1.4.0:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:1.4.0:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@1.4.0",
       "properties": [
         {
@@ -462539,6 +463003,26 @@
         {
           "name": "syft:package:metadataType",
           "value": "javascript-pnpm-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:1.4.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:1.4.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:1.4.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:1.4.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:1.4.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -462554,7 +463038,7 @@
       },
       "name": "type-fest",
       "version": "1.4.0",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:1.4.0:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:1.4.0:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@1.4.0",
       "properties": [
         {
@@ -462574,6 +463058,26 @@
           "value": "javascript-pnpm-lock-entry"
         },
         {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:1.4.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:1.4.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:1.4.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:1.4.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:1.4.0:*:*:*:*:*:*:*"
+        },
+        {
           "name": "syft:location:0:path",
           "value": "/pnpm-lock.yaml"
         }
@@ -462587,7 +463091,7 @@
       },
       "name": "type-fest",
       "version": "2.19.0",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:2.19.0:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:2.19.0:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@2.19.0",
       "properties": [
         {
@@ -462605,6 +463109,26 @@
         {
           "name": "syft:package:metadataType",
           "value": "javascript-pnpm-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:2.19.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:2.19.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:2.19.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:2.19.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:2.19.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -462620,7 +463144,7 @@
       },
       "name": "type-fest",
       "version": "2.19.0",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:2.19.0:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:2.19.0:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@2.19.0",
       "properties": [
         {
@@ -462640,6 +463164,26 @@
           "value": "javascript-pnpm-lock-entry"
         },
         {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:2.19.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:2.19.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:2.19.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:2.19.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:2.19.0:*:*:*:*:*:*:*"
+        },
+        {
           "name": "syft:location:0:path",
           "value": "/pnpm-lock.yaml"
         }
@@ -462653,7 +463197,7 @@
       },
       "name": "type-fest",
       "version": "3.13.1",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:3.13.1:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:3.13.1:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@3.13.1",
       "properties": [
         {
@@ -462673,6 +463217,26 @@
           "value": "javascript-pnpm-lock-entry"
         },
         {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:3.13.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:3.13.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:3.13.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:3.13.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:3.13.1:*:*:*:*:*:*:*"
+        },
+        {
           "name": "syft:location:0:path",
           "value": "/egolint/pnpm-lock.yaml"
         }
@@ -462686,7 +463250,7 @@
       },
       "name": "type-fest",
       "version": "4.41.0",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:4.41.0:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:4.41.0:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@4.41.0",
       "properties": [
         {
@@ -462704,6 +463268,26 @@
         {
           "name": "syft:package:metadataType",
           "value": "javascript-pnpm-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:4.41.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:4.41.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:4.41.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:4.41.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:4.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -462719,7 +463303,7 @@
       },
       "name": "type-fest",
       "version": "4.41.0",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:4.41.0:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:4.41.0:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@4.41.0",
       "properties": [
         {
@@ -462739,6 +463323,26 @@
           "value": "javascript-pnpm-lock-entry"
         },
         {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:4.41.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:4.41.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:4.41.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:4.41.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:4.41.0:*:*:*:*:*:*:*"
+        },
+        {
           "name": "syft:location:0:path",
           "value": "/pnpm-lock.yaml"
         }
@@ -462752,7 +463356,7 @@
       },
       "name": "type-fest",
       "version": "5.7.0",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:5.7.0:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:5.7.0:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@5.7.0",
       "properties": [
         {
@@ -462772,6 +463376,26 @@
           "value": "javascript-pnpm-lock-entry"
         },
         {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:5.7.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:5.7.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:5.7.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:5.7.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:5.7.0:*:*:*:*:*:*:*"
+        },
+        {
           "name": "syft:location:0:path",
           "value": "/egolint/pnpm-lock.yaml"
         }
@@ -462785,7 +463409,7 @@
       },
       "name": "type-fest",
       "version": "5.8.0",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:5.8.0:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:5.8.0:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@5.8.0",
       "properties": [
         {
@@ -462803,6 +463427,26 @@
         {
           "name": "syft:package:metadataType",
           "value": "javascript-pnpm-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:5.8.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:5.8.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:5.8.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:5.8.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:5.8.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -462818,7 +463462,7 @@
       },
       "name": "type-fest",
       "version": "5.8.0",
-      "cpe": "cpe:2.3:a:sindresorhus:type-fest:5.8.0:*:*:*:*:node.js:*:*",
+      "cpe": "cpe:2.3:a:type-fest:type-fest:5.8.0:*:*:*:*:*:*:*",
       "purl": "pkg:npm/type-fest@5.8.0",
       "properties": [
         {
@@ -462836,6 +463480,26 @@
         {
           "name": "syft:package:metadataType",
           "value": "javascript-pnpm-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type-fest:type_fest:5.8.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type-fest:5.8.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type_fest:type_fest:5.8.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type-fest:5.8.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:type:type_fest:5.8.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -487546,7 +488210,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b4a44a788666473087ae3683e317d36f039976d79203faa6d98b361a65f29018"
+          "content": "5d3b944d5d9a10e37df41d66b81bd3090b5cd829646285f0eec45bf18725c87f"
         }
       ]
     },
@@ -487557,7 +488221,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "79c77dd3429e6690c90797c59a4783c5282e7f03c513beda38b3cbdfb33c1a8f"
+          "content": "dc2a1f6a1f88f35217c48cbc87ca142deae35d256b98f3d3d379d010149d3d28"
         }
       ]
     },
@@ -487568,7 +488232,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "148c189d98bc119778a1a0e5e61e1c1a2c42ee30c919349efea755a1c62f9d75"
+          "content": "2cf692c031a74f86e09aa6da8575b9a5b84c0add9da8df389a5b106b26595efa"
         }
       ]
     },
@@ -487579,7 +488243,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "5822d2f306780c97df5fce1e3c50e2de8eae87ed603eadca9f0a308146412f9c"
+          "content": "62dc02d1d9356d12903c8f5fe8bd0e374cc74f331c45a0e15c7c58d768a74f8e"
         }
       ]
     },
@@ -487590,7 +488254,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a06490f005118a26f02ddfb781ced2dee0e2e7fbe953cafa766af3c726f5e4e8"
+          "content": "e2ae2e4bcf35a1bef1fcaddbff1e833a3e457ce6300f914b2886b8304e1ffc85"
         }
       ]
     },
@@ -487601,7 +488265,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "239cafa9caa00568a79f59e54911421b450de97faeda91ee810d352685a92d7f"
+          "content": "71ac1bdf503dcfa400ca935dc573bfc547a65dc689406bab5b137c047b7610b4"
         }
       ]
     },
@@ -487612,7 +488276,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "5d97305a915b0bde208cfd470b6e0ca44ee3a3925e287fc5f10bbbaf78224d89"
+          "content": "ad6c3a2cfe50589f78892b52d347b760f6f02c08f0946fb4308a47164ca5d278"
         }
       ]
     },
@@ -487623,7 +488287,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d4c8b5f12015ed5f54552df1f5c5f7b67c4d6d87d180f40945d5fa3618aa30b0"
+          "content": "e8b0835a110d9e89f25910e211d563b2d49b41483623ae6d95f53f13c4260603"
         }
       ]
     },
@@ -487634,7 +488298,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "34fb9135850c4d84ecb4d4e74a3209da378850273413287a930521fe9b5d737a"
+          "content": "7a99efedda8775084093ec22e39a17a9bada9ba81b2fa09c222aed9f8704da29"
         }
       ]
     },
@@ -487645,7 +488309,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "551b233d2919b30730d4abe553295f99bf7fc6e2acf511ba556a941045f6a0e4"
+          "content": "6456893a4a95acbe30625c7a323e9ed486604835ae8095436613cc6db20e1675"
         }
       ]
     },
@@ -487656,7 +488320,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c2f2de4dffb292a542141cc6a3c33c5593c2320af2daa2143e6bbc214df46f14"
+          "content": "301e7dd3f2b3264135d31f6db98ab90dfd3d2e53c6932e46772fbf32eb4414d6"
         }
       ]
     },
@@ -487667,7 +488331,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "eb9687fe602861138bd4b5d32e81f9144edb190cb8021f70e7ecb71f16263654"
+          "content": "3582d26bac13822509ddbc5cabefa7caaaf609e95830481ce7c2c43737b5757e"
         }
       ]
     },
@@ -487678,7 +488342,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f6086b0c14d6359b2dc3e5fa0d11795897950961e901f35cee909085a7fd21fd"
+          "content": "514501e9977850aec1268967a843451e1a7cc5f5ef2b6b9ba4515edbd45af3e3"
         }
       ]
     },
@@ -487689,7 +488353,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "44bd87049bad375ac8caadfa3f85b523052e1f04e0c1c814f5c23669fae7c93b"
+          "content": "e8ada909b85e08627d51aa4fcc16c9f44fc04ecf6c92c0b39ea747704f99bb25"
         }
       ]
     },
@@ -487722,7 +488386,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b835a82848473bc03df7b909c92011eed584931bb76f0d7f144b74cf31abf3e6"
+          "content": "425d6a475aa40b104a8e10db5d117aaa19e4dc954e2625d396ac05deb8b5a9a8"
         }
       ]
     },
@@ -487733,7 +488397,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "371ed14af5b03a63b6be3c8e8f84f9a059db78de7a42a3f45d353570cc2bb5f1"
+          "content": "32261fc41f1ac260b996607bf272ed884ec658e1c6f9507badb9c54a869edec0"
         }
       ]
     },
@@ -487744,7 +488408,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c1e32df2c5e53b2344b8f783f73de4fae8e71c391dfa5aabb7ad29b35735eba1"
+          "content": "3530679f704272c1c556821788953b341e7aa50fcc7d82dccc22c6023cf87f47"
         }
       ]
     },
@@ -544801,6 +545465,7 @@
         "pkg:pypi/networkx@2.6.3?package-id=4703814be2b561f2",
         "pkg:pypi/packageurl-python@0.13.4?package-id=596f3deaaa5aa838",
         "pkg:pypi/packaging@23.2?package-id=bc8b7c28751d134b",
+        "pkg:pypi/packaging@26.3?package-id=7341308f1f09d294",
         "pkg:pypi/platformdirs@4.11.2?package-id=6d19e486a91a93a5",
         "pkg:pypi/prettytable@3.18.0?package-id=1efdea1904703a2c",
         "pkg:pypi/pycep-parser@0.5.1?package-id=84936ebbc6842ab9",
@@ -544860,6 +545525,7 @@
         "pkg:pypi/decli@0.6.3?package-id=81b6dde478714419",
         "pkg:pypi/deprecated@1.3.1?package-id=bc28e463f6320155",
         "pkg:pypi/jinja2@3.1.6?package-id=01bb4b82df9db8ee",
+        "pkg:pypi/packaging@23.2?package-id=bc8b7c28751d134b",
         "pkg:pypi/packaging@26.3?package-id=7341308f1f09d294",
         "pkg:pypi/prompt-toolkit@3.0.53?package-id=819c856c46d7e699",
         "pkg:pypi/pyyaml@6.0.3?package-id=da0e4b21c352b5ff",
@@ -545047,7 +545713,8 @@
       "dependsOn": [
         "pkg:pypi/gitpython@3.1.59?package-id=60945fca71f8d699",
         "pkg:pypi/pydantic-settings@2.15.0?package-id=ee582629d792724b",
-        "pkg:pypi/typer@0.26.8?package-id=c036801dcad7493c"
+        "pkg:pypi/typer@0.26.8?package-id=c036801dcad7493c",
+        "pkg:pypi/typer@0.27.1?package-id=671ad497e4655b55"
       ]
     },
     {
@@ -545059,7 +545726,8 @@
         "pkg:pypi/manim@0.21.0?package-id=5cc9b48f615d0ccd",
         "pkg:pypi/opencv-python-headless@5.0.0.93?package-id=02881936505aa6f1",
         "pkg:pypi/pydantic-settings@2.15.0?package-id=ee582629d792724b",
-        "pkg:pypi/typer@0.26.8?package-id=c036801dcad7493c"
+        "pkg:pypi/typer@0.26.8?package-id=c036801dcad7493c",
+        "pkg:pypi/typer@0.27.1?package-id=671ad497e4655b55"
       ]
     },
     {
@@ -545761,6 +546429,7 @@
       "dependsOn": [
         "pkg:pypi/cyclonedx-python-lib@7.6.2?package-id=f8796c1ed3be14ed",
         "pkg:pypi/packaging@23.2?package-id=bc8b7c28751d134b",
+        "pkg:pypi/packaging@26.3?package-id=7341308f1f09d294",
         "pkg:pypi/pip-api@0.0.34?package-id=8f77cce05b2f8b67",
         "pkg:pypi/pip-requirements-parser@32.0.1?package-id=c034e25e67097c26",
         "pkg:pypi/platformdirs@4.11.2?package-id=6d19e486a91a93a5",
@@ -545774,6 +546443,7 @@
       "ref": "pkg:pypi/pip-requirements-parser@32.0.1?package-id=c034e25e67097c26",
       "dependsOn": [
         "pkg:pypi/packaging@23.2?package-id=bc8b7c28751d134b",
+        "pkg:pypi/packaging@26.3?package-id=7341308f1f09d294",
         "pkg:pypi/pyparsing@3.3.2?package-id=fa5f5b7bd2b4bdaa"
       ]
     },
@@ -545979,6 +546649,7 @@
       "dependsOn": [
         "pkg:pypi/license-expression@30.4.4?package-id=958870998ddce13a",
         "pkg:pypi/toml@0.10.2?package-id=f1770ec70aa68bb1",
+        "pkg:pypi/typer@0.26.8?package-id=c036801dcad7493c",
         "pkg:pypi/typer@0.27.1?package-id=671ad497e4655b55"
       ]
     },
