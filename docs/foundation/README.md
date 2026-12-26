@@ -151,3 +151,5 @@ python3 tools/foundation.py check-contract \
   --source-revision "<40-character-empathy-commit>" \
   --output "foundation/contracts/empathy.repository-contract.toml"
 ```
+
+See the [proposed offline EditorConfig replay](ofs/README.md) for a bounded consumer experiment and its execution blockers.
