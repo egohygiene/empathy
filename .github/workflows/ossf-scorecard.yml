@@ -62,7 +62,7 @@ jobs:
       - name: Upload SARIF to code scanning
         if: always()
         # github/codeql-action v4.39.3
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934
+        uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c
         with:
           sarif_file: results.sarif
           category: ossf-scorecard
@@ -165,7 +165,7 @@ jobs:
 
       - name: Normalize repository-intelligence summary
         id: normalize
-        uses: egohygiene/relay/actions/normalize-repository-report@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17 # reviewed finalized-report parser
+        uses: egohygiene/relay/actions/normalize-repository-report@53351962756ae22af126093ea03223a25c005863 # reviewed finalized-report parser
         with:
           producer: scorecard
           input: .cache/scorecard/results.sarif
