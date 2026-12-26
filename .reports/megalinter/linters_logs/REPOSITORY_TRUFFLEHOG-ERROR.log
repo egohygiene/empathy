@@ -1,0 +1,92 @@
+Results of trufflehog linter (version 3.96.0)
+See documentation on https://megalinter.io/10.0.0/descriptors/repository_trufflehog/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /github/workspace
+Linter raw log:
+🐷🔑🐷  TruffleHog. Unearth your secrets. 🐷🔑🐷
+
+2026-12-23T12:42:08Z	info-0	trufflehog	running source	{"source_manager_worker_id": "zNRZ7", "with_units": true}
+✅ Found verified result 🐷🔑
+Detector Type: Lob
+Decoder Type: PLAIN
+Raw result: test_commit_tools_share_the_emoji_policy
+Environment: test
+File: egolint/.config/security/trufflehog/.trufflehogignore
+Line: 36
+Analyze: Run `trufflehog analyze` to analyze this key's permissions
+
+✅ Found verified result 🐷🔑
+Detector Type: Lob
+Decoder Type: PLAIN
+Raw result: test_selected_profile_requires_its_files
+Environment: test
+File: tests/test_local_ci_consumer.py
+Line: 170
+Analyze: Run `trufflehog analyze` to analyze this key's permissions
+
+✅ Found verified result 🐷🔑
+Detector Type: Lob
+Decoder Type: PLAIN
+Raw result: test_full_profile_selection_is_versioned
+Environment: test
+File: tests/test_identity_integration.py
+Line: 64
+Analyze: Run `trufflehog analyze` to analyze this key's permissions
+
+✅ Found verified result 🐷🔑
+Detector Type: Lob
+Decoder Type: PLAIN
+Raw result: test_public_probe_requires_bounded_bytes
+Environment: test
+File: tests/test_repository_intelligence_publication.py
+Line: 436
+Analyze: Run `trufflehog analyze` to analyze this key's permissions
+
+✅ Found verified result 🐷🔑
+Detector Type: Lob
+Decoder Type: PLAIN
+Raw result: test_renaming_does_not_transfer_approval
+Environment: test
+File: tests/test_staging_diff_gate.py
+Line: 156
+Analyze: Run `trufflehog analyze` to analyze this key's permissions
+
+✅ Found verified result 🐷🔑
+Detector Type: Lob
+Decoder Type: PLAIN
+Raw result: test_only_synthetic_tag_dates_may_change
+Environment: test
+File: tests/test_repository_intelligence_rollback.py
+Line: 126
+Analyze: Run `trufflehog analyze` to analyze this key's permissions
+
+✅ Found verified result 🐷🔑
+Detector Type: Lob
+Decoder Type: HTML
+Raw result: test_only_synthetic_tag_dates_may_change
+Environment: test
+File: tests/test_repository_intelligence_rollback.py
+Line: 124
+Analyze: Run `trufflehog analyze` to analyze this key's permissions
+
+✅ Found verified result 🐷🔑
+Detector Type: Lob
+Decoder Type: PLAIN
+Raw result: test_summary_json_covers_the_file_ledger
+Environment: test
+File: tests/test_staging_home_audit.py
+Line: 106
+Analyze: Run `trufflehog analyze` to analyze this key's permissions
+
+✅ Found verified result 🐷🔑
+Detector Type: Lob
+Decoder Type: PLAIN
+Raw result: test_ledger_records_deletion_gate_fields
+Environment: test
+File: tests/test_staging_home_audit.py
+Line: 98
+Analyze: Run `trufflehog analyze` to analyze this key's permissions
+
+2026-12-23T12:42:14Z	info-0	trufflehog	finished scanning	{"chunks": 6690, "bytes": 49555121, "verified_secrets": 9, "unverified_secrets": 0, "scan_duration": "6.297617277s", "trufflehog_version": "3.96.0", "verification_caching": {"Hits":0,"Misses":23,"HitsWasted":0,"AttemptsSaved":0,"VerificationTimeSpentMS":1826}}
+

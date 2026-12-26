@@ -1,0 +1,4 @@
+name: empathy-editorconfig
+scopeMode: task
+tasks:
+  - baseline

@@ -3,7 +3,8 @@ path = 'egolint/.config/security/gitleaks/.gitleaks.toml'
 
 [allowlist]
 paths = [
-    '(^|/)\.git/',
-    '(^|/)\.reports/',
-    '(^|/)\.reports/megalinter/',
+    '\.cache/',
+    '\.git/',
+    '\.reports/',
+    '\.reports/megalinter/',
 ]

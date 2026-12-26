@@ -1,0 +1,12 @@
+title: Document the shared EditorConfig baseline and rehearse one consumer
+prompt: >-
+  Explain effective settings, precedence, update and rollback. Provide a
+  repeatable read-only Filament pilot on c3eb64b8087face7504e7571dc8396c19525649f.
+  Limit edits to docs/foundation/README.md and the editorconfig subdirectory's
+  README.md and pilot.sh. No workflow changes or consumer writes.
+successCriteria: >-
+  Verify checkout line endings and editor rules separately. Demonstrate formatter
+  overrides with a negative control. Preserve any differences for review.
+  Regeneration, scope and pinned offline checks must pass independently.
+startingRepoRefs:
+  - github.com:egohygiene/empathy@eddf48201673b660955c9dd621f464caf0680cb4

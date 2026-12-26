@@ -1,5 +1,5 @@
 Results of htmlhint linter (version 1.9.2)
-See documentation on https://megalinter.io/10.2.0/descriptors/html_htmlhint/
+See documentation on https://megalinter.io/10.0.0/descriptors/html_htmlhint/
 -----------------------------------------------
 
 ❌ [ERROR] for workspace /github/workspace
@@ -777,5 +777,5 @@ Linter raw log:
 
    Config loaded: egolint/.config/lint/html/htmlhint.json
 
-Scanned 17 files, found 357 errors in 12 files (124 ms)
+Scanned 17 files, found 357 errors in 12 files (96 ms)
 
