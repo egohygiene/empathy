@@ -32,7 +32,7 @@ evidence remains bound to its original revisions; #94 stays completed.
 ## Current owner alignment and local qualification
 
 This source candidate selects one current Relay owner,
-`7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17`, for the composed/duplicate/standalone
+`53351962756ae22af126093ea03223a25c005863`, for the composed/duplicate/standalone
 builders, captures, typed review feed, retained seed and provenance operations.
 The current expected-owner fields and fixture checkout select the same source.
 This final owner includes the merged Compare presentation and bounded PR-page
@@ -79,7 +79,7 @@ must independently qualify for retention; no failed domain is relabeled or bypas
 
 The current Mindgarden build attempts to retain its exact normalized source pair after
 the duplicate-build check, using the existing Relay retained-pair action at
-the same `7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17` source as the builder.
+the same `53351962756ae22af126093ea03223a25c005863` source as the builder.
 This step requires current mode and a successful, nonempty same-run public
 capture upload. PR, trusted producer refresh and historical rollback paths
 retain their existing no-seed behavior.
@@ -108,8 +108,8 @@ and [Pace #13](https://github.com/egohygiene/pace/issues/13).
 
 | Input                                | Reviewed revision                          | Role                                                                                                                                     |
 | ------------------------------------ | ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Relay current UI generator           | `7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17` | Current composed, duplicate and standalone generator; native identity and organization return navigation; new consumer publication remains separate |
-| Relay current source/feed/provenance helpers | `7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17` | Matching source capture, typed feed, retained-pair and composition/receipt operations; historical qualification stays separate |
+| Relay current UI generator           | `53351962756ae22af126093ea03223a25c005863` | Current composed, duplicate and standalone generator; native identity and organization return navigation; new consumer publication remains separate |
+| Relay current source/feed/provenance helpers | `53351962756ae22af126093ea03223a25c005863` | Matching source capture, typed feed, retained-pair and composition/receipt operations; historical qualification stays separate |
 | Previous typed-review-feed selection | `d7c60473626f8dcc901210a208ad01a6474e8c1d` | Documentation-only successor of the original typed-feed source; historical source and negative/control evidence                          |
 | Original typed-review-feed source    | `5d27be5ce1599df883e31f14cd894eb18622c18c` | Historical PR #125 source and comparison receipt; executable owner bytes equal the previous documentation-only successor                 |
 | Previous public-source selection     | `981ddf4367c67fcd625e54321d95bab027f6c0f2` | Historical Work/Health/Releases integration; no replacement rollback or qualification claim                                              |

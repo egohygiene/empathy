@@ -138,7 +138,7 @@ jobs:
       - name: Generate intelligence artifacts and dashboard
         id: intelligence
         # Reviewed immutable source candidate; current consumer publication remains separate.
-        uses: egohygiene/relay/actions/repository-intelligence@7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17
+        uses: egohygiene/relay/actions/repository-intelligence@53351962756ae22af126093ea03223a25c005863
         with:
           identity-manifest: "assets/identity/.identity-manifest.json"
           identity-model: "assets/identity/packages/renderer/brand-kit.view-model.json"
