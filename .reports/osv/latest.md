@@ -1,21 +1,21 @@
 # OSV Vulnerability Scan
 
-- Generated: `2026-12-16T14-58-35Z`
+- Generated: `2026-12-23T11-03-07Z`
 - Repository: `egohygiene/empathy`
-- Commit: `bf944ec4367bf7eb31d5ae3bf64960cffb13aa5b`
+- Commit: `d5e0ff935c422ccf652f975db5f6545c44be8b4e`
 - Severity gate: `high`
-- Duration: `26s`
+- Duration: `17s`
 
 ## Findings
 
 | Severity | Count |
 | --- | ---: |
-| Critical | 38 |
-| High | 370 |
-| Medium | 348 |
-| Low | 107 |
-| Unknown | 8 |
-| **Total** | **871** |
+| Critical | 42 |
+| High | 393 |
+| Medium | 360 |
+| Low | 108 |
+| Unknown | 2 |
+| **Total** | **905** |
 
 ## Discovery
 
@@ -133,8 +133,8 @@ Discovered 51 artifact(s) across 7 ecosystem label(s).
 ## OSV Scanner Report
 
 
-Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High, 348 Medium, 107 Low, 8 Unknown) from 2 ecosystems.
-857 vulnerabilities can be fixed.
+Total 236 packages affected by 905 known vulnerabilities (42 Critical, 393 High, 360 Medium, 108 Low, 2 Unknown) from 2 ecosystems.
+886 vulnerabilities can be fixed.
 
 | OSV URL | CVSS | Ecosystem | Package | Version | Fixed Version | Source |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -190,9 +190,9 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/PYSEC-2026-4243<br/>https://osv.dev/GHSA-5639-2j2p-m4mx | 6.5 | PyPI | mako | 1.3.10 | 1.4.2 | .staging/devenvironment/containers/services/api/poetry.lock |
 | https://osv.dev/PYSEC-2026-88<br/>https://osv.dev/GHSA-v92g-xgxw-vvmm | 7.7 | PyPI | mako | 1.3.10 | 1.3.11 | .staging/devenvironment/containers/services/api/poetry.lock |
 | https://osv.dev/PYSEC-2026-107<br/>https://osv.dev/GHSA-hx9q-6w63-j58v | 7.7 | PyPI | orjson | 3.10.18 | 3.11.5 | .staging/devenvironment/containers/services/api/poetry.lock |
-| https://osv.dev/PYSEC-2026-4403 |  | PyPI | orjson | 3.10.18 | -- | .staging/devenvironment/containers/services/api/poetry.lock |
-| https://osv.dev/PYSEC-2026-4405 |  | PyPI | orjson | 3.10.18 | -- | .staging/devenvironment/containers/services/api/poetry.lock |
-| https://osv.dev/PYSEC-2026-4406 |  | PyPI | orjson | 3.10.18 | -- | .staging/devenvironment/containers/services/api/poetry.lock |
+| https://osv.dev/PYSEC-2026-4403<br/>https://osv.dev/GHSA-8w9h-qcf8-jg86 | 8.2 | PyPI | orjson | 3.10.18 | -- | .staging/devenvironment/containers/services/api/poetry.lock |
+| https://osv.dev/PYSEC-2026-4405<br/>https://osv.dev/GHSA-xx49-6mph-j9xm | 6.8 | PyPI | orjson | 3.10.18 | -- | .staging/devenvironment/containers/services/api/poetry.lock |
+| https://osv.dev/PYSEC-2026-4406<br/>https://osv.dev/GHSA-x24x-6cph-g679 | 9.8 | PyPI | orjson | 3.10.18 | -- | .staging/devenvironment/containers/services/api/poetry.lock |
 | https://osv.dev/PYSEC-2026-2987<br/>https://osv.dev/GHSA-5239-wwwm-4pmq | 3.3 | PyPI | pygments | 2.19.2 | 2.20.0 | .staging/devenvironment/containers/services/api/poetry.lock |
 | https://osv.dev/PYSEC-2025-183 | 7.0 | PyPI | pyjwt | 2.10.1 | -- | .staging/devenvironment/containers/services/api/poetry.lock |
 | https://osv.dev/PYSEC-2026-120<br/>https://osv.dev/GHSA-752w-5fwx-jx9f | 7.5 | PyPI | pyjwt | 2.10.1 | 2.12.0 | .staging/devenvironment/containers/services/api/poetry.lock |
@@ -280,6 +280,8 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-9w56-46f6-3qhx | 5.5 | PyPI | asteval | 1.0.6 | 1.0.9 | egolint/uv.lock |
 | https://osv.dev/GHSA-cg8m-r9f2-5wm2 | 8.7 | PyPI | black | 26.5.1 | 26.10.1 | egolint/uv.lock |
 | https://osv.dev/PYSEC-2026-4320<br/>https://osv.dev/GHSA-6q48-6c7w-9gw2 | 9.1 | PyPI | certifi | 2026.7.22 | 2026.10.18 | egolint/uv.lock |
+| https://osv.dev/GHSA-c3cf-rq9c-2hg9 | 8.2 | PyPI | docutils | 0.23 | 0.23.1 | egolint/uv.lock |
+| https://osv.dev/GHSA-v94f-35v7-v735 | 6.1 | PyPI | docutils | 0.23 | 0.23.1 | egolint/uv.lock |
 | https://osv.dev/GHSA-22wc-j8c9-7gxg | 4.4 | PyPI | filelock | 3.32.2 | 4.3.0 | egolint/uv.lock |
 | https://osv.dev/GHSA-386w-3w6q-9c53 | 2.5 | PyPI | filelock | 3.32.2 | 4.2.12 | egolint/uv.lock |
 | https://osv.dev/GHSA-567q-5qvw-pf92 | 2.5 | PyPI | filelock | 3.32.2 | 4.2.1 | egolint/uv.lock |
@@ -343,9 +345,9 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-pjvx-prjx-h659 | 8.8 | PyPI | nbconvert | 7.17.1 | 7.17.2 | egolint/uv.lock |
 | https://osv.dev/PYSEC-2026-4112<br/>https://osv.dev/GHSA-6966-vjj6-99xv | 8.1 | PyPI | notebook | 7.6.2 | 7.6.3 | egolint/uv.lock |
 | https://osv.dev/GHSA-jwrc-gm9j-263p | 4.2 | PyPI | notebook | 7.6.2 | 7.6.3 | egolint/uv.lock |
-| https://osv.dev/PYSEC-2026-4403 |  | PyPI | orjson | 3.11.9 | -- | egolint/uv.lock |
-| https://osv.dev/PYSEC-2026-4405 |  | PyPI | orjson | 3.11.9 | -- | egolint/uv.lock |
-| https://osv.dev/PYSEC-2026-4406 |  | PyPI | orjson | 3.11.9 | -- | egolint/uv.lock |
+| https://osv.dev/PYSEC-2026-4403<br/>https://osv.dev/GHSA-8w9h-qcf8-jg86 | 8.2 | PyPI | orjson | 3.11.9 | -- | egolint/uv.lock |
+| https://osv.dev/PYSEC-2026-4405<br/>https://osv.dev/GHSA-xx49-6mph-j9xm | 6.8 | PyPI | orjson | 3.11.9 | -- | egolint/uv.lock |
+| https://osv.dev/PYSEC-2026-4406<br/>https://osv.dev/GHSA-x24x-6cph-g679 | 9.8 | PyPI | orjson | 3.11.9 | -- | egolint/uv.lock |
 | https://osv.dev/PYSEC-2026-4326<br/>https://osv.dev/GHSA-27h8-gf7j-v5hc | 8.2 | PyPI | pillow | 12.3.0 | 13.0.0 | egolint/uv.lock |
 | https://osv.dev/PYSEC-2026-4327<br/>https://osv.dev/GHSA-4558-3h8r-v8xp | 8.2 | PyPI | pillow | 12.3.0 | 13.0.0 | egolint/uv.lock |
 | https://osv.dev/PYSEC-2026-4328<br/>https://osv.dev/GHSA-4rr5-89j8-mwwm | 7.5 | PyPI | pillow | 12.3.0 | 13.0.0 | egolint/uv.lock |
@@ -385,6 +387,7 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-p4wg-p73j-c528 | 8.7 | PyPI | pillow | 12.3.0 | 13.0.0 | egolint/uv.lock |
 | https://osv.dev/GHSA-q45j-58j2-45rg | 8.7 | PyPI | pillow | 12.3.0 | 13.0.0 | egolint/uv.lock |
 | https://osv.dev/GHSA-rfgq-q3w2-pmv2 | 6.9 | PyPI | pillow | 12.3.0 | 13.0.0 | egolint/uv.lock |
+| https://osv.dev/GHSA-rr9w-vmjp-9cg9 | 5.7 | PyPI | pillow | 12.3.0 | -- | egolint/uv.lock |
 | https://osv.dev/GHSA-vx6w-vv9f-6gvg | 6.9 | PyPI | pillow | 12.3.0 | 13.0.0 | egolint/uv.lock |
 | https://osv.dev/GHSA-w889-685w-c8fh | 9.2 | PyPI | pillow | 12.3.0 | 13.0.0 | egolint/uv.lock |
 | https://osv.dev/GHSA-wqgw-9xfh-qf2g |  | PyPI | pillow | 12.3.0 | 13.0.0 | egolint/uv.lock |
@@ -426,6 +429,7 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-494p-63j8-28p3 | 2.3 | PyPI | virtualenv | 21.7.4 | 21.14.9 | egolint/uv.lock |
 | https://osv.dev/GHSA-cx28-75q4-x26q | 2.3 | PyPI | virtualenv | 21.7.4 | 21.14.9 | egolint/uv.lock |
 | https://osv.dev/GHSA-53pm-wgxf-c6qf | 5.9 | PyPI | wcmatch | 11.0 | 11.2 | egolint/uv.lock |
+| https://osv.dev/GHSA-5fhc-4v76-7q52 | 5.9 | PyPI | wcmatch | 11.0 | 13.0.0 | egolint/uv.lock |
 | https://osv.dev/GHSA-3jxr-9vmj-r5cp | 7.7 | npm | brace-expansion | 1.1.12 | 1.1.16 | .staging/tools/emoji-precache/package-lock.json |
 | https://osv.dev/GHSA-6j4f-fj2g-mc7p | 7.5 | npm | brace-expansion | 1.1.12 | 1.1.19 | .staging/tools/emoji-precache/package-lock.json |
 | https://osv.dev/GHSA-f886-m6hf-6m8v | 6.5 | npm | brace-expansion | 1.1.12 | 1.1.13 | .staging/tools/emoji-precache/package-lock.json |
@@ -433,7 +437,6 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-q2hr-2g5m-vwhr | 5.3 | npm | brace-expansion | 1.1.12 | 1.1.21 | .staging/tools/emoji-precache/package-lock.json |
 | https://osv.dev/GHSA-qhr7-859c-m2p7 | 7.5 | npm | brace-expansion | 1.1.12 | 1.1.20 | .staging/tools/emoji-precache/package-lock.json |
 | https://osv.dev/GHSA-rgw5-rvv9-x895 | 7.5 | npm | brace-expansion | 1.1.12 | 1.1.18 | .staging/tools/emoji-precache/package-lock.json |
-| https://osv.dev/GHSA-c6wh-w8c3-cv3g | 6.3 | npm | glob | 7.2.3 | 14.0.6 | .staging/tools/emoji-precache/package-lock.json |
 | https://osv.dev/GHSA-23c5-xmqv-rm74 | 7.5 | npm | minimatch | 3.1.2 | 3.1.4 | .staging/tools/emoji-precache/package-lock.json |
 | https://osv.dev/GHSA-3ppc-4f35-3m26 | 8.7 | npm | minimatch | 3.1.2 | 3.1.3 | .staging/tools/emoji-precache/package-lock.json |
 | https://osv.dev/GHSA-7r86-cg39-jmmj | 7.5 | npm | minimatch | 3.1.2 | 3.1.3 | .staging/tools/emoji-precache/package-lock.json |
@@ -444,6 +447,7 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-44g4-m2mj-wpvx | 6.9 | npm | axios | 1.18.1 | 1.20.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-4hqw-qxg8-jxx2 | 6.9 | npm | axios | 1.18.1 | 1.20.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-542g-h47m-68v8 | 8.2 | npm | axios | 1.18.1 | 1.20.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-6746-99mh-37fc | 8.2 | npm | axios | 1.18.1 | 1.21.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-9fr6-4gfg-395g | 6.9 | npm | axios | 1.18.1 | 1.20.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-c29m-xwm3-cm6r | 8.2 | npm | axios | 1.18.1 | 1.20.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-j8rh-479h-cp32 | 6.9 | npm | axios | 1.18.1 | 1.20.0 | egolint/pnpm-lock.yaml |
@@ -456,6 +460,7 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-44g4-m2mj-wpvx | 6.9 | npm | axios | 1.19.0 | 1.20.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-4hqw-qxg8-jxx2 | 6.9 | npm | axios | 1.19.0 | 1.20.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-542g-h47m-68v8 | 8.2 | npm | axios | 1.19.0 | 1.20.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-6746-99mh-37fc | 8.2 | npm | axios | 1.19.0 | 1.21.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-9fr6-4gfg-395g | 6.9 | npm | axios | 1.19.0 | 1.20.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-c29m-xwm3-cm6r | 8.2 | npm | axios | 1.19.0 | 1.20.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-j8rh-479h-cp32 | 6.9 | npm | axios | 1.19.0 | 1.20.0 | egolint/pnpm-lock.yaml |
@@ -486,7 +491,21 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-4x64-245j-54h4 | 5.3 | npm | css-what | 6.2.2 | 8.1.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-9j36-46c5-8qff | 5.3 | npm | css-what | 6.2.2 | 8.1.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-hrh2-vp3x-79xf | 9.1 | npm | decompress | 4.2.1 | -- | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-m5fg-qjq5-56fv | 7.5 | npm | decompress | 4.2.1 | -- | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-qcj4-cj8p-fhf4 | 6.2 | npm | decompress | 4.2.1 | -- | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-42h4-gpjh-8xhf | 7.5 | npm | domutils | 2.8.0 | 4.1.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-5pwf-qwq7-cwxj | 5.3 | npm | domutils | 2.8.0 | 4.1.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-67qx-9g9r-35qr | 7.5 | npm | domutils | 2.8.0 | 4.1.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-f3vc-4w2g-4762 | 5.3 | npm | domutils | 2.8.0 | 4.1.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-pvqx-4ghw-x6gp | 5.3 | npm | domutils | 2.8.0 | 4.1.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-42h4-gpjh-8xhf | 7.5 | npm | domutils | 3.2.2 | 4.1.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-5pwf-qwq7-cwxj | 5.3 | npm | domutils | 3.2.2 | 4.1.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-67qx-9g9r-35qr | 7.5 | npm | domutils | 3.2.2 | 4.1.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-f3vc-4w2g-4762 | 5.3 | npm | domutils | 3.2.2 | 4.1.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-pvqx-4ghw-x6gp | 5.3 | npm | domutils | 3.2.2 | 4.1.0 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-qx47-vpjg-465w | 5.3 | npm | domutils | 3.2.2 | 4.1.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-848j-6mx2-7j84 | 5.6 | npm | elliptic | 6.6.1 | -- | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-mc5p-3gj7-h877 | 8.1 | npm | es-toolkit | 1.50.0 | 1.53.1 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-jggr-w7fw-pc2j | 6.3 | npm | fast-copy | 3.0.2 | 3.1.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-333x-w4r6-6crp | 3.7 | npm | fast-uri | 3.1.5 | 3.1.9 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-5jgf-p345-68v8 | 7.5 | npm | fast-uri | 3.1.5 | 3.1.6 | egolint/pnpm-lock.yaml |
@@ -502,18 +521,13 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-mrwp-f3q8-3g9p | 8.2 | npm | follow-redirects | 1.16.0 | 1.16.2 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-q3jh-wrc6-jgq8 | 8.2 | npm | follow-redirects | 1.16.0 | 1.16.1 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-3g3m-2fjr-6pw4 | 6.3 | npm | glob | 10.5.0 | 13.0.7 | egolint/pnpm-lock.yaml |
-| https://osv.dev/GHSA-c6wh-w8c3-cv3g | 6.3 | npm | glob | 10.5.0 | 14.0.6 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-3g3m-2fjr-6pw4 | 6.3 | npm | glob | 12.0.0 | 13.0.7 | egolint/pnpm-lock.yaml |
-| https://osv.dev/GHSA-c6wh-w8c3-cv3g | 6.3 | npm | glob | 12.0.0 | 14.0.6 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-3g3m-2fjr-6pw4 | 6.3 | npm | glob | 13.0.6 | 13.0.7 | egolint/pnpm-lock.yaml |
-| https://osv.dev/GHSA-c6wh-w8c3-cv3g | 6.3 | npm | glob | 13.0.6 | 14.0.6 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-qxr8-q827-836c | 6.3 | npm | glob | 13.0.6 | 14.0.6 | egolint/pnpm-lock.yaml |
-| https://osv.dev/GHSA-c6wh-w8c3-cv3g | 6.3 | npm | glob | 7.1.6 | 14.0.6 | egolint/pnpm-lock.yaml |
-| https://osv.dev/GHSA-c6wh-w8c3-cv3g | 6.3 | npm | glob | 7.2.3 | 14.0.6 | egolint/pnpm-lock.yaml |
-| https://osv.dev/GHSA-c6wh-w8c3-cv3g | 6.3 | npm | glob | 8.1.0 | 14.0.6 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-8r5x-fm3f-whwj | 9.8 | npm | handlebars | 4.7.9 | 4.7.10 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-p8wg-vrv2-v86f | 9.2 | npm | handlebars | 4.7.9 | 4.7.10 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-xw65-4hp5-5hc7 | 4.7 | npm | handlebars | 4.7.9 | 4.7.10 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-f27v-pv5m-c5g6 | 8.2 | npm | http-cache-semantics | 4.2.0 | 4.3.0 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-hvp5-3mrg-q5hg | 7.5 | npm | http-proxy-middleware | 2.0.10 | 2.0.12 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-vp89-2qrg-8fwc | 5.4 | npm | http-proxy-middleware | 2.0.10 | 2.0.11 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-hvp5-3mrg-q5hg | 7.5 | npm | http-proxy-middleware | 3.0.7 | 3.0.11 | egolint/pnpm-lock.yaml |
@@ -559,9 +573,12 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-g3hv-75wg-m249 | 6.9 | npm | minimatch | 9.0.9 | 11.0.1 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-hrvq-x7jp-36xv | 5.8 | npm | nx | 23.1.1 | 23.2.1 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-w3vv-58gj-gw77 | 8.5 | npm | nx | 23.1.1 | 23.1.2 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-wp8c-jm64-5g84 | 8.7 | npm | parse5 | 7.3.0 | 8.1.1 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-477h-4r7f-fvrx | 6.3 | npm | pbkdf2 | 3.1.6 | 3.1.7 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-67c8-pqhq-4rmx | 9.2 | npm | piscina | 4.9.3 | 4.9.4 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-67xj-gfww-g738 | 5.9 | npm | postcss-selector-parser | 6.1.4 | 6.1.6 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-rj75-hqrm-r3gf | 5.9 | npm | postcss-selector-parser | 6.1.4 | 6.1.5 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-67xj-gfww-g738 | 5.9 | npm | postcss-selector-parser | 7.1.5 | 7.1.8 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-rj75-hqrm-r3gf | 5.9 | npm | postcss-selector-parser | 7.1.5 | 7.1.6 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-85hq-9rm8-3w8q | 3.7 | npm | protobufjs | 7.6.5 | 7.6.6 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-vr58-973w-rrxh | 6.9 | npm | protobufjs | 7.6.5 | 7.6.6 | egolint/pnpm-lock.yaml |
@@ -667,6 +684,7 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-587h-7wmj-h5pm | 7.5 | npm | vite | 8.2.1 | 8.2.4 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-698v-4r3x-3vcv | 6.3 | npm | vite | 8.2.1 | 8.2.4 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-9jrq-w75r-8gcw | 2.1 | npm | vite | 8.2.1 | 8.2.4 | egolint/pnpm-lock.yaml |
+| https://osv.dev/GHSA-p4f5-76q4-ffq7 | 9.1 | npm | vite | 8.2.1 | 8.2.5 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-r825-w8mm-5pxw | 6.3 | npm | vite | 8.2.1 | 8.2.4 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-rq7h-c2jc-7f22 | 6.3 | npm | vite | 8.2.1 | 8.2.4 | egolint/pnpm-lock.yaml |
 | https://osv.dev/GHSA-vfpm-58rq-9qcg | 6.3 | npm | vite | 8.2.1 | 8.2.4 | egolint/pnpm-lock.yaml |
@@ -699,6 +717,7 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-44g4-m2mj-wpvx | 6.9 | npm | axios | 1.18.1 | 1.20.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-4hqw-qxg8-jxx2 | 6.9 | npm | axios | 1.18.1 | 1.20.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-542g-h47m-68v8 | 8.2 | npm | axios | 1.18.1 | 1.20.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-6746-99mh-37fc | 8.2 | npm | axios | 1.18.1 | 1.21.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-9fr6-4gfg-395g | 6.9 | npm | axios | 1.18.1 | 1.20.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-c29m-xwm3-cm6r | 8.2 | npm | axios | 1.18.1 | 1.20.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-j8rh-479h-cp32 | 6.9 | npm | axios | 1.18.1 | 1.20.0 | pnpm-lock.yaml |
@@ -711,6 +730,7 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-44g4-m2mj-wpvx | 6.9 | npm | axios | 1.19.0 | 1.20.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-4hqw-qxg8-jxx2 | 6.9 | npm | axios | 1.19.0 | 1.20.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-542g-h47m-68v8 | 8.2 | npm | axios | 1.19.0 | 1.20.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-6746-99mh-37fc | 8.2 | npm | axios | 1.19.0 | 1.21.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-9fr6-4gfg-395g | 6.9 | npm | axios | 1.19.0 | 1.20.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-c29m-xwm3-cm6r | 8.2 | npm | axios | 1.19.0 | 1.20.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-j8rh-479h-cp32 | 6.9 | npm | axios | 1.19.0 | 1.20.0 | pnpm-lock.yaml |
@@ -745,7 +765,21 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-qr28-fpjm-wq7f | 8.2 | npm | decode-uri-component | 0.2.2 | 0.5.1 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-vcc3-ghjq-m6fr | 6.6 | npm | decode-uri-component | 0.2.2 | 0.5.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-hrh2-vp3x-79xf | 9.1 | npm | decompress | 4.2.1 | -- | pnpm-lock.yaml |
+| https://osv.dev/GHSA-m5fg-qjq5-56fv | 7.5 | npm | decompress | 4.2.1 | -- | pnpm-lock.yaml |
+| https://osv.dev/GHSA-qcj4-cj8p-fhf4 | 6.2 | npm | decompress | 4.2.1 | -- | pnpm-lock.yaml |
+| https://osv.dev/GHSA-42h4-gpjh-8xhf | 7.5 | npm | domutils | 2.8.0 | 4.1.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-5pwf-qwq7-cwxj | 5.3 | npm | domutils | 2.8.0 | 4.1.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-67qx-9g9r-35qr | 7.5 | npm | domutils | 2.8.0 | 4.1.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-f3vc-4w2g-4762 | 5.3 | npm | domutils | 2.8.0 | 4.1.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-pvqx-4ghw-x6gp | 5.3 | npm | domutils | 2.8.0 | 4.1.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-42h4-gpjh-8xhf | 7.5 | npm | domutils | 3.2.2 | 4.1.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-5pwf-qwq7-cwxj | 5.3 | npm | domutils | 3.2.2 | 4.1.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-67qx-9g9r-35qr | 7.5 | npm | domutils | 3.2.2 | 4.1.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-f3vc-4w2g-4762 | 5.3 | npm | domutils | 3.2.2 | 4.1.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-pvqx-4ghw-x6gp | 5.3 | npm | domutils | 3.2.2 | 4.1.0 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-qx47-vpjg-465w | 5.3 | npm | domutils | 3.2.2 | 4.1.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-848j-6mx2-7j84 | 5.6 | npm | elliptic | 6.6.1 | -- | pnpm-lock.yaml |
+| https://osv.dev/GHSA-mc5p-3gj7-h877 | 8.1 | npm | es-toolkit | 1.50.0 | 1.53.1 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-g7r4-m6w7-qqqr | 2.5 | npm | esbuild | 0.27.7 | 0.28.1 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-jggr-w7fw-pc2j | 6.3 | npm | fast-copy | 3.0.2 | 3.1.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-333x-w4r6-6crp | 3.7 | npm | fast-uri | 3.1.5 | 3.1.9 | pnpm-lock.yaml |
@@ -764,15 +798,9 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-mrwp-f3q8-3g9p | 8.2 | npm | follow-redirects | 1.16.0 | 1.16.2 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-q3jh-wrc6-jgq8 | 8.2 | npm | follow-redirects | 1.16.0 | 1.16.1 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-3g3m-2fjr-6pw4 | 6.3 | npm | glob | 10.5.0 | 13.0.7 | pnpm-lock.yaml |
-| https://osv.dev/GHSA-c6wh-w8c3-cv3g | 6.3 | npm | glob | 10.5.0 | 14.0.6 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-3g3m-2fjr-6pw4 | 6.3 | npm | glob | 12.0.0 | 13.0.7 | pnpm-lock.yaml |
-| https://osv.dev/GHSA-c6wh-w8c3-cv3g | 6.3 | npm | glob | 12.0.0 | 14.0.6 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-3g3m-2fjr-6pw4 | 6.3 | npm | glob | 13.0.6 | 13.0.7 | pnpm-lock.yaml |
-| https://osv.dev/GHSA-c6wh-w8c3-cv3g | 6.3 | npm | glob | 13.0.6 | 14.0.6 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-qxr8-q827-836c | 6.3 | npm | glob | 13.0.6 | 14.0.6 | pnpm-lock.yaml |
-| https://osv.dev/GHSA-c6wh-w8c3-cv3g | 6.3 | npm | glob | 7.1.6 | 14.0.6 | pnpm-lock.yaml |
-| https://osv.dev/GHSA-c6wh-w8c3-cv3g | 6.3 | npm | glob | 7.2.3 | 14.0.6 | pnpm-lock.yaml |
-| https://osv.dev/GHSA-c6wh-w8c3-cv3g | 6.3 | npm | glob | 8.1.0 | 14.0.6 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-8r5x-fm3f-whwj | 9.8 | npm | handlebars | 4.7.9 | 4.7.10 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-p8wg-vrv2-v86f | 9.2 | npm | handlebars | 4.7.9 | 4.7.10 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-xw65-4hp5-5hc7 | 4.7 | npm | handlebars | 4.7.9 | 4.7.10 | pnpm-lock.yaml |
@@ -782,10 +810,12 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-4m76-xfj5-7975 | 5.3 | npm | hono | 4.13.2 | 4.13.16 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-5r4p-p66f-jhc7 | 5.3 | npm | hono | 4.13.2 | 4.13.11 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-crvj-82cr-hjcx | 5.9 | npm | hono | 4.13.2 | 4.13.5 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-fchq-xxfc-3c5m | 3.7 | npm | hono | 4.13.2 | 4.13.26 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-g6gw-c38x-mqfc | 5.3 | npm | hono | 4.13.2 | 4.13.5 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-gqvv-2mrq-wpjv | 6.5 | npm | hono | 4.13.2 | 4.13.5 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-h7mg-cq63-vhpq | 5.3 | npm | hono | 4.13.2 | 4.13.16 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-hxh3-vqpv-xpqv | 4.7 | npm | hono | 4.13.2 | 4.13.7 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-f27v-pv5m-c5g6 | 8.2 | npm | http-cache-semantics | 4.2.0 | 4.3.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-hvp5-3mrg-q5hg | 7.5 | npm | http-proxy-middleware | 2.0.10 | 2.0.12 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-vp89-2qrg-8fwc | 5.4 | npm | http-proxy-middleware | 2.0.10 | 2.0.11 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-hvp5-3mrg-q5hg | 7.5 | npm | http-proxy-middleware | 3.0.7 | 3.0.11 | pnpm-lock.yaml |
@@ -842,10 +872,13 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-g3hv-75wg-m249 | 6.9 | npm | minimatch | 9.0.9 | 11.0.1 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-hrvq-x7jp-36xv | 5.8 | npm | nx | 23.1.1 | 23.2.1 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-w3vv-58gj-gw77 | 8.5 | npm | nx | 23.1.1 | 23.1.2 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-wp8c-jm64-5g84 | 8.7 | npm | parse5 | 7.3.0 | 8.1.1 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-9wv6-86v2-598j | 7.7 | npm | path-to-regexp | 6.1.0 | 6.3.0 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-477h-4r7f-fvrx | 6.3 | npm | pbkdf2 | 3.1.6 | 3.1.7 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-67c8-pqhq-4rmx | 9.2 | npm | piscina | 4.9.3 | 4.9.4 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-67xj-gfww-g738 | 5.9 | npm | postcss-selector-parser | 6.1.4 | 6.1.6 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-rj75-hqrm-r3gf | 5.9 | npm | postcss-selector-parser | 6.1.4 | 6.1.5 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-67xj-gfww-g738 | 5.9 | npm | postcss-selector-parser | 7.1.5 | 7.1.8 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-rj75-hqrm-r3gf | 5.9 | npm | postcss-selector-parser | 7.1.5 | 7.1.6 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-2pr8-phx7-x9h3 | 5.3 | npm | protobufjs | 6.11.6 | 7.5.6 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-66ff-xgx4-vchm | 7.7 | npm | protobufjs | 6.11.6 | 7.5.6 | pnpm-lock.yaml |
@@ -992,6 +1025,7 @@ Total 232 packages affected by 871 known vulnerabilities (38 Critical, 370 High,
 | https://osv.dev/GHSA-587h-7wmj-h5pm | 7.5 | npm | vite | 8.2.1 | 8.2.4 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-698v-4r3x-3vcv | 6.3 | npm | vite | 8.2.1 | 8.2.4 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-9jrq-w75r-8gcw | 2.1 | npm | vite | 8.2.1 | 8.2.4 | pnpm-lock.yaml |
+| https://osv.dev/GHSA-p4f5-76q4-ffq7 | 9.1 | npm | vite | 8.2.1 | 8.2.5 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-r825-w8mm-5pxw | 6.3 | npm | vite | 8.2.1 | 8.2.4 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-rq7h-c2jc-7f22 | 6.3 | npm | vite | 8.2.1 | 8.2.4 | pnpm-lock.yaml |
 | https://osv.dev/GHSA-vfpm-58rq-9qcg | 6.3 | npm | vite | 8.2.1 | 8.2.4 | pnpm-lock.yaml |

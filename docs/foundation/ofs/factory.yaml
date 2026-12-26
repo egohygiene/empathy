@@ -1,0 +1,34 @@
+# Inert research fixture. No runtime or model has been provisioned.
+schemaVersion: "0.1"
+name: empathy-editorconfig-replay
+repositories:
+  - owner: egohygiene
+    name: empathy
+workerDefaults:
+  model: unbound-replay-model
+networkPolicy: {}
+blueprint:
+  worker: checkpoint
+  start:
+    to: assess
+  stages:
+    assess:
+      worker: checkpoint
+      prompt: Verify the task brief, source pins, allowed paths and clean baseline.
+      to: implement
+    implement:
+      worker: checkpoint
+      prompt: Prepare the three permitted documentation and pilot paths only.
+      to: check
+    check:
+      worker: checkpoint
+      prompt: Request the independent offline validation packet and retain failures.
+      to: handoff
+    handoff:
+      worker: checkpoint
+      prompt: Present the diff, logs, deviations and unavailable evidence locally.
+      gates:
+        review:
+          prompt: Record reviewer disposition and rationale on this exact diff.
+          outputs: Accept, revise or reject with reason. No publishing authority.
+      to: end

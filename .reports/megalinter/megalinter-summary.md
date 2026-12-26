@@ -4,56 +4,56 @@
 
 |  Descriptor   |                                                Linter                                                |Files|Fixed|Errors|Max errors|Warnings|Elapsed time|
 |---------------|------------------------------------------------------------------------------------------------------|----:|----:|-----:|---------:|-------:|-----------:|
-|✅ ACTION      |[actionlint](https://megalinter.io/10.0.0/descriptors/action_actionlint)                              |   19|     |     0|          |       0|       0.36s|
-|✅ ANSIBLE     |[ansible-lint](https://megalinter.io/10.0.0/descriptors/ansible_ansible_lint)                         |  yes|     |    no|          |      no|       4.85s|
-|✅ BASH        |[bash-exec](https://megalinter.io/10.0.0/descriptors/bash_bash_exec)                                  |   12|     |     0|          |       0|       0.04s|
-|✅ BASH        |[shellcheck](https://megalinter.io/10.0.0/descriptors/bash_shellcheck)                                |   12|     |     0|          |       0|       1.18s|
-|✅ BASH        |[shfmt](https://megalinter.io/10.0.0/descriptors/bash_shfmt)                                          |   12|     |     0|          |       0|       0.02s|
-|⚠️ COPYPASTE   |[jscpd](https://megalinter.io/10.0.0/descriptors/copypaste_jscpd)                                     |  yes|     |  2980|          |      no|      15.07s|
-|❌ CSS         |[stylelint](https://megalinter.io/10.0.0/descriptors/css_stylelint)                                   |   25|     |   335|          |       0|       1.68s|
-|❌ DOCKERFILE  |[hadolint](https://megalinter.io/10.0.0/descriptors/dockerfile_hadolint)                              |    2|     |     1|          |       0|       0.09s|
-|❌ EDITORCONFIG|[editorconfig-checker](https://megalinter.io/10.0.0/descriptors/editorconfig_editorconfig_checker)    | 2279|     |     1|          |       0|       1.42s|
-|❌ HTML        |[htmlhint](https://megalinter.io/10.0.0/descriptors/html_htmlhint)                                    |   17|     |   357|          |       0|       0.83s|
-|❌ JAVASCRIPT  |[eslint](https://megalinter.io/10.0.0/descriptors/javascript_eslint)                                  |    3|     |     1|          |       0|       1.46s|
+|✅ ACTION      |[actionlint](https://megalinter.io/10.0.0/descriptors/action_actionlint)                              |   19|     |     0|          |       0|       0.46s|
+|✅ ANSIBLE     |[ansible-lint](https://megalinter.io/10.0.0/descriptors/ansible_ansible_lint)                         |  yes|     |    no|          |      no|       6.61s|
+|✅ BASH        |[bash-exec](https://megalinter.io/10.0.0/descriptors/bash_bash_exec)                                  |   12|     |     0|          |       0|       0.05s|
+|✅ BASH        |[shellcheck](https://megalinter.io/10.0.0/descriptors/bash_shellcheck)                                |   12|     |     0|          |       0|       1.81s|
+|✅ BASH        |[shfmt](https://megalinter.io/10.0.0/descriptors/bash_shfmt)                                          |   12|     |     0|          |       0|       0.03s|
+|⚠️ COPYPASTE   |[jscpd](https://megalinter.io/10.0.0/descriptors/copypaste_jscpd)                                     |  yes|     |  2984|          |      no|      21.94s|
+|❌ CSS         |[stylelint](https://megalinter.io/10.0.0/descriptors/css_stylelint)                                   |   25|     |   335|          |       0|        1.9s|
+|❌ DOCKERFILE  |[hadolint](https://megalinter.io/10.0.0/descriptors/dockerfile_hadolint)                              |    2|     |     1|          |       0|       0.22s|
+|❌ EDITORCONFIG|[editorconfig-checker](https://megalinter.io/10.0.0/descriptors/editorconfig_editorconfig_checker)    | 2279|     |     1|          |       0|       1.81s|
+|❌ HTML        |[htmlhint](https://megalinter.io/10.0.0/descriptors/html_htmlhint)                                    |   17|     |   357|          |       0|       0.92s|
+|❌ JAVASCRIPT  |[eslint](https://megalinter.io/10.0.0/descriptors/javascript_eslint)                                  |    3|     |     1|          |       0|       1.56s|
 |❌ JAVASCRIPT  |[prettier](https://megalinter.io/10.0.0/descriptors/javascript_prettier)                              |    3|     |     1|          |       0|       0.25s|
-|❌ JSON        |[jsonlint](https://megalinter.io/10.0.0/descriptors/json_jsonlint)                                    |  226|     |     1|          |       0|       0.22s|
-|❌ JSON        |[npm-package-json-lint](https://megalinter.io/10.0.0/descriptors/json_npm_package_json_lint)          |  yes|     |     1|          |      no|       0.47s|
-|❌ JSON        |[prettier](https://megalinter.io/10.0.0/descriptors/json_prettier)                                    |  226|     |     1|          |       0|       2.45s|
-|❌ JSON        |[v8r](https://megalinter.io/10.0.0/descriptors/json_v8r)                                              |  226|     |     1|          |       0|      77.14s|
-|❌ LATEX       |[chktex](https://megalinter.io/10.0.0/descriptors/latex_chktex)                                       |  298|     | 67774|          |       0|     126.83s|
-|❌ MARKDOWN    |[markdownlint](https://megalinter.io/10.0.0/descriptors/markdown_markdownlint)                        |  338|     |   407|          |       0|       2.39s|
-|⚠️ MARKDOWN    |[markdown-table-formatter](https://megalinter.io/10.0.0/descriptors/markdown_markdown_table_formatter)|  338|     |     1|          |       0|       0.29s|
-|✅ PERL        |[perlcritic](https://megalinter.io/10.0.0/descriptors/perl_perlcritic)                                |    4|     |     0|          |       0|       0.56s|
-|✅ POWERSHELL  |[powershell](https://megalinter.io/10.0.0/descriptors/powershell_powershell)                          |    1|     |     0|          |       0|       0.62s|
-|✅ POWERSHELL  |[powershell_formatter](https://megalinter.io/10.0.0/descriptors/powershell_powershell_formatter)      |    1|     |     0|          |       0|        0.5s|
-|❌ PYTHON      |[bandit](https://megalinter.io/10.0.0/descriptors/python_bandit)                                      |   82|     |     3|          |       0|        2.1s|
-|✅ PYTHON      |[mypy](https://megalinter.io/10.0.0/descriptors/python_mypy)                                          |  yes|     |    no|          |      no|      11.08s|
-|⚠️ PYTHON      |[pylint](https://megalinter.io/10.0.0/descriptors/python_pylint)                                      |   82|     |   289|          |       0|      15.12s|
-|⚠️ PYTHON      |[pyright](https://megalinter.io/10.0.0/descriptors/python_pyright)                                    |  yes|     |  8999|          |      no|       28.5s|
-|❌ PYTHON      |[ruff](https://megalinter.io/10.0.0/descriptors/python_ruff)                                          |   82|     |   716|          |       0|       3.98s|
-|❌ PYTHON      |[ruff-format](https://megalinter.io/10.0.0/descriptors/python_ruff_format)                            |   82|     |     1|          |       0|       0.05s|
-|✅ REPOSITORY  |[betterleaks](https://megalinter.io/10.0.0/descriptors/repository_betterleaks)                        |  yes|     |    no|          |      no|        1.4s|
-|⚠️ REPOSITORY  |[checkov](https://megalinter.io/10.0.0/descriptors/repository_checkov)                                |  yes|     |    58|          |      no|      33.19s|
-|✅ REPOSITORY  |[dustilock](https://megalinter.io/10.0.0/descriptors/repository_dustilock)                            |  yes|     |    no|          |      no|       7.28s|
-|⚠️ REPOSITORY  |[grype](https://megalinter.io/10.0.0/descriptors/repository_grype)                                    |  yes|     |   684|          |      no|     144.94s|
-|✅ REPOSITORY  |[ls-lint](https://megalinter.io/10.0.0/descriptors/repository_ls_lint)                                |  yes|     |    no|          |      no|       0.94s|
-|❌ REPOSITORY  |[secretlint](https://megalinter.io/10.0.0/descriptors/repository_secretlint)                          |  yes|     |     1|          |      no|     300.09s|
-|✅ REPOSITORY  |[syft](https://megalinter.io/10.0.0/descriptors/repository_syft)                                      |  yes|     |    no|          |      no|       5.57s|
-|⚠️ REPOSITORY  |[trivy](https://megalinter.io/10.0.0/descriptors/repository_trivy)                                    |  yes|     |     1|          |      no|      22.82s|
-|✅ REPOSITORY  |[trivy-sbom](https://megalinter.io/10.0.0/descriptors/repository_trivy_sbom)                          |  yes|     |    no|          |      no|      79.97s|
-|❌ REPOSITORY  |[trufflehog](https://megalinter.io/10.0.0/descriptors/repository_trufflehog)                          |  yes|     |     1|          |      no|       8.72s|
-|✅ RUBY        |[rubocop](https://megalinter.io/10.0.0/descriptors/ruby_rubocop)                                      |    1|     |     0|          |       0|       1.36s|
-|❌ RUST        |[clippy](https://megalinter.io/10.0.0/descriptors/rust_clippy)                                        |  yes|     |     1|          |      no|       0.18s|
-|❌ SPELL       |[lychee](https://megalinter.io/10.0.0/descriptors/spell_lychee)                                       |  805|     |   195|          |       0|     178.66s|
-|⚠️ SPELL       |[proselint](https://megalinter.io/10.0.0/descriptors/spell_proselint)                                 |  362|     |  1124|          |       0|       6.86s|
-|⚠️ SPELL       |[vale](https://megalinter.io/10.0.0/descriptors/spell_vale)                                           |  362|     |     1|          |       0|       0.86s|
-|❌ TSX         |[eslint](https://megalinter.io/10.0.0/descriptors/tsx_eslint)                                         |   88|     |     1|          |       0|        0.7s|
-|❌ TYPESCRIPT  |[eslint](https://megalinter.io/10.0.0/descriptors/typescript_eslint)                                  |  146|     |     1|          |       0|       0.71s|
-|❌ TYPESCRIPT  |[prettier](https://megalinter.io/10.0.0/descriptors/typescript_prettier)                              |  146|     |     1|          |       0|       2.04s|
-|✅ XML         |[xmllint](https://megalinter.io/10.0.0/descriptors/xml_xmllint)                                       |    5|     |     0|          |       0|       0.13s|
-|❌ YAML        |[prettier](https://megalinter.io/10.0.0/descriptors/yaml_prettier)                                    |  195|     |     1|          |      17|       2.06s|
-|✅ YAML        |[v8r](https://megalinter.io/10.0.0/descriptors/yaml_v8r)                                              |  195|     |     0|          |       0|      33.14s|
-|❌ YAML        |[yamllint](https://megalinter.io/10.0.0/descriptors/yaml_yamllint)                                    |  195|     |   215|          |       0|      10.46s|
+|❌ JSON        |[jsonlint](https://megalinter.io/10.0.0/descriptors/json_jsonlint)                                    |  226|     |     1|          |       0|       0.25s|
+|❌ JSON        |[npm-package-json-lint](https://megalinter.io/10.0.0/descriptors/json_npm_package_json_lint)          |  yes|     |     1|          |      no|       0.62s|
+|❌ JSON        |[prettier](https://megalinter.io/10.0.0/descriptors/json_prettier)                                    |  226|     |     1|          |       0|       3.02s|
+|❌ JSON        |[v8r](https://megalinter.io/10.0.0/descriptors/json_v8r)                                              |  226|     |     1|          |       0|     105.19s|
+|❌ LATEX       |[chktex](https://megalinter.io/10.0.0/descriptors/latex_chktex)                                       |  298|     | 67774|          |       0|     132.59s|
+|❌ MARKDOWN    |[markdownlint](https://megalinter.io/10.0.0/descriptors/markdown_markdownlint)                        |  338|     |   407|          |       0|       3.31s|
+|⚠️ MARKDOWN    |[markdown-table-formatter](https://megalinter.io/10.0.0/descriptors/markdown_markdown_table_formatter)|  338|     |     1|          |       0|       0.85s|
+|✅ PERL        |[perlcritic](https://megalinter.io/10.0.0/descriptors/perl_perlcritic)                                |    4|     |     0|          |       0|       1.42s|
+|✅ POWERSHELL  |[powershell](https://megalinter.io/10.0.0/descriptors/powershell_powershell)                          |    1|     |     0|          |       0|       1.63s|
+|✅ POWERSHELL  |[powershell_formatter](https://megalinter.io/10.0.0/descriptors/powershell_powershell_formatter)      |    1|     |     0|          |       0|       0.68s|
+|❌ PYTHON      |[bandit](https://megalinter.io/10.0.0/descriptors/python_bandit)                                      |   82|     |     3|          |       0|       3.51s|
+|✅ PYTHON      |[mypy](https://megalinter.io/10.0.0/descriptors/python_mypy)                                          |  yes|     |    no|          |      no|      16.03s|
+|⚠️ PYTHON      |[pylint](https://megalinter.io/10.0.0/descriptors/python_pylint)                                      |   82|     |   289|          |       0|      18.74s|
+|⚠️ PYTHON      |[pyright](https://megalinter.io/10.0.0/descriptors/python_pyright)                                    |  yes|     |  8999|          |      no|      36.08s|
+|❌ PYTHON      |[ruff](https://megalinter.io/10.0.0/descriptors/python_ruff)                                          |   82|     |   716|          |       0|       5.01s|
+|❌ PYTHON      |[ruff-format](https://megalinter.io/10.0.0/descriptors/python_ruff_format)                            |   82|     |     1|          |       0|       0.11s|
+|✅ REPOSITORY  |[betterleaks](https://megalinter.io/10.0.0/descriptors/repository_betterleaks)                        |  yes|     |    no|          |      no|       2.47s|
+|⚠️ REPOSITORY  |[checkov](https://megalinter.io/10.0.0/descriptors/repository_checkov)                                |  yes|     |    58|          |      no|      54.89s|
+|✅ REPOSITORY  |[dustilock](https://megalinter.io/10.0.0/descriptors/repository_dustilock)                            |  yes|     |    no|          |      no|       10.1s|
+|⚠️ REPOSITORY  |[grype](https://megalinter.io/10.0.0/descriptors/repository_grype)                                    |  yes|     |   717|          |      no|     165.02s|
+|✅ REPOSITORY  |[ls-lint](https://megalinter.io/10.0.0/descriptors/repository_ls_lint)                                |  yes|     |    no|          |      no|       1.47s|
+|❌ REPOSITORY  |[secretlint](https://megalinter.io/10.0.0/descriptors/repository_secretlint)                          |  yes|     |     1|          |      no|     300.14s|
+|✅ REPOSITORY  |[syft](https://megalinter.io/10.0.0/descriptors/repository_syft)                                      |  yes|     |    no|          |      no|       7.13s|
+|⚠️ REPOSITORY  |[trivy](https://megalinter.io/10.0.0/descriptors/repository_trivy)                                    |  yes|     |     1|          |      no|      10.23s|
+|✅ REPOSITORY  |[trivy-sbom](https://megalinter.io/10.0.0/descriptors/repository_trivy_sbom)                          |  yes|     |    no|          |      no|      78.66s|
+|❌ REPOSITORY  |[trufflehog](https://megalinter.io/10.0.0/descriptors/repository_trufflehog)                          |  yes|     |     1|          |      no|      11.86s|
+|✅ RUBY        |[rubocop](https://megalinter.io/10.0.0/descriptors/ruby_rubocop)                                      |    1|     |     0|          |       0|       2.67s|
+|❌ RUST        |[clippy](https://megalinter.io/10.0.0/descriptors/rust_clippy)                                        |  yes|     |     1|          |      no|       0.22s|
+|❌ SPELL       |[lychee](https://megalinter.io/10.0.0/descriptors/spell_lychee)                                       |  805|     |   190|          |       0|     123.75s|
+|⚠️ SPELL       |[proselint](https://megalinter.io/10.0.0/descriptors/spell_proselint)                                 |  362|     |  1124|          |       0|       8.73s|
+|⚠️ SPELL       |[vale](https://megalinter.io/10.0.0/descriptors/spell_vale)                                           |  362|     |     1|          |       0|       1.11s|
+|❌ TSX         |[eslint](https://megalinter.io/10.0.0/descriptors/tsx_eslint)                                         |   88|     |     1|          |       0|       1.41s|
+|❌ TYPESCRIPT  |[eslint](https://megalinter.io/10.0.0/descriptors/typescript_eslint)                                  |  146|     |     1|          |       0|       1.36s|
+|❌ TYPESCRIPT  |[prettier](https://megalinter.io/10.0.0/descriptors/typescript_prettier)                              |  146|     |     1|          |       0|       4.09s|
+|✅ XML         |[xmllint](https://megalinter.io/10.0.0/descriptors/xml_xmllint)                                       |    5|     |     0|          |       0|       0.25s|
+|❌ YAML        |[prettier](https://megalinter.io/10.0.0/descriptors/yaml_prettier)                                    |  195|     |     1|          |      17|        4.1s|
+|✅ YAML        |[v8r](https://megalinter.io/10.0.0/descriptors/yaml_v8r)                                              |  195|     |     0|          |       0|      42.09s|
+|❌ YAML        |[yamllint](https://megalinter.io/10.0.0/descriptors/yaml_yamllint)                                    |  195|     |   215|          |       0|      13.37s|
 
 ## Detailed Issues
 
@@ -116,7 +116,7 @@
 [manager]	WARNING	Test in comment: argv is not a test name or id, ignoring
 [manager]	WARNING	Test in comment: no is not a test name or id, ignoring
 [manager]	WARNING	Test in comment: shell is not a test name or id, ignoring
-Run started:2026-12-16 16:21:16.538944+00:00
+Run started:2026-12-23 12:43:19.591894+00:00
 
 Test results:
 >> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
@@ -1117,7 +1117,7 @@ Require stack:
     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
     at Module.require (node:internal/modules/cjs/loader:1619:12)
     at require (node:internal/modules/helpers:191:16)
-    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1797437908860:25:21
+    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1798029596085:25:21
     at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
 
 
@@ -1158,7 +1158,7 @@ Require stack:
     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
     at Module.require (node:internal/modules/cjs/loader:1619:12)
     at require (node:internal/modules/helpers:191:16)
-    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1797437908860:25:21
+    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1798029596085:25:21
     at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
 
 
@@ -1198,7 +1198,7 @@ Require stack:
     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
     at Module.require (node:internal/modules/cjs/loader:1619:12)
     at require (node:internal/modules/helpers:191:16)
-    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1797437908860:25:21
+    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1798029596085:25:21
     at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
 
 
@@ -1531,7 +1531,7 @@ holon/packs/react-vite/template/infra/docker/Dockerfile:9 DL3025 warning: Use ar
 
    Config loaded: egolint/.config/lint/html/htmlhint.json
 
-Scanned 17 files, found 357 errors in 12 files (82 ms)
+Scanned 17 files, found 357 errors in 12 files (96 ms)
 
 (Truncated to last 24242 characters out of 67198)
 ```
@@ -1654,10 +1654,13 @@ Unexpected token "/"
 </details>
 
 <details>
-<summary>❌ SPELL / lychee - 195 errors</summary>
+<summary>❌ SPELL / lychee - 190 errors</summary>
 
 ```
-/generated/activity-light.svg (at 207:59) | File not found. Check if file exists and path is correct
+ect
+[ERROR] file://holon/packs/readme/templates/profile/%7B%7BWRITING_URL_TWO%7D%7D (at 215:3) | File not found. Check if file exists and path is correct
+[ERROR] file://holon/packs/readme/templates/profile/assets/generated/activity-dark.svg (at 206:58) | File not found. Check if file exists and path is correct
+[ERROR] file://holon/packs/readme/templates/profile/assets/generated/activity-light.svg (at 207:59) | File not found. Check if file exists and path is correct
 [ERROR] file://holon/packs/readme/templates/profile/assets/generated/activity-light.svg (at 208:15) | File not found. Check if file exists and path is correct
 [ERROR] file://holon/packs/readme/templates/profile/assets/profile/banner-dark.svg (at 26:58) | File not found. Check if file exists and path is correct
 [ERROR] file://holon/packs/readme/templates/profile/assets/profile/banner-light.svg (at 27:59) | File not found. Check if file exists and path is correct
@@ -1728,14 +1731,14 @@ Host: github.com
   Total requests: 476
   Successful: 460 (96.6%)
   Client errors (4xx): 16
-  Median response time: 995ms
+  Median response time: 460ms
   Cache hit rate: 34.7%
   Cache hits: 165, misses: 311
 
 Host: json.schemastore.org
   Total requests: 99
   Successful: 99 (100.0%)
-  Median response time: 124ms
+  Median response time: 70ms
   Cache hit rate: 88.9%
   Cache hits: 88, misses: 11
 
@@ -1743,7 +1746,7 @@ Host: megalinter.io
   Total requests: 75
   Successful: 74 (98.7%)
   Client errors (4xx): 1
-  Median response time: 106ms
+  Median response time: 92ms
   Cache hit rate: 5.3%
   Cache hits: 4, misses: 71
 
@@ -1751,7 +1754,7 @@ Host: raw.githubusercontent.com
   Total requests: 39
   Successful: 38 (97.4%)
   Client errors (4xx): 1
-  Median response time: 108ms
+  Median response time: 58ms
   Cache hit rate: 30.8%
   Cache hits: 12, misses: 27
 
@@ -1759,21 +1762,21 @@ Host: egohygiene.github.io
   Total requests: 26
   Successful: 19 (73.1%)
   Client errors (4xx): 7
-  Median response time: 182ms
+  Median response time: 60ms
   Cache hit rate: 61.5%
   Cache hits: 16, misses: 10
 
 Host: img.shields.io
   Total requests: 21
   Successful: 21 (100.0%)
-  Median response time: 257ms
+  Median response time: 151ms
   Cache hit rate: 4.8%
   Cache hits: 1, misses: 20
 
 Host: json-schema.org
   Total requests: 19
   Successful: 19 (100.0%)
-  Median response time: 61ms
+  Median response time: 74ms
   Cache hit rate: 94.7%
   Cache hits: 18, misses: 1
 
@@ -1781,7 +1784,7 @@ Host: creativecommons.org
   Total requests: 15
   Successful: 14 (93.3%)
   Client errors (4xx): 1
-  Median response time: 531ms
+  Median response time: 86ms
   Cache hit rate: 66.7%
   Cache hits: 10, misses: 5
 
@@ -1789,28 +1792,28 @@ Host: egohygiene.io
   Total requests: 13
   Successful: 7 (53.8%)
   Client errors (4xx): 6
-  Median response time: 87ms
+  Median response time: 27ms
   Cache hit rate: 53.8%
   Cache hits: 7, misses: 6
 
 Host: taskfile.dev
   Total requests: 12
   Successful: 12 (100.0%)
-  Median response time: 140ms
+  Median response time: 54ms
   Cache hit rate: 75.0%
   Cache hits: 9, misses: 3
 
 Host: www.schemastore.org
   Total requests: 11
   Successful: 11 (100.0%)
-  Median response time: 91ms
+  Median response time: 61ms
   Cache hit rate: 36.4%
   Cache hits: 4, misses: 7
 
 Host: www.overleaf.com
   Total requests: 11
   Successful: 11 (100.0%)
-  Median response time: 129ms
+  Median response time: 55ms
   Cache hit rate: 9.1%
   Cache hits: 1, misses: 10
 
@@ -1818,180 +1821,145 @@ Host: docs.github.com
   Total requests: 10
   Successful: 8 (80.0%)
   Client errors (4xx): 2
-  Median response time: 99ms
+  Median response time: 38ms
   Cache hit rate: 20.0%
   Cache hits: 2, misses: 8
 
 Host: sourceforge.net
   Total requests: 9
   Successful: 9 (100.0%)
-  Median response time: 301ms
+  Median response time: 434ms
   Cache hit rate: 55.6%
   Cache hits: 5, misses: 4
 
 Host: scripts.sil.org
   Total requests: 9
   Successful: 9 (100.0%)
-  Median response time: 798ms
+  Median response time: 265ms
   Cache hit rate: 88.9%
   Cache hits: 8, misses: 1
 
 Host: i.creativecommons.org
   Total requests: 8
   Successful: 8 (100.0%)
-  Median response time: 187ms
+  Median response time: 56ms
   Cache hit rate: 87.5%
   Cache hits: 7, misses: 1
-
-Host: docs.ansible.com
-  Total requests: 8
-  Successful: 0 (0.0%)
-  Rate limited: 8 (429 Too Many Requests)
-  Median response time: 13ms
-
-Host: yamllint.readthedocs.io
-  Total requests: 8
-  Successful: 0 (0.0%)
-  Rate limited: 8 (429 Too Many Requests)
-  Median response time: 15ms
 
 Host: www.latextemplates.com
   Total requests: 7
   Successful: 7 (100.0%)
-  Median response time: 85ms
+  Median response time: 89ms
   Cache hit rate: 42.9%
   Cache hits: 3, misses: 4
+
+Host: sflogo.sourceforge.net
+  Total requests: 6
+  Successful: 6 (100.0%)
+  Median response time: 127ms
+  Cache hit rate: 66.7%
+  Cache hits: 4, misses: 2
 
 Host: jdujava.github.io
   Total requests: 6
   Successful: 6 (100.0%)
-  Median response time: 171ms
+  Median response time: 77ms
   Cache hit rate: 50.0%
   Cache hits: 3, misses: 3
 
 Host: www.latex-project.org
   Total requests: 6
   Successful: 6 (100.0%)
-  Median response time: 185ms
+  Median response time: 99ms
   Cache hit rate: 50.0%
   Cache hits: 3, misses: 3
-
-Host: sflogo.sourceforge.net
-  Total requests: 6
-  Successful: 6 (100.0%)
-  Median response time: 159ms
-  Cache hit rate: 66.7%
-  Cache hits: 4, misses: 2
 
 Host: git-scm.com
   Total requests: 5
   Successful: 4 (80.0%)
   Client errors (4xx): 1
-  Median response time: 29ms
+  Median response time: 53ms
   Cache hit rate: 40.0%
   Cache hits: 2, misses: 3
-
-Host: scancode-toolkit.readthedocs.io
-  Total requests: 4
-  Successful: 0 (0.0%)
-  Rate limited: 4 (429 Too Many Requests)
-  Median response time: 41ms
 
 Host: registry.npmjs.org
   Total requests: 4
   Successful: 3 (75.0%)
   Client errors (4xx): 1
-  Median response time: 48ms
+  Median response time: 127ms
   Cache hit rate: 25.0%
   Cache hits: 1, misses: 3
+
+Host: api.github.com
+  Total requests: 4
+  Successful: 3 (75.0%)
+  Client errors (4xx): 1
+  Median response time: 100ms
 
 Host: www.fontawesome.io
   Total requests: 4
   Successful: 4 (100.0%)
-  Median response time: 252ms
+  Median response time: 113ms
   Cache hit rate: 75.0%
   Cache hits: 3, misses: 1
-
-Host: latexindentpl.readthedocs.io
-  Total requests: 4
-  Successful: 0 (0.0%)
-  Rate limited: 4 (429 Too Many Requests)
-  Median response time: 36ms
 
 Host: www.apostrophiclab.com
-  Total requests: 4
-  Successful: 4 (100.0%)
-  Median response time: 600ms
+  Total requests: 3
+  Successful: 3 (100.0%)
   Cache hit rate: 75.0%
   Cache hits: 3, misses: 1
-
-Host: api.github.com
-  Total requests: 4
-  Successful: 0 (0.0%)
-  Client errors (4xx): 4
-  Median response time: 32ms
-
-Host: ansible.readthedocs.io
-  Total requests: 4
-  Successful: 0 (0.0%)
-  Rate limited: 4 (429 Too Many Requests)
-  Median response time: 40ms
-
-Host: www.ctan.org
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 867ms
-
-Host: i.imgur.com
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 104ms
-
-Host: dart.dev
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 69ms
-
-Host: api.star-history.com
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 825ms
-  Cache hit rate: 33.3%
-  Cache hits: 1, misses: 2
 
 Host: pypi.org
   Total requests: 3
   Successful: 3 (100.0%)
-  Median response time: 81ms
-
-Host: vite.dev
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 108ms
-
-Host: www.apache.org
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 47ms
-  Cache hit rate: 33.3%
-  Cache hits: 1, misses: 2
+  Median response time: 8ms
 
 Host: www.checkov.io
   Total requests: 3
   Successful: 3 (100.0%)
-  Median response time: 124ms
+  Median response time: 43ms
   Cache hit rate: 33.3%
   Cache hits: 1, misses: 2
 
-Host: en.wikipedia.org
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 95ms
+Host: i.imgur.com
+  Total requests: 3
+  Successful: 3 (100.0%)
+  Median response time: 82ms
 
-Host: www.vel.nz
+Host: api.star-history.com
+  Total requests: 3
+  Successful: 1 (33.3%)
+  Client errors (4xx): 2
+  Median response time: 348ms
+  Cache hit rate: 33.3%
+  Cache hits: 1, misses: 2
+
+Host: www.apache.org
+  Total requests: 3
+  Successful: 3 (100.0%)
+  Median response time: 36ms
+  Cache hit rate: 33.3%
+  Cache hits: 1, misses: 2
+
+Host: dart.dev
+  Total requests: 3
+  Successful: 3 (100.0%)
+  Median response time: 7ms
+
+Host: vite.dev
+  Total requests: 3
+  Successful: 3 (100.0%)
+  Median response time: 35ms
+
+Host: www.ctan.org
+  Total requests: 3
+  Successful: 3 (100.0%)
+  Median response time: 549ms
+
+Host: prettier.io
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 695ms
+  Median response time: 299ms
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
 
@@ -1999,231 +1967,253 @@ Host: tex.stackexchange.com
   Total requests: 2
   Successful: 0 (0.0%)
   Client errors (4xx): 2
-  Median response time: 118ms
+  Median response time: 99ms
 
-Host: clang.llvm.org
+Host: yamllint.readthedocs.io
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 334ms
+  Median response time: 62ms
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
+
+Host: paypal.me
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 612ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: www.nongnu.org
+  Total requests: 2
+  Successful: 1 (50.0%)
+  Rate limited: 1 (429 Too Many Requests)
+  Median response time: 78ms
 
 Host: aquasecurity.github.io
   Total requests: 2
   Successful: 1 (50.0%)
   Client errors (4xx): 1
-  Median response time: 193ms
-
-Host: developer.salesforce.com
-  Total requests: 2
-  Successful: 1 (50.0%)
-  Client errors (4xx): 1
-  Median response time: 190ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: oss.anchore.com
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 137ms
-
-Host: arxiv.org
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 88ms
-
-Host: eslint.org
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 173ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: www.mff.cuni.cz
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 710ms
+  Median response time: 46ms
 
 Host: info.arxiv.org
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 234ms
+  Median response time: 89ms
 
-Host: paypal.me
+Host: www.vel.nz
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 661ms
+  Median response time: 595ms
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
+
+Host: en.wikipedia.org
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 144ms
 
 Host: www.cyrius.com
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 528ms
+  Median response time: 298ms
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
 
 Host: web.archive.org
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 5783ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: commons.wikimedia.org
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 105ms
+  Median response time: 5965ms
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
 
 Host: unpkg.com
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 85ms
+  Median response time: 116ms
+
+Host: www.mff.cuni.cz
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 649ms
+
+Host: commons.wikimedia.org
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 44ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
 
 Host: www.sharelatex.com
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 255ms
+  Median response time: 94ms
 
-Host: typedoc.org
+Host: www.amazon.ca
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 153ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
+  Median response time: 39ms
 
-Host: prettier.io
+Host: clang.llvm.org
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 81ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: femto-physique.fr
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 630ms
+  Median response time: 253ms
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
 
 Host: reuse.software
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 1091ms
+  Median response time: 463ms
 
-Host: www.amazon.ca
+Host: femto-physique.fr
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 111ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: typedoc.org
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 58ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: arxiv.org
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 59ms
+
+Host: eslint.org
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 44ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: developer.salesforce.com
   Total requests: 2
   Successful: 1 (50.0%)
-  Server errors (5xx): 1
-  Median response time: 102ms
+  Client errors (4xx): 1
+  Median response time: 51ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
 
-Host: clearlydefined.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 537ms
-
-Host: checkstyle.org
-  Total requests: 1
-  Successful: 1 (100.0%)
+Host: oss.anchore.com
+  Total requests: 2
+  Successful: 2 (100.0%)
   Median response time: 141ms
 
-Host: trivy.dev
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 128ms
+Host: docs.ansible.com
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 140ms
 
-Host: rubocop.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 262ms
-
-Host: api.clearlydefined.io
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 186ms
-
-Host: raku.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 973ms
-
-Host: debarghyadas.com
+Host: resumake.io
   Total requests: 1
   Successful: 1 (100.0%)
   Median response time: 264ms
 
-Host: img.youtube.com
+Host: fontawesome.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 101ms
+  Median response time: 34ms
 
-Host: stylelint.io
+Host: phpstan.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 152ms
+  Median response time: 43ms
 
-Host: www.ssw.com.au
+Host: autofix.ci
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 1340ms
+  Median response time: 106ms
 
-Host: cyclonedx.org
+Host: docs.rubocop.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 127ms
+  Median response time: 65ms
 
 Host: enhancv.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 73ms
+  Median response time: 54ms
 
-Host: www.latofonts.com
+Host: trufflesecurity.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 834ms
+  Median response time: 131ms
 
-Host: fonts.google.com
+Host: pnpm.io
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 329ms
+  Median response time: 60ms
 
-Host: pmd.github.io
+Host: kiwiirc.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 118ms
+  Median response time: 404ms
 
-Host: psalm.dev
+Host: dev.to
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 201ms
+  Median response time: 252ms
 
-Host: thetechresume.com
+Host: www.chrisbehr.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 387ms
+  Median response time: 130ms
+
+Host: scancode-toolkit.readthedocs.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 309ms
 
 Host: v3.tailwindcss.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 560ms
+  Median response time: 113ms
 
-Host: licensebuttons.net
+Host: pmd.github.io
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 45ms
+  Median response time: 49ms
 
-Host: ls-lint.org
+Host: htmlhint.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 194ms
+  Median response time: 138ms
 
-Host: osv.dev
+Host: agentskills.io
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 132ms
+  Median response time: 103ms
+
+Host: www.writelatex.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 139ms
+
+Host: sahiljhawar.in
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 75ms
+
+Host: www.hadilaksono.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 95ms
+
+Host: golangci-lint.run
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 52ms
+
+Host: stylelint.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 94ms
 
 Host: apostrophiclab.pedroreina.net
   Total requests: 1
@@ -2231,297 +2221,299 @@ Host: apostrophiclab.pedroreina.net
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
 
-Host: chris48s.github.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 174ms
-
-Host: pnpm.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 190ms
-
-Host: rubystyle.guide
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 154ms
-
-Host: github.blog
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 149ms
-
-Host: www.hadilaksono.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 631ms
-
-Host: www.paypal.me
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 718ms
-
-Host: fontawesome.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 151ms
-
-Host: docker.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 91ms
-
-Host: www.businessinsider.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 269ms
-
-Host: golangci-lint.run
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 228ms
-
-Host: trufflesecurity.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 807ms
-
-Host: resumake.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 134ms
-
-Host: hemingwayapp.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 155ms
-
-Host: autofix.ci
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 203ms
-
-Host: www.grammarly.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 244ms
-
-Host: tug.ctan.org
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 162ms
-
-Host: intellij-support.jetbrains.com
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 79ms
-
-Host: www.chrisbehr.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 428ms
-
-Host: agentskills.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 140ms
-
-Host: htmlhint.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 179ms
-
-Host: kiwiirc.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 771ms
-
-Host: www.tilburgsciencehub.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 1765ms
-
-Host: www.rubyschema.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 254ms
-
-Host: phpstan.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 111ms
-
-Host: docs.rubocop.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 263ms
-
-Host: humanstxt.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 822ms
-
-Host: developercertificate.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 280ms
-
-Host: prowritingaid.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 126ms
-
-Host: securityscorecards.dev
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 153ms
-
-Host: www.indeed.com
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 70ms
-
-Host: git-lfs.github.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 111ms
-
 Host: install.python-poetry.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 82ms
+  Median response time: 120ms
 
-Host: www.reddit.com
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 59ms
-
-Host: sahiljhawar.in
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 145ms
-
-Host: protobuf.dev
+Host: rubocop.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 201ms
-
-Host: realm.github.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 139ms
-
-Host: www.linkedin.com
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Median response time: 177ms
-
-Host: docs.stoplight.io
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 61ms
-
-Host: biomejs.dev
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 205ms
-
-Host: turborepo.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 212ms
-
-Host: recodehive.github.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 274ms
-
-Host: goss.rocks
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 225ms
-
-Host: api.scorecard.dev
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 118ms
-
-Host: dev.to
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 49ms
-
-Host: openapi.vercel.sh
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 290ms
-
-Host: micahrich.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 504ms
-
-Host: zizmor.sh
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 172ms
+  Median response time: 70ms
 
 Host: semver.org
   Total requests: 1
   Successful: 1 (100.0%)
   Median response time: 36ms
 
-Host: www.smashingmagazine.com
+Host: docker.com
   Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 381ms
+  Successful: 1 (100.0%)
+  Median response time: 75ms
+
+Host: ls-lint.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 157ms
+
+Host: docs.stoplight.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 201ms
+
+Host: www.latofonts.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 388ms
 
 Host: mirrors.ctan.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 380ms
+  Median response time: 510ms
 
-Host: google.github.io
+Host: www.ssw.com.au
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 142ms
+  Median response time: 1504ms
 
-Host: www.tylerfinck.com
+Host: micahrich.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 1936ms
+  Median response time: 183ms
 
-Host: www.writelatex.com
+Host: psalm.dev
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 300ms
+  Median response time: 209ms
+
+Host: debarghyadas.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 351ms
+
+Host: github.blog
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 72ms
+
+Host: realm.github.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 150ms
 
 Host: www.wnd.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 73ms
+  Median response time: 70ms
 
-Host: texdoc.net
-  Total requests: 0
-  Successful: 0 (100.0%)
+Host: www.businessinsider.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 129ms
 
-Host: 3d.bk.tudelft.nl
-  Total requests: 0
-  Successful: 0 (100.0%)
+Host: www.linkedin.com
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Median response time: 123ms
 
-Host: www.nongnu.org
-  Total requests: 0
-  Successful: 0 (100.0%)
+Host: thetechresume.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 287ms
 
-Host: x-access-token
+Host: img.youtube.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 131ms
+
+Host: www.indeed.com
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 47ms
+
+Host: humanstxt.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 456ms
+
+Host: securityscorecards.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 80ms
+
+Host: git-lfs.github.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 61ms
+
+Host: www.smashingmagazine.com
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 166ms
+
+Host: www.paypal.me
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 828ms
+
+Host: google.github.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 47ms
+
+Host: raku.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 723ms
+
+Host: osv.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 292ms
+
+Host: clearlydefined.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 106ms
+
+Host: protobuf.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 58ms
+
+Host: ansible.readthedocs.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 197ms
+
+Host: prowritingaid.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 283ms
+
+Host: zizmor.sh
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 66ms
+
+Host: www.reddit.com
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 53ms
+
+Host: rubystyle.guide
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 61ms
+
+Host: recodehive.github.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 98ms
+
+Host: biomejs.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 234ms
+
+Host: api.scorecard.dev
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 189ms
+
+Host: trivy.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 75ms
+
+Host: checkstyle.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 52ms
+
+Host: turborepo.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 144ms
+
+Host: www.rubyschema.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 149ms
+
+Host: cyclonedx.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 154ms
+
+Host: api.clearlydefined.io
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 160ms
+
+Host: openapi.vercel.sh
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 51ms
+
+Host: chris48s.github.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 81ms
+
+Host: latexindentpl.readthedocs.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 149ms
+
+Host: goss.rocks
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 163ms
+
+Host: www.tilburgsciencehub.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 578ms
+
+Host: fonts.google.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 240ms
+
+Host: intellij-support.jetbrains.com
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 56ms
+
+Host: www.tylerfinck.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 1388ms
+
+Host: hemingwayapp.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 139ms
+
+Host: tug.ctan.org
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 300ms
+
+Host: developercertificate.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 100ms
+
+Host: www.grammarly.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 181ms
+
+Host: licensebuttons.net
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 64ms
+
+Host: github
   Total requests: 0
   Successful: 0 (100.0%)
 
@@ -2533,11 +2525,19 @@ Host: egohygiene.dev
   Total requests: 0
   Successful: 0 (100.0%)
 
+Host: 3d.bk.tudelft.nl
+  Total requests: 0
+  Successful: 0 (100.0%)
+
 Host: www.businessinsider.my
   Total requests: 0
   Successful: 0 (100.0%)
 
-Host: github
+Host: texdoc.net
+  Total requests: 0
+  Successful: 0 (100.0%)
+
+Host: x-access-token
   Total requests: 0
   Successful: 0 (100.0%)
 
@@ -2545,9 +2545,7 @@ Host: 2by22.blog
   Total requests: 0
   Successful: 0 (100.0%)
 
-Hint: Encountered rate limit responses. You might be able to work around this by adding `[hosts."yamllint.readthedocs.io"]` to the TOML config to adjust the `concurrency` and `request_interval` values.
-
-(Truncated to last 24242 characters out of 247895)
+(Truncated to last 24242 characters out of 243235)
 ```
 
 </details>
@@ -4347,7 +4345,7 @@ notebooks/jupyter/themes/@jupyterlab/theme-light-extension/index.css
 ```
 🐷🔑🐷  TruffleHog. Unearth your secrets. 🐷🔑🐷
 
-2026-12-16T16:20:20Z	info-0	trufflehog	running source	{"source_manager_worker_id": "8x5ux", "with_units": true}
+2026-12-23T12:42:08Z	info-0	trufflehog	running source	{"source_manager_worker_id": "zNRZ7", "with_units": true}
 ✅ Found verified result 🐷🔑
 Detector Type: Lob
 Decoder Type: PLAIN
@@ -4369,24 +4367,6 @@ Analyze: Run `trufflehog analyze` to analyze this key's permissions
 ✅ Found verified result 🐷🔑
 Detector Type: Lob
 Decoder Type: PLAIN
-Raw result: test_public_probe_requires_bounded_bytes
-Environment: test
-File: tests/test_repository_intelligence_publication.py
-Line: 436
-Analyze: Run `trufflehog analyze` to analyze this key's permissions
-
-✅ Found verified result 🐷🔑
-Detector Type: Lob
-Decoder Type: PLAIN
-Raw result: test_only_synthetic_tag_dates_may_change
-Environment: test
-File: tests/test_repository_intelligence_rollback.py
-Line: 126
-Analyze: Run `trufflehog analyze` to analyze this key's permissions
-
-✅ Found verified result 🐷🔑
-Detector Type: Lob
-Decoder Type: PLAIN
 Raw result: test_full_profile_selection_is_versioned
 Environment: test
 File: tests/test_identity_integration.py
@@ -4396,10 +4376,28 @@ Analyze: Run `trufflehog analyze` to analyze this key's permissions
 ✅ Found verified result 🐷🔑
 Detector Type: Lob
 Decoder Type: PLAIN
+Raw result: test_public_probe_requires_bounded_bytes
+Environment: test
+File: tests/test_repository_intelligence_publication.py
+Line: 436
+Analyze: Run `trufflehog analyze` to analyze this key's permissions
+
+✅ Found verified result 🐷🔑
+Detector Type: Lob
+Decoder Type: PLAIN
 Raw result: test_renaming_does_not_transfer_approval
 Environment: test
 File: tests/test_staging_diff_gate.py
 Line: 156
+Analyze: Run `trufflehog analyze` to analyze this key's permissions
+
+✅ Found verified result 🐷🔑
+Detector Type: Lob
+Decoder Type: PLAIN
+Raw result: test_only_synthetic_tag_dates_may_change
+Environment: test
+File: tests/test_repository_intelligence_rollback.py
+Line: 126
 Analyze: Run `trufflehog analyze` to analyze this key's permissions
 
 ✅ Found verified result 🐷🔑
@@ -4429,7 +4427,7 @@ File: tests/test_staging_home_audit.py
 Line: 98
 Analyze: Run `trufflehog analyze` to analyze this key's permissions
 
-2026-12-16T16:20:25Z	info-0	trufflehog	finished scanning	{"chunks": 6690, "bytes": 49555121, "verified_secrets": 9, "unverified_secrets": 0, "scan_duration": "5.657639958s", "trufflehog_version": "3.96.0", "verification_caching": {"Hits":1,"Misses":22,"HitsWasted":0,"AttemptsSaved":1,"VerificationTimeSpentMS":1817}}
+2026-12-23T12:42:14Z	info-0	trufflehog	finished scanning	{"chunks": 6690, "bytes": 49555121, "verified_secrets": 9, "unverified_secrets": 0, "scan_duration": "6.297617277s", "trufflehog_version": "3.96.0", "verification_caching": {"Hits":0,"Misses":23,"HitsWasted":0,"AttemptsSaved":0,"VerificationTimeSpentMS":1826}}
 ```
 
 </details>
@@ -4847,60 +4845,60 @@ pnpm-workspace.yaml
 ```
 excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-16 16:19:32,240 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 409
+2026-12-23 12:41:16,023 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 409
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-16 16:19:32,240 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 410
+2026-12-23 12:41:16,023 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 410
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-16 16:19:32,240 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 427
+2026-12-23 12:41:16,024 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 427
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-16 16:19:32,241 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 428
+2026-12-23 12:41:16,027 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 428
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-16 16:19:32,241 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 457
+2026-12-23 12:41:16,027 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 457
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-16 16:19:32,241 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 458
+2026-12-23 12:41:16,027 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 458
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-16 16:19:32,367 [MainThread  ] [INFO ]  Starting download of modules of length 0
-2026-12-16 16:19:32,431 [MainThread  ] [INFO ]  Creating Serverless graph
-2026-12-16 16:19:32,435 [MainThread  ] [INFO ]  Successfully created Serverless graph (0 vertices)
-2026-12-16 16:19:32,439 [MainThread  ] [INFO ]  Creating ARM graph
-2026-12-16 16:19:32,440 [MainThread  ] [INFO ]  Successfully created ARM graph
-2026-12-16 16:19:32,517 [MainThread  ] [INFO ]  creating Kubernetes graph
-2026-12-16 16:19:32,523 [MainThread  ] [INFO ]  creating CloudFormation graph
-2026-12-16 16:19:32,523 [MainThread  ] [INFO ]  [CloudformationLocalGraph] created 1 vertices
-2026-12-16 16:19:32,524 [MainThread  ] [INFO ]  [CloudformationLocalGraph] created 0 edges
-2026-12-16 16:19:32,524 [MainThread  ] [INFO ]  Rendering variables, graph has 1 vertices and 0 edges
-2026-12-16 16:19:32,532 [MainThread  ] [INFO ]  Successfully created Kubernetes graph
-2026-12-16 16:19:32,536 [MainThread  ] [INFO ]  Successfully created CloudFormation graph
-2026-12-16 16:19:32,543 [MainThread  ] [INFO ]  Creating Dockerfile graph
-2026-12-16 16:19:32,548 [MainThread  ] [INFO ]  Creating vertices
-2026-12-16 16:19:32,548 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 0 vertices
-2026-12-16 16:19:32,548 [MainThread  ] [INFO ]  Creating edges
-2026-12-16 16:19:32,548 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 0 edges
-2026-12-16 16:19:32,553 [MainThread  ] [INFO ]  Successfully created Dockerfile graph
-2026-12-16 16:19:32,996 [MainThread  ] [INFO ]  Building graph from parsed module
-2026-12-16 16:19:33,008 [MainThread  ] [INFO ]  Creating vertices
-2026-12-16 16:19:33,008 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 12 vertices
-2026-12-16 16:19:33,008 [MainThread  ] [INFO ]  Creating edges
-2026-12-16 16:19:33,009 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 4 edges
-2026-12-16 16:19:33,009 [MainThread  ] [INFO ]  Rendering variables, graph has 12 vertices and 4 edges
-2026-12-16 16:19:33,039 [MainThread  ] [INFO ]  Building cross variable edges
-2026-12-16 16:19:33,043 [MainThread  ] [INFO ]  Found 0 cross variable edges
-2026-12-16 16:19:33,049 [MainThread  ] [INFO ]  Building S3 edges name references
-2026-12-16 16:19:33,049 [MainThread  ] [INFO ]  Found 0 S3 name references edges
-2026-12-16 16:19:45,842 [MainThread  ] [INFO ]  Creating GitHubActions graph
-2026-12-16 16:19:45,842 [MainThread  ] [INFO ]  Successfully created GitHubActions graph
-2026-12-16 16:19:45,906 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/vacuum/openapi.yml has the wrong type <class 'dict'>
-2026-12-16 16:19:45,907 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml has the wrong type <class 'dict'>
-2026-12-16 16:19:45,907 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/kubernetes/valid-deployment.yml has the wrong type <class 'dict'>
-2026-12-16 16:19:45,907 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/tekton-lint/task.yaml has the wrong type <class 'dict'>
-2026-12-16 16:19:45,907 [MainThread  ] [INFO ]  Creating Ansible graph
-2026-12-16 16:19:45,907 [MainThread  ] [INFO ]  Successfully created Ansible graph
+2026-12-23 12:41:16,194 [MainThread  ] [INFO ]  Starting download of modules of length 0
+2026-12-23 12:41:16,300 [MainThread  ] [INFO ]  Creating Serverless graph
+2026-12-23 12:41:16,300 [MainThread  ] [INFO ]  Successfully created Serverless graph (0 vertices)
+2026-12-23 12:41:16,304 [MainThread  ] [INFO ]  creating CloudFormation graph
+2026-12-23 12:41:16,307 [MainThread  ] [INFO ]  [CloudformationLocalGraph] created 1 vertices
+2026-12-23 12:41:16,307 [MainThread  ] [INFO ]  [CloudformationLocalGraph] created 0 edges
+2026-12-23 12:41:16,312 [MainThread  ] [INFO ]  Rendering variables, graph has 1 vertices and 0 edges
+2026-12-23 12:41:16,313 [MainThread  ] [INFO ]  Successfully created CloudFormation graph
+2026-12-23 12:41:16,485 [MainThread  ] [INFO ]  creating Kubernetes graph
+2026-12-23 12:41:16,498 [MainThread  ] [INFO ]  Creating ARM graph
+2026-12-23 12:41:16,498 [MainThread  ] [INFO ]  Successfully created ARM graph
+2026-12-23 12:41:16,501 [MainThread  ] [INFO ]  Successfully created Kubernetes graph
+2026-12-23 12:41:16,517 [MainThread  ] [INFO ]  Creating vertices
+2026-12-23 12:41:16,517 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 0 vertices
+2026-12-23 12:41:16,517 [MainThread  ] [INFO ]  Creating edges
+2026-12-23 12:41:16,517 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 0 edges
+2026-12-23 12:41:16,541 [MainThread  ] [INFO ]  Creating Dockerfile graph
+2026-12-23 12:41:16,559 [MainThread  ] [INFO ]  Successfully created Dockerfile graph
+2026-12-23 12:41:16,649 [MainThread  ] [INFO ]  Building graph from parsed module
+2026-12-23 12:41:16,649 [MainThread  ] [INFO ]  Creating vertices
+2026-12-23 12:41:16,649 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 12 vertices
+2026-12-23 12:41:16,649 [MainThread  ] [INFO ]  Creating edges
+2026-12-23 12:41:16,665 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 4 edges
+2026-12-23 12:41:16,666 [MainThread  ] [INFO ]  Rendering variables, graph has 12 vertices and 4 edges
+2026-12-23 12:41:16,837 [MainThread  ] [INFO ]  Building cross variable edges
+2026-12-23 12:41:16,837 [MainThread  ] [INFO ]  Found 0 cross variable edges
+2026-12-23 12:41:16,837 [MainThread  ] [INFO ]  Building S3 edges name references
+2026-12-23 12:41:16,837 [MainThread  ] [INFO ]  Found 0 S3 name references edges
+2026-12-23 12:41:44,612 [MainThread  ] [INFO ]  Creating GitHubActions graph
+2026-12-23 12:41:44,613 [MainThread  ] [INFO ]  Successfully created GitHubActions graph
+2026-12-23 12:41:44,975 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/tekton-lint/task.yaml has the wrong type <class 'dict'>
+2026-12-23 12:41:44,981 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/vacuum/openapi.yml has the wrong type <class 'dict'>
+2026-12-23 12:41:44,981 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/kubernetes/valid-deployment.yml has the wrong type <class 'dict'>
+2026-12-23 12:41:44,981 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml has the wrong type <class 'dict'>
+2026-12-23 12:41:44,981 [MainThread  ] [INFO ]  Creating Ansible graph
+2026-12-23 12:41:44,982 [MainThread  ] [INFO ]  Successfully created Ansible graph
 terraform scan results:
 
 Passed checks: 9, Failed checks: 6, Skipped checks: 0
@@ -4909,6 +4907,14 @@ Check: CKV2_AWS_62: "Ensure S3 buckets should have event notifications enabled"
 	FAILED for resource: aws_s3_bucket.fixture
 	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-62
+Check: CKV_AWS_21: "Ensure all data stored in the S3 bucket have versioning enabled"
+	FAILED for resource: aws_s3_bucket.fixture
+	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-16-enable-versioning
+Check: CKV_AWS_144: "Ensure that S3 bucket has cross-region replication enabled"
+	FAILED for resource: aws_s3_bucket.fixture
+	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-bucket-has-cross-region-replication-enabled
 Check: CKV_AWS_18: "Ensure the S3 bucket has access logging enabled"
 	FAILED for resource: aws_s3_bucket.fixture
 	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
@@ -4917,14 +4923,6 @@ Check: CKV2_AWS_61: "Ensure that an S3 bucket has a lifecycle configuration"
 	FAILED for resource: aws_s3_bucket.fixture
 	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-61
-Check: CKV_AWS_144: "Ensure that S3 bucket has cross-region replication enabled"
-	FAILED for resource: aws_s3_bucket.fixture
-	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-bucket-has-cross-region-replication-enabled
-Check: CKV_AWS_21: "Ensure all data stored in the S3 bucket have versioning enabled"
-	FAILED for resource: aws_s3_bucket.fixture
-	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-16-enable-versioning
 Check: CKV_AWS_145: "Ensure that S3 buckets are encrypted with KMS by default"
 	FAILED for resource: aws_s3_bucket.fixture
 	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
@@ -4933,134 +4931,150 @@ cloudformation scan results:
 
 Passed checks: 7, Failed checks: 2, Skipped checks: 0
 
-Check: CKV_AWS_21: "Ensure the S3 bucket has versioning enabled"
-	FAILED for resource: AWS::S3::Bucket.ExampleBucket
-	File: /egolint/tests/fixtures/cloudformation/valid-template.yml:7-20
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-16-enable-versioning
 Check: CKV_AWS_18: "Ensure the S3 bucket has access logging enabled"
 	FAILED for resource: AWS::S3::Bucket.ExampleBucket
 	File: /egolint/tests/fixtures/cloudformation/valid-template.yml:7-20
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-13-enable-logging
+Check: CKV_AWS_21: "Ensure the S3 bucket has versioning enabled"
+	FAILED for resource: AWS::S3::Bucket.ExampleBucket
+	File: /egolint/tests/fixtures/cloudformation/valid-template.yml:7-20
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-16-enable-versioning
 kubernetes scan results:
 
 Passed checks: 164, Failed checks: 44, Skipped checks: 0
 
-Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
-	FAILED for resource: Deployment.default.healthy
-	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
-Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
-	FAILED for resource: Deployment.default.healthy
-	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
 Check: CKV_K8S_23: "Minimize the admission of root containers"
 	FAILED for resource: Deployment.default.healthy
 	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
-Check: CKV_K8S_29: "Apply security context to your pods and containers"
-	FAILED for resource: Deployment.default.healthy
-	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
-Check: CKV_K8S_21: "The default namespace should not be used"
-	FAILED for resource: Deployment.default.healthy
-	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
 Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
 	FAILED for resource: Deployment.default.healthy
 	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
-Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
-	FAILED for resource: Deployment.default.fragile
-	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
 Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
-	FAILED for resource: Deployment.default.fragile
-	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
+	FAILED for resource: Deployment.default.healthy
+	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
+Check: CKV_K8S_21: "The default namespace should not be used"
+	FAILED for resource: Deployment.default.healthy
+	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
+Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
+	FAILED for resource: Deployment.default.healthy
+	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
+Check: CKV_K8S_29: "Apply security context to your pods and containers"
+	FAILED for resource: Deployment.default.healthy
+	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
+Check: CKV_K8S_43: "Image should use digest"
+	FAILED for resource: Deployment.default.greeting-service
+	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-39
+Check: CKV_K8S_8: "Liveness Probe Should be Configured"
+	FAILED for resource: Deployment.default.greeting-service
+	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-7
+Check: CKV_K8S_9: "Readiness Probe Should be Configured"
+	FAILED for resource: Deployment.default.greeting-service
+	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-8
+Check: CKV_K8S_15: "Image Pull Policy should be Always"
+	FAILED for resource: Deployment.default.greeting-service
+	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-14
+Check: CKV_K8S_21: "The default namespace should not be used"
+	FAILED for resource: Deployment.default.greeting-service
+	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
 Check: CKV_K8S_23: "Minimize the admission of root containers"
 	FAILED for resource: Deployment.default.fragile
 	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
-Check: CKV_K8S_29: "Apply security context to your pods and containers"
-	FAILED for resource: Deployment.default.fragile
-	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
-Check: CKV_K8S_21: "The default namespace should not be used"
-	FAILED for resource: Deployment.default.fragile
-	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
 Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
 	FAILED for resource: Deployment.default.fragile
 	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
-Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
-	FAILED for resource: Deployment.default.invalid-deployment
-	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
 Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
-	FAILED for resource: Deployment.default.invalid-deployment
-	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
+	FAILED for resource: Deployment.default.fragile
+	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
+Check: CKV_K8S_21: "The default namespace should not be used"
+	FAILED for resource: Deployment.default.fragile
+	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
+Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
+	FAILED for resource: Deployment.default.fragile
+	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
+Check: CKV_K8S_29: "Apply security context to your pods and containers"
+	FAILED for resource: Deployment.default.fragile
+	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
 Check: CKV_K8S_23: "Minimize the admission of root containers"
 	FAILED for resource: Deployment.default.invalid-deployment
 	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
-Check: CKV_K8S_29: "Apply security context to your pods and containers"
-	FAILED for resource: Deployment.default.invalid-deployment
-	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
-Check: CKV_K8S_21: "The default namespace should not be used"
-	FAILED for resource: Deployment.default.invalid-deployment
-	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
 Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
 	FAILED for resource: Deployment.default.invalid-deployment
 	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
+Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
+	FAILED for resource: Deployment.default.invalid-deployment
+	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
+Check: CKV_K8S_21: "The default namespace should not be used"
+	FAILED for resource: Deployment.default.invalid-deployment
+	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
 Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
+	FAILED for resource: Deployment.default.invalid-deployment
+	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
+Check: CKV_K8S_29: "Apply security context to your pods and containers"
+	FAILED for resource: Deployment.default.invalid-deployment
+	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
+Check: CKV_K8S_23: "Minimize the admission of root containers"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
-Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
+Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
 Check: CKV_K8S_43: "Image should use digest"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-39
-Check: CKV_K8S_16: "Container should not be privileged"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-15
-Check: CKV_K8S_37: "Minimize the admission of containers with capabilities assigned"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-34
-Check: CKV_K8S_9: "Readiness Probe Should be Configured"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-8
 Check: CKV_K8S_8: "Liveness Probe Should be Configured"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-7
-Check: CKV_K8S_23: "Minimize the admission of root containers"
+Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
-Check: CKV_K8S_10: "CPU requests should be set"
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
+Check: CKV_K8S_9: "Readiness Probe Should be Configured"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-9
-Check: CKV_K8S_11: "CPU limits should be set"
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-8
+Check: CKV_K8S_16: "Container should not be privileged"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-10
-Check: CKV_K8S_29: "Apply security context to your pods and containers"
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-15
+Check: CKV_K8S_28: "Minimize the admission of containers with the NET_RAW capability"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-27
+Check: CKV_K8S_15: "Image Pull Policy should be Always"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-14
+Check: CKV_K8S_13: "Memory limits should be set"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-12
 Check: CKV_K8S_21: "The default namespace should not be used"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
@@ -5069,56 +5083,40 @@ Check: CKV_K8S_20: "Containers should not run with allowPrivilegeEscalation"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-19
-Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
+Check: CKV_K8S_10: "CPU requests should be set"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
-Check: CKV_K8S_12: "Memory requests should be set"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-11
-Check: CKV_K8S_28: "Minimize the admission of containers with the NET_RAW capability"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-27
-Check: CKV_K8S_13: "Memory limits should be set"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-12
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-9
 Check: CKV_K8S_22: "Use read-only filesystem for containers where possible"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-21
-Check: CKV_K8S_15: "Image Pull Policy should be Always"
+Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-14
-Check: CKV_K8S_43: "Image should use digest"
-	FAILED for resource: Deployment.default.greeting-service
-	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-39
-Check: CKV_K8S_9: "Readiness Probe Should be Configured"
-	FAILED for resource: Deployment.default.greeting-service
-	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-8
-Check: CKV_K8S_8: "Liveness Probe Should be Configured"
-	FAILED for resource: Deployment.default.greeting-service
-	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-7
-Check: CKV_K8S_21: "The default namespace should not be used"
-	FAILED for resource: Deployment.default.greeting-service
-	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
-Check: CKV_K8S_15: "Image Pull Policy should be Always"
-	FAILED for resource: Deployment.default.greeting-service
-	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-14
-Check: CKV2_K8S_6: "Minimize the admission of pods which lack an associated NetworkPolicy"
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
+Check: CKV_K8S_29: "Apply security context to your pods and containers"
 	FAILED for resource: Pod.default.privileged-pod
 	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
+Check: CKV_K8S_11: "CPU limits should be set"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-10
+Check: CKV_K8S_12: "Memory requests should be set"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-11
+Check: CKV_K8S_37: "Minimize the admission of containers with capabilities assigned"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-34
 Check: CKV2_K8S_6: "Minimize the admission of pods which lack an associated NetworkPolicy"
 	FAILED for resource: Pod.default.greeting-service.app-greeting-service
 	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
+Check: CKV2_K8S_6: "Minimize the admission of pods which lack an associated NetworkPolicy"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
 terraform_plan scan results:
 
 Passed checks: 0, Failed checks: 0, Skipped checks: 0, Parsing errors: 18
@@ -5139,22 +5137,22 @@ openapi scan results:
 
 Passed checks: 6, Failed checks: 4, Skipped checks: 0
 
-Check: CKV_OPENAPI_4: "Ensure that the global security field has rules defined"
-	FAILED for resource: security
-	File: /egolint/tests/fixtures/vacuum/openapi.yml:2-35
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/api-policies/openapi-policies/ensure-that-the-global-security-field-has-rules-defined
 Check: CKV_OPENAPI_5: "Ensure that security operations is not empty."
 	FAILED for resource: security
 	File: /egolint/tests/fixtures/vacuum/openapi.yml:2-35
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/api-policies/openapi-policies/ensure-that-security-operations-is-not-empty
 Check: CKV_OPENAPI_4: "Ensure that the global security field has rules defined"
 	FAILED for resource: security
-	File: /egolint/tests/fixtures/negative/vacuum/openapi.yml:2-9
+	File: /egolint/tests/fixtures/vacuum/openapi.yml:2-35
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/api-policies/openapi-policies/ensure-that-the-global-security-field-has-rules-defined
 Check: CKV_OPENAPI_5: "Ensure that security operations is not empty."
 	FAILED for resource: security
 	File: /egolint/tests/fixtures/negative/vacuum/openapi.yml:2-9
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/api-policies/openapi-policies/ensure-that-security-operations-is-not-empty
+Check: CKV_OPENAPI_4: "Ensure that the global security field has rules defined"
+	FAILED for resource: security
+	File: /egolint/tests/fixtures/negative/vacuum/openapi.yml:2-9
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/api-policies/openapi-policies/ensure-that-the-global-security-field-has-rules-defined
 
 (Truncated to last 24242 characters out of 36683)
 ```
@@ -5162,38 +5160,43 @@ Check: CKV_OPENAPI_5: "Ensure that security operations is not empty."
 </details>
 
 <details>
-<summary>⚠️ REPOSITORY / grype - 684 errors</summary>
+<summary>⚠️ REPOSITORY / grype - 717 errors</summary>
 
 ```
+filelock                     3.18.0                                    4.3.0       python         GHSA-qhq2-c99f-cqjv  Low       0.3% (24th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-qhq2-c99f-cqjv  Low       0.3% (24th)   < 0.1         
+virtualenv                   20.31.2                                   21.14.9     python         GHSA-43mp-35q3-x3fq  Medium    0.2% (10th)   < 0.1         
+virtualenv                   21.7.4                                    21.14.9     python         GHSA-43mp-35q3-x3fq  Medium    0.2% (10th)   < 0.1         
+pyjwt                        2.10.1                                    2.15.0      python         GHSA-x33g-cr3x-6449  Medium    0.2% (5th)    < 0.1         
 asteval                      1.0.6                                     1.0.9       python         GHSA-89v8-rhwq-hf77  Medium    0.2% (8th)    < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-22wc-j8c9-7gxg  Medium    0.2% (10th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-22wc-j8c9-7gxg  Medium    0.2% (10th)   < 0.1         
-undici                       5.28.4                                    6.28.0      npm            GHSA-v3r7-h72x-cjcm  Medium    0.2% (8th)    < 0.1         
 virtualenv                   20.31.2                                   21.14.9     python         GHSA-558c-9hv2-4prj  Medium    0.2% (9th)    < 0.1         
 virtualenv                   20.31.2                                   21.14.9     python         GHSA-cw65-gx24-rc82  Medium    0.2% (9th)    < 0.1         
+virtualenv                   20.31.2                                   21.14.9     python         GHSA-hhxq-47xx-j5xx  Medium    0.2% (9th)    < 0.1         
 virtualenv                   21.7.4                                    21.14.9     python         GHSA-558c-9hv2-4prj  Medium    0.2% (9th)    < 0.1         
 virtualenv                   21.7.4                                    21.14.9     python         GHSA-cw65-gx24-rc82  Medium    0.2% (9th)    < 0.1         
-virtualenv                   20.31.2                                   21.14.9     python         GHSA-hhxq-47xx-j5xx  Medium    0.2% (9th)    < 0.1         
 virtualenv                   21.7.4                                    21.14.9     python         GHSA-hhxq-47xx-j5xx  Medium    0.2% (9th)    < 0.1         
 nx                           23.1.1                                    23.2.1      npm            GHSA-hrvq-x7jp-36xv  Medium    0.2% (6th)    < 0.1         
 anyio                        4.9.0                                     4.14.2      python         GHSA-5p39-cfhj-2xmp  Medium    0.2% (4th)    < 0.1         
 cryptography                 45.0.4                                    46.0.6      python         CVE-2026-34073       Medium    0.2% (12th)   < 0.1         
 pytest                       8.4.1                                     9.0.3       python         GHSA-6w46-j5rx-g56g  Medium    0.2% (4th)    < 0.1         
 hono                         4.13.2                                    4.13.16     npm            GHSA-46wx-v44x-9hh2  Medium    0.2% (7th)    < 0.1         
-joi                          17.13.4                                   17.13.5     npm            GHSA-gg4h-3hg2-grpc  Low       0.3% (20th)   < 0.1         
-joi                          18.2.3                                    18.2.4      npm            GHSA-gg4h-3hg2-grpc  Low       0.3% (20th)   < 0.1         
-undici                       5.28.4                                    6.28.0      npm            GHSA-m8rv-5g2x-5cg5  Medium    0.2% (9th)    < 0.1         
+joi                          17.13.4                                   17.13.5     npm            GHSA-gg4h-3hg2-grpc  Low       0.3% (19th)   < 0.1         
+joi                          18.2.3                                    18.2.4      npm            GHSA-gg4h-3hg2-grpc  Low       0.3% (19th)   < 0.1         
+undici                       5.28.4                                    6.28.0      npm            GHSA-v3r7-h72x-cjcm  Medium    0.2% (7th)    < 0.1         
+undici                       5.28.4                                    6.28.0      npm            GHSA-m8rv-5g2x-5cg5  Medium    0.2% (8th)    < 0.1         
 hono                         4.13.2                                    4.13.16     npm            GHSA-3gg2-335m-rxc6  Low       0.3% (20th)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-5qxg-3g64-7g62  Low       0.3% (21st)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-f65c-c2qh-wf3m  Low       0.3% (21st)   < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-j77v-qg7h-37qr  Low       0.3% (21st)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-5qxg-3g64-7g62  Low       0.3% (21st)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-f65c-c2qh-wf3m  Low       0.3% (21st)   < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-j77v-qg7h-37qr  Low       0.3% (21st)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-j77v-qg7h-37qr  Low       0.3% (21st)   < 0.1         
 undici                       5.28.4                                    6.28.0      npm            GHSA-8xcm-r25x-g524  Medium    0.2% (7th)    < 0.1         
 filelock                     3.32.2                                    4.2.1       python         GHSA-fq56-3cx3-fjxp  Medium    0.2% (7th)    < 0.1         
-joi                          17.13.4                                   17.13.6     npm            GHSA-6w3j-5fw6-r9vr  Low       0.3% (18th)   < 0.1         
-joi                          18.2.3                                    18.2.5      npm            GHSA-6w3j-5fw6-r9vr  Low       0.3% (18th)   < 0.1         
+joi                          17.13.4                                   17.13.6     npm            GHSA-6w3j-5fw6-r9vr  Low       0.3% (17th)   < 0.1         
+joi                          18.2.3                                    18.2.5      npm            GHSA-6w3j-5fw6-r9vr  Low       0.3% (17th)   < 0.1         
 virtualenv                   20.31.2                                   21.14.9     python         GHSA-fc2g-4w5p-6whm  Medium    0.2% (7th)    < 0.1         
 virtualenv                   21.7.4                                    21.14.9     python         GHSA-fc2g-4w5p-6whm  Medium    0.2% (7th)    < 0.1         
 filelock                     3.32.2                                    4.2.1       python         GHSA-6627-m3xw-93mp  Medium    0.2% (5th)    < 0.1         
@@ -5215,11 +5218,11 @@ pylint                       4.0.7                                     4.0.9    
 filelock                     3.18.0                                    4.3.0       python         GHSA-hjx8-83j4-9x3q  Low       0.2% (16th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-hjx8-83j4-9x3q  Low       0.2% (16th)   < 0.1         
 python-multipart             0.0.20                                    0.0.31      python         GHSA-v9pg-7xvm-68hf  Low       0.2% (14th)   < 0.1         
-katex                        0.16.47                                   0.18.2      npm            GHSA-238p-pmpm-9mq7  Low       0.3% (24th)   < 0.1         
+katex                        0.16.47                                   0.18.2      npm            GHSA-238p-pmpm-9mq7  Low       0.3% (23rd)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-q5j8-xrw5-8mhf  Low       0.2% (14th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-q5j8-xrw5-8mhf  Low       0.2% (14th)   < 0.1         
 filelock                     3.32.2                                    4.2.1       python         GHSA-rfpc-qcw5-3pc4  Medium    0.2% (4th)    < 0.1         
-undici                       5.28.4                                    6.27.0      npm            GHSA-35p6-xmwp-9g52  Low       0.2% (13th)   < 0.1         
+undici                       5.28.4                                    6.27.0      npm            GHSA-35p6-xmwp-9g52  Low       0.2% (12th)   < 0.1         
 hono                         4.13.2                                    4.13.7      npm            GHSA-hxh3-vqpv-xpqv  Medium    0.1% (4th)    < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-57mc-wxv7-332q  Low       0.3% (18th)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-jcqr-c9r9-vgjh  Low       0.3% (18th)   < 0.1         
@@ -5230,13 +5233,13 @@ elliptic                     6.6.1                                              
 cryptography                 45.0.4                                    46.0.6      python         GHSA-m959-cc7f-wv43  Low       0.2% (12th)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-qg3h-xpfc-449f  Low       0.2% (12th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-qg3h-xpfc-449f  Low       0.2% (12th)   < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-8gxc-gmm5-cjc4  Low       0.2% (11th)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-8gxc-gmm5-cjc4  Low       0.2% (11th)   < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-v72p-9mx4-gh3c  Low       0.2% (10th)   < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-8gxc-gmm5-cjc4  Low       0.2% (10th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-8gxc-gmm5-cjc4  Low       0.2% (10th)   < 0.1         
+tornado                      6.5.8                                     6.6.1       python         GHSA-5cjw-f85j-cv6r  Low       0.2% (12th)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-vggp-mrgc-7g8j  Low       0.2% (10th)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-v72p-9mx4-gh3c  Low       0.2% (10th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-vggp-mrgc-7g8j  Low       0.2% (10th)   < 0.1         
-tornado                      6.5.8                                     6.6.1       python         GHSA-5cjw-f85j-cv6r  Low       0.2% (13th)   < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-v72p-9mx4-gh3c  Low       0.2% (10th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-v72p-9mx4-gh3c  Low       0.2% (10th)   < 0.1         
 pyjwt                        2.10.1                                    2.13.0      python         GHSA-jq35-7prp-9v3f  Medium    0.1% (2nd)    < 0.1         
 jupyterlab                   4.6.3                                     4.6.4       python         GHSA-jwrc-gm9j-263p  Medium    0.1% (3rd)    < 0.1         
 notebook                     7.6.2                                     7.6.3       python         GHSA-jwrc-gm9j-263p  Medium    0.1% (3rd)    < 0.1         
@@ -5253,28 +5256,28 @@ filelock                     3.18.0                                    4.3.0    
 filelock                     3.32.2                                    4.3.0       python         GHSA-8f2v-28m2-26xx  Low       0.2% (12th)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-6hxh-7x44-pwfg  Low       0.2% (11th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-6hxh-7x44-pwfg  Low       0.2% (11th)   < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-fff3-xpx8-wvvv  Low       0.2% (13th)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-fff3-xpx8-wvvv  Low       0.2% (13th)   < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-fff3-xpx8-wvvv  Low       0.2% (12th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-fff3-xpx8-wvvv  Low       0.2% (12th)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-h4mc-mqxc-5vrm  Low       0.2% (10th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-h4mc-mqxc-5vrm  Low       0.2% (10th)   < 0.1         
 virtualenv                   20.31.2                                   21.14.9     python         GHSA-cx28-75q4-x26q  Low       0.2% (11th)   < 0.1         
 virtualenv                   21.7.4                                    21.14.9     python         GHSA-cx28-75q4-x26q  Low       0.2% (11th)   < 0.1         
 virtualenv                   20.31.2                                   21.14.9     python         GHSA-494p-63j8-28p3  Low       0.2% (10th)   < 0.1         
 virtualenv                   21.7.4                                    21.14.9     python         GHSA-494p-63j8-28p3  Low       0.2% (10th)   < 0.1         
-filelock                     3.32.2                                    4.2.1       python         GHSA-9vhv-jxww-xfm5  Low       0.2% (6th)    < 0.1         
+filelock                     3.32.2                                    4.2.1       python         GHSA-9vhv-jxww-xfm5  Low       0.2% (5th)    < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-f37p-fqrx-f498  Low       0.2% (5th)    < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-f37p-fqrx-f498  Low       0.2% (5th)    < 0.1         
-virtualenv                   20.31.2                                   20.36.1     python         GHSA-597g-3phw-6986  Medium    0.1% (1st)    < 0.1         
-pygments                     2.19.2                                    2.20.0      python         GHSA-5239-wwwm-4pmq  Low       0.2% (6th)    < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-6w8w-m5rc-xhvp  Low       0.2% (7th)    < 0.1         
+virtualenv                   20.31.2                                   20.36.1     python         GHSA-597g-3phw-6986  Medium    0.1% (0th)    < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-jw9g-h6rh-jp8v  Low       0.2% (7th)    < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-6w8w-m5rc-xhvp  Low       0.2% (7th)    < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-jw9g-h6rh-jp8v  Low       0.2% (7th)    < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-6w8w-m5rc-xhvp  Low       0.2% (7th)    < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-6w8w-m5rc-xhvp  Low       0.2% (7th)    < 0.1         
+pygments                     2.19.2                                    2.20.0      python         GHSA-5239-wwwm-4pmq  Low       0.2% (6th)    < 0.1         
 filelock                     3.18.0                                    4.2.12      python         GHSA-386w-3w6q-9c53  Low       0.2% (5th)    < 0.1         
 filelock                     3.32.2                                    4.2.12      python         GHSA-386w-3w6q-9c53  Low       0.2% (5th)    < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-x3f4-g3q6-f985  Low       0.2% (5th)    < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-x3f4-g3q6-f985  Low       0.2% (5th)    < 0.1         
-filelock                     3.32.2                                    4.2.1       python         GHSA-567q-5qvw-pf92  Low       0.2% (5th)    < 0.1         
+filelock                     3.32.2                                    4.2.1       python         GHSA-567q-5qvw-pf92  Low       0.2% (4th)    < 0.1         
 undici                       7.29.0                                    7.29.1      npm            GHSA-8436-99hf-9mmv  Low       0.1% (1st)    < 0.1         
 undici                       8.10.0                                    8.10.2      npm            GHSA-8436-99hf-9mmv  Low       0.1% (1st)    < 0.1         
 actions/download-artifact    v4                                        4.1.3       github-action  GHSA-cxww-7g56-2vh6  High      N/A           N/A           
@@ -5303,11 +5306,6 @@ gitpython                    3.1.59                                    3.1.60   
 js-yaml                      5.2.2                                     5.4.1       npm            GHSA-r3ph-w7gj-g6xm  Medium    N/A           N/A           
 js-yaml                      5.2.3                                     5.4.1       npm            GHSA-r3ph-w7gj-g6xm  Medium    N/A           N/A           
 markdown-it                  14.3.0                                    14.3.1      npm            GHSA-253c-mchw-3w2r  Medium    N/A           N/A           
-semver                       5.7.2                                     5.7.3       npm            GHSA-rfgr-cjwv-66j6  Medium    N/A           N/A           
-semver                       6.3.1                                     6.3.2       npm            GHSA-rfgr-cjwv-66j6  Medium    N/A           N/A           
-semver                       7.7.4                                     7.8.6       npm            GHSA-rfgr-cjwv-66j6  Medium    N/A           N/A           
-semver                       7.8.4                                     7.8.6       npm            GHSA-rfgr-cjwv-66j6  Medium    N/A           N/A           
-semver                       7.8.5                                     7.8.6       npm            GHSA-rfgr-cjwv-66j6  Medium    N/A           N/A           
 smol-toml                    1.5.2                                     1.9.0       npm            GHSA-r4xh-jqrq-34v2  Medium    N/A           N/A           
 smol-toml                    1.5.2                                     1.6.1       npm            GHSA-v3rj-xjv7-4jmq  Medium    N/A           N/A           
 smol-toml                    1.6.1                                     1.9.0       npm            GHSA-r4xh-jqrq-34v2  Medium    N/A           N/A           
@@ -5318,18 +5316,18 @@ smol-toml                    1.8.0                                     1.9.0    
 tornado                      6.5.8                                     6.5.9       python         GHSA-3hv7-mjh2-fv65  Medium    N/A           N/A           
 esbuild                      0.27.7                                    0.28.1      npm            GHSA-g7r4-m6w7-qqqr  Low       N/A           N/A           
 setuptools                   84.0.0                                    84.1.0      python         GHSA-xmj3-9gf7-h52w  Low       N/A           N/A
-[0144] ERROR discovered vulnerabilities at or above the severity threshold
+[0163] ERROR discovered vulnerabilities at or above the severity threshold
 
-(Truncated to last 24242 characters out of 108438)
+(Truncated to last 24242 characters out of 113652)
 ```
 
 </details>
 
 <details>
-<summary>⚠️ COPYPASTE / jscpd - 2980 errors</summary>
+<summary>⚠️ COPYPASTE / jscpd - 2984 errors</summary>
 
 ```
-ackage.json [41:35 - 66:5] (26 lines, 117 tokens)
+ckage.json [41:35 - 66:5] (26 lines, 117 tokens)
    package.json [41:35 - 66:5]
 Clone found (json)
  - egolint/package.json [87:24 - 106:25] (20 lines, 116 tokens)
@@ -5571,7 +5569,7 @@ Clone found (python)
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ makefile     │ 1              │ 399         │ 997          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ markdown     │ 1743           │ 333082      │ 4355277      │ 682          │ 11495 (3.45%)    │ 169819 (3.90%)    │
+│ markdown     │ 1743           │ 333082      │ 4355277      │ 686          │ 11599 (3.48%)    │ 170175 (3.91%)    │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ markup       │ 99             │ 29771       │ 115791       │ 43           │ 911 (3.06%)      │ 7024 (6.07%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
@@ -5627,14 +5625,14 @@ Clone found (python)
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ yaml         │ 556            │ 58318       │ 330195       │ 357          │ 9407 (16.13%)    │ 106000 (32.10%)   │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ Total:       │ 4668           │ 943643      │ 7654488      │ 2980         │ 57142 (6.06%)    │ 748885 (9.78%)    │
+│ Total:       │ 4668           │ 943643      │ 7654488      │ 2984         │ 57246 (6.07%)    │ 749241 (9.79%)    │
 └──────────────┴────────────────┴─────────────┴──────────────┴──────────────┴──────────────────┴───────────────────┘
-Found 2980 clones.
+Found 2984 clones.
 HTML report saved to .reports/megalinter/copy-paste/jscpd-report.html
 ERROR: jscpd found too many duplicates (6.1%) over threshold (3.0%)
-time: 8.63s
+time: 14.41s
 
-(Truncated to last 24242 characters out of 674697)
+(Truncated to last 24242 characters out of 675519)
 ```
 
 </details>
@@ -6389,103 +6387,18 @@ tools/website_baseline.py
 <summary>⚠️ REPOSITORY / trivy - 1 error</summary>
 
 ```
-2026-12-16T16:19:54Z	INFO	Loaded	file_path="egolint/.config/security/trivy/trivy.yaml"
-2026-12-16T16:19:54Z	INFO	[vulndb] Need to update DB
-2026-12-16T16:19:54Z	INFO	[vulndb] Downloading vulnerability DB...
-2026-12-16T16:19:54Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
-32.00 MiB / 148.36 MiB [------------>_______________________________________________] 21.57% ? p/s ?80.29 MiB / 148.36 MiB [-------------------------------->___________________________] 54.12% ? p/s ?127.41 MiB / 148.36 MiB [-------------------------------------------------->________] 85.88% ? p/s ?148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 193.73 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 193.73 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 193.73 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 181.23 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 181.23 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 181.23 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 169.53 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 169.53 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 169.53 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 158.60 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 158.60 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 158.60 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 148.37 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 148.37 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 148.37 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 138.79 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 138.79 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 138.79 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 129.84 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 129.84 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 129.84 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 121.46 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 121.46 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 121.46 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 113.63 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 113.63 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 113.63 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 106.30 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 106.30 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [------------------------------------------->] 100.00% 106.30 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 99.44 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 99.44 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 99.44 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 93.02 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 93.02 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 93.02 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 87.02 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 87.02 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 87.02 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 81.41 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 81.41 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 81.41 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 76.15 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 76.15 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 76.15 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 71.24 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 71.24 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 71.24 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 66.64 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 66.64 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 66.64 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 62.35 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 62.35 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 62.35 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 58.32 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 58.32 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 58.32 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 54.56 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 54.56 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 54.56 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 51.04 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 51.04 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 51.04 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 47.75 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 47.75 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 47.75 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 44.67 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 44.67 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 44.67 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 41.79 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 41.79 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 41.79 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 39.09 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 39.09 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 39.09 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 36.57 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 36.57 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 36.57 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 34.21 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------->] 100.00% 34.21 MiB p/s ETA 0s148.36 MiB / 148.36 MiB [-------------------------------------------------] 100.00% 8.99 MiB p/s 17s2026-12-16T16:20:12Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
-2026-12-16T16:20:12Z	INFO	[vuln] Vulnerability scanning is enabled
-2026-12-16T16:20:12Z	INFO	[misconfig] Misconfiguration scanning is enabled
-2026-12-16T16:20:12Z	INFO	[checks-client] Need to update the checks bundle
-2026-12-16T16:20:12Z	INFO	[checks-client] Downloading the checks bundle...
-234.57 KiB / 234.57 KiB [--------------------------------------------------------->] 100.00% ? p/s ?234.57 KiB / 234.57 KiB [----------------------------------------------] 100.00% 76.39 MiB p/s 200ms2026-12-16T16:20:15Z	INFO	[pnpm] Run "pnpm install" to collect the license information of packages	dir="egolint/node_modules"
-2026-12-16T16:20:16Z	INFO	[pnpm] Run "pnpm install" to collect the license information of packages	dir="node_modules"
-2026-12-16T16:20:16Z	INFO	[terraform scanner] Scanning root module	file_path="egolint/tests/fixtures/kics/terraform"
-2026-12-16T16:20:16Z	INFO	[terraform scanner] Scanning root module	file_path="egolint/tests/fixtures/negative/terraform-fmt"
-2026-12-16T16:20:16Z	INFO	[terraform scanner] Scanning root module	file_path="egolint/tests/fixtures/tflint"
-2026-12-16T16:20:16Z	ERROR	[dockerfile scanner] Failed to parse file	file_path=".devcontainer/Dockerfile" err="dockerfile parse error: file with no instructions"
+2026-12-23T12:41:52Z	INFO	Loaded	file_path="egolint/.config/security/trivy/trivy.yaml"
+2026-12-23T12:41:52Z	INFO	[vulndb] Need to update DB
+2026-12-23T12:41:52Z	INFO	[vulndb] Downloading vulnerability DB...
+2026-12-23T12:41:52Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+31.52 MiB / 147.54 MiB [------------>_______________________________________________] 21.36% ? p/s ?70.12 MiB / 147.54 MiB [---------------------------->_______________________________] 47.52% ? p/s ?116.53 MiB / 147.54 MiB [---------------------------------------------->____________] 78.98% ? p/s ?147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 194.41 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 194.41 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 194.41 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 181.87 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 181.87 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 181.87 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 170.14 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 170.14 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 170.14 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 159.16 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 159.16 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 159.16 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 148.89 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 148.89 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 148.89 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 139.29 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 139.29 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 139.29 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 130.30 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 130.30 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 130.30 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 121.89 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 121.89 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 121.89 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 114.03 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 114.03 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 114.03 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 106.67 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 106.67 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 106.67 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 99.79 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 99.79 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 99.79 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 93.35 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 93.35 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 93.35 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 87.33 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 87.33 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 87.33 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 81.70 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 81.70 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-----------------------------------------------] 100.00% 16.95 MiB p/s 8.9s2026-12-23T12:42:02Z	FATAL	Fatal error	run error: init error: DB error: failed to download vulnerability DB: OCI artifact error: failed to download vulnerability DB: failed to download artifact from mirror.gcr.io/aquasec/trivy-db:2: oci download error: download error: failed to download /tmp/trivy-370146181/oci-download-115547411/db.tar.gz: chmod .cache/trivy/db/trivy.db: no such file or directory
 
-📣 Notices:
-  - Version 0.77.0 of Trivy is now available, current version is 0.73.0
 
-To suppress version checks, run Trivy scans with the --skip-version-check flag
-
-panic: runtime error: invalid memory address or nil pointer dereference
-[signal SIGSEGV: segmentation violation code=0x1 addr=0x0 pc=0x2616cf2]
-
-goroutine 1 [running]:
-github.com/moby/buildkit/frontend/dockerfile/linter.(*Linter).WithMergedConfig(0x0, 0x1309faf9b810)
-	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.31.2/frontend/dockerfile/linter/linter.go:74 +0x32
-github.com/moby/buildkit/frontend/dockerfile/linter.(*Linter).WithMergedConfigFromComments(0x0, {0x1309f8c53780?, 0x6, 0x4252f4?})
-	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.31.2/frontend/dockerfile/linter/linter.go:118 +0x12e
-github.com/moby/buildkit/frontend/dockerfile/instructions.ParseInstructionWithLinter(0x1309fa43c140, 0x7926721792f8?)
-	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.31.2/frontend/dockerfile/instructions/parse.go:73 +0x57
-github.com/moby/buildkit/frontend/dockerfile/instructions.ParseInstruction(...)
-	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.31.2/frontend/dockerfile/instructions/parse.go:68
-github.com/aquasecurity/trivy/pkg/iac/scanners/dockerfile/parser.(*Parser).parseInstruction(0x1309fb058320, 0x1309fa43c140)
-	/home/runner/work/trivy/trivy/pkg/iac/scanners/dockerfile/parser/parser.go:118 +0x3b
-github.com/aquasecurity/trivy/pkg/iac/scanners/dockerfile/parser.(*Parser).Parse(0x1309fb058320, {0x5aa9040?, 0x1309fdd2a5c3?}, {0x67caaa0?, 0x1309f609b6c0?}, {0x1309fa7ed8b0, 0x43})
-	/home/runner/work/trivy/trivy/pkg/iac/scanners/dockerfile/parser/parser.go:55 +0x21f
-github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).parseFS.func1({0x6831f78, 0x1309faf9b5e0}, {0x0, 0x0})
-	/home/runner/work/trivy/trivy/pkg/iac/scanners/generic/scanner.go:167 +0x243
-io/fs.walkDir({0x67cb5e0, 0x1309fafcb1a0}, {0x1309fa7ed8b0, 0x43}, {0x6831f78, 0x1309faf9b5e0}, 0x1309fcd30ba8)
-	/opt/hostedtoolcache/go/1.26.5/x64/src/io/fs/walk.go:73 +0x6c
-io/fs.walkDir({0x67cb5e0, 0x1309fafcb1a0}, {0x1309fdd2a5a0, 0x2d}, {0x6831f78, 0x1309f8547c48}, 0x1309fcd30ba8)
-	/opt/hostedtoolcache/go/1.26.5/x64/src/io/fs/walk.go:95 +0x2b5
-io/fs.walkDir({0x67cb5e0, 0x1309fafcb1a0}, {0x1309fc17e7b0, 0x22}, {0x6831f78, 0x1309f83c8f28}, 0x1309fcd30ba8)
-	/opt/hostedtoolcache/go/1.26.5/x64/src/io/fs/walk.go:95 +0x2b5
-io/fs.walkDir({0x67cb5e0, 0x1309fafcb1a0}, {0x1309fc1f1008, 0x17}, {0x6831f78, 0x1309f83c8a28}, 0x1309fcd30ba8)
-	/opt/hostedtoolcache/go/1.26.5/x64/src/io/fs/walk.go:95 +0x2b5
-io/fs.walkDir({0x67cb5e0, 0x1309fafcb1a0}, {0x1309fe4c6ee0, 0x8}, {0x6831f78, 0x1309f83c88e8}, 0x1309fcd30ba8)
-	/opt/hostedtoolcache/go/1.26.5/x64/src/io/fs/walk.go:95 +0x2b5
-io/fs.walkDir({0x67cb5e0, 0x1309fafcb1a0}, {0x67a84f8, 0x1}, {0x6831370, 0x1309fa9249a0}, 0x1309fcd30ba8)
-	/opt/hostedtoolcache/go/1.26.5/x64/src/io/fs/walk.go:95 +0x2b5
-io/fs.WalkDir({0x67cb5e0, 0x1309fafcb1a0}, {0x67a84f8, 0x1}, 0x1309fcd30ba8)
-	/opt/hostedtoolcache/go/1.26.5/x64/src/io/fs/walk.go:122 +0x9a
-github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).parseFS(0x6861540, {0x6831108, 0x1309fb5faa80}, {0x67cb5e0, 0x1309fafcb1a0}, {0x67a84f8, 0x1})
-	/home/runner/work/trivy/trivy/pkg/iac/scanners/generic/scanner.go:176 +0xd8
-github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).ScanFS(0x6861540, {0x6831108, 0x1309fb5faa80}, {0x67cb5e0, 0x1309fafcb1a0}, {0x67a84f8, 0x1?})
-	/home/runner/work/trivy/trivy/pkg/iac/scanners/generic/scanner.go:107 +0x5e
-github.com/aquasecurity/trivy/pkg/misconf.(*Scanner).Scan(0x1309fb19c640, {0x68311b0, 0x1309f646d030}, {0x67cb5e0, 0x1309fafcaeb8})
-	/home/runner/work/trivy/trivy/pkg/misconf/scanner.go:159 +0x293
-github.com/aquasecurity/trivy/pkg/fanal/analyzer/config.(*Analyzer).PostAnalyze(0x1309fb1916c0, {0x68311b0?, 0x1309f646d030?}, {{0x67cb5e0, 0x1309fafcaeb8}, {0x0, 0x0, 0x0}, {0x0, 0x0, ...}})
-	/home/runner/work/trivy/trivy/pkg/fanal/analyzer/config/config.go:44 +0x45
-github.com/aquasecurity/trivy/pkg/fanal/analyzer.AnalyzerGroup.postAnalyze({0x1309fab138a0, {0x1309f9cbd600, 0x1f, 0x20}, {0x1309f9cbd800, 0x19, 0x20}, 0x1309fc15fda0, {0x1309f6d37577, 0x7}}, ...)
-	/home/runner/work/trivy/trivy/pkg/fanal/analyzer/analyzer.go:357 +0x72
-github.com/aquasecurity/trivy/pkg/fanal/analyzer.AnalyzerGroup.PostAnalyze({0x1309fab138a0, {0x1309f9cbd600, 0x1f, 0x20}, {0x1309f9cbd800, 0x19, 0x20}, 0x1309fc15fda0, {0x1309f6d37577, 0x7}}, ...)
-	/home/runner/work/trivy/trivy/pkg/fanal/analyzer/analyzer.go:587 +0x625
-github.com/aquasecurity/trivy/pkg/fanal/artifact/local.Artifact.Inspect({{0x7ffe429c4112, 0x1}, 0x1309f987b050, {0x7925aaf633e0, 0x1309f96942a0}, {0x67cb520, 0xa3125e0}, {0x1309fab138a0, {0x1309f9cbd600, 0x1f, ...}, ...}, ...}, ...)
-	/home/runner/work/trivy/trivy/pkg/fanal/artifact/local/fs.go:241 +0xa2b
-github.com/aquasecurity/trivy/pkg/scan.Service.ScanArtifact({{_, _}, {_, _}}, {_, _}, {{0x1309f7215980, 0x2, 0x2}, {0x1309f6b85580, ...}, ...})
-	/home/runner/work/trivy/trivy/pkg/scan/service.go:52 +0xf9
-github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scan(_, {_, _}, {{{0x7ffe429c3f29, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...}, ...)
-	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:705 +0x4df
-github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scanArtifact(_, {_, _}, {{{0x7ffe429c3f29, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...}, ...)
-	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:302 +0xb7
-github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scanFS(_, {_, _}, {{{0x7ffe429c3f29, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...})
-	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:247 +0xc6
-github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).ScanFilesystem(_, {_, _}, {{{0x7ffe429c3f29, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...})
-	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:227 +0x205
-github.com/aquasecurity/trivy/pkg/commands/artifact.run({_, _}, {{{0x7ffe429c3f29, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, 0x8bb2c97000, ...}, ...}, ...)
-	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:450 +0x72e
-github.com/aquasecurity/trivy/pkg/commands/artifact.Run({_, _}, {{{0x7ffe429c3f29, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, 0x8bb2c97000, ...}, ...}, ...)
-	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:409 +0x20b
-github.com/aquasecurity/trivy/pkg/commands.NewFilesystemCommand.func2(0x1309f6a7b208, {0x1309f6929888, 0x1, 0x33})
-	/home/runner/work/trivy/trivy/pkg/commands/app.go:389 +0x185
-github.com/spf13/cobra.(*Command).execute(0x1309f6a7b208, {0x1309f6929508, 0x33, 0x33})
-	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1015 +0xb14
-github.com/spf13/cobra.(*Command).ExecuteC(0x1309f6d07b08)
-	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1148 +0x465
-github.com/spf13/cobra.(*Command).Execute(...)
-	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1071
-github.com/spf13/cobra.(*Command).ExecuteContext(...)
-	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1064
-github.com/aquasecurity/trivy/pkg/commands.Run({0x68314f8, 0x1309f6bfb200})
-	/home/runner/work/trivy/trivy/pkg/commands/run.go:23 +0x67
-main.run()
-	/home/runner/work/trivy/trivy/cmd/trivy/main.go:50 +0x17c
-main.main()
-	/home/runner/work/trivy/trivy/cmd/trivy/main.go:19 +0x1f
+[REPOSITORY_TRIVY_ERROR_DB_DOWNLOAD_FAILED] trivy could not download or refresh its vulnerability database from the configured registry.
+Workarounds:
+  - Retry the run; this is often transient.
+  - Set `TRIVY_DB_REPOSITORY` to an alternative mirror (e.g. an internal registry or AWS ECR Public Gallery).
+  - Pre-populate `~/.cache/trivy` in CI.
 ```
 
 </details>

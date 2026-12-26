@@ -22,3 +22,14 @@ allowBuilds:
   secp256k1: true
   ssh2: true
   unrs-resolver: true
+
+# tar 7 has no fixed release. Use the Node 26 compatible tar 8 API and
+# remove these adaptations once both upstream packages support it.
+overrides:
+  '@npmcli/run-script@10.0.4>node-gyp': 13.2.0
+  '@mapbox/node-pre-gyp@2.0.3>tar': 8.2.1
+  'pacote@21.5.3>tar': 8.2.1
+
+patchedDependencies:
+  '@mapbox/node-pre-gyp@2.0.3': patches/node-pre-gyp@2.0.3.patch
+  pacote@21.5.3: patches/pacote@21.5.3.patch
