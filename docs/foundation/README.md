@@ -22,6 +22,12 @@ profiles.
 - `foundation/contracts/empathy.gitignore-plan.json` is a deterministic proposal
   with source and output hashes, not active-root adoption evidence.
 
+## Editor settings
+
+The [EditorConfig baseline and Filament pilot](editorconfig/README.md) record
+effective settings, local override preservation, formatter boundaries and
+the whitespace review required before adoption.
+
 ## Gitignore composition and golden adoption
 
 The [layered gitignore contract](gitignore/README.md) registers the universal
