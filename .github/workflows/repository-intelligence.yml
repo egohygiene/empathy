@@ -65,7 +65,7 @@ jobs:
       - name: Harden Runner
         id: harden
         # step-security/harden-runner v2.22.4; preserve existing audit policy.
-        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab
+        uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c
         with:
           egress-policy: audit
 
@@ -95,7 +95,7 @@ jobs:
       - name: Capture public Work, Health and Releases sources
         id: public_sources
         if: github.event_name == 'workflow_dispatch'
-        uses: egohygiene/relay/actions/repository-intelligence-github-sources@53351962756ae22af126093ea03223a25c005863
+        uses: egohygiene/relay/actions/repository-intelligence-github-sources@51a1ab099d8d0432cd95a74b685c370667a3415b
         with:
           github-token: "${{ github.token }}"
           include-titles: "true"
@@ -115,7 +115,7 @@ jobs:
         id: review_feed
         if: github.event_name == 'workflow_dispatch'
         # Reviewed typed feed source; original report times and human authority remain separate.
-        uses: egohygiene/relay/actions/repository-intelligence-review-feed@53351962756ae22af126093ea03223a25c005863
+        uses: egohygiene/relay/actions/repository-intelligence-review-feed@51a1ab099d8d0432cd95a74b685c370667a3415b
         with:
           source-root: "."
           plan: "${{ inputs.review-plan || '.config/repository-intelligence/review-plan.json' }}"
