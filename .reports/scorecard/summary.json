@@ -1,5 +1,5 @@
 {
-  "commit": "beba96c6b0cd8c934ec2b1a11a6e9b203926f06f",
+  "commit": "4629d7ab7540de261d2020ddf273f06536e89081",
   "execution": {
     "message": "OpenSSF Scorecard produced valid SARIF output.",
     "state": "success"
@@ -18,21 +18,21 @@
     "total": 10
   },
   "freshness": {
-    "expires_at": "2026-12-29T13:17:11Z",
+    "expires_at": "2027-01-05T14:36:15Z",
     "stale_after_days": 8
   },
-  "generated_at": "2026-12-21T13:17:11Z",
+  "generated_at": "2026-12-28T14:36:15Z",
   "links": {
     "detail": "https://scorecard.dev/viewer/?uri=github.com/egohygiene/empathy",
     "security": "https://github.com/egohygiene/empathy/security/code-scanning",
-    "source": "https://github.com/egohygiene/empathy/commit/beba96c6b0cd8c934ec2b1a11a6e9b203926f06f",
-    "workflow": "https://github.com/egohygiene/empathy/actions/runs/50808647824"
+    "source": "https://github.com/egohygiene/empathy/commit/4629d7ab7540de261d2020ddf273f06536e89081",
+    "workflow": "https://github.com/egohygiene/empathy/actions/runs/52316331662"
   },
   "producer": "scorecard",
   "provenance": {
     "event": "schedule",
     "run_attempt": 1,
-    "run_id": "50808647824",
+    "run_id": "52316331662",
     "workflow": "OpenSSF Scorecard"
   },
   "repository": "egohygiene/empathy",
@@ -89,6 +89,13 @@
         "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#vulnerabilities"
       },
       {
+        "id": "CITestsID",
+        "name": "CI-Tests",
+        "risk": "low",
+        "score": 2,
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#ci-tests"
+      },
+      {
         "id": "PinnedDependenciesID",
         "name": "Pinned-Dependencies",
         "risk": "medium",
@@ -103,17 +110,10 @@
         "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
       },
       {
-        "id": "CITestsID",
-        "name": "CI-Tests",
-        "risk": "low",
-        "score": 7,
-        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#ci-tests"
-      },
-      {
         "id": "SASTID",
         "name": "SAST",
         "risk": "medium",
-        "score": 9,
+        "score": 8,
         "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
       }
     ]
