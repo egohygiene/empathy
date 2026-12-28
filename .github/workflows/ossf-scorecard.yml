@@ -41,7 +41,7 @@ jobs:
     steps:
       - name: Harden Runner
         # step-security/harden-runner v2.22.4; observe egress before enforcing.
-        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab
+        uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c
         with:
           egress-policy: audit
 
@@ -95,7 +95,7 @@ jobs:
     steps:
       - name: Harden Runner
         # step-security/harden-runner v2.22.4; observe egress before enforcing.
-        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab
+        uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c
         with:
           egress-policy: audit
 
@@ -165,7 +165,7 @@ jobs:
 
       - name: Normalize repository-intelligence summary
         id: normalize
-        uses: egohygiene/relay/actions/normalize-repository-report@53351962756ae22af126093ea03223a25c005863 # reviewed finalized-report parser
+        uses: egohygiene/relay/actions/normalize-repository-report@51a1ab099d8d0432cd95a74b685c370667a3415b # reviewed finalized-report parser
         with:
           producer: scorecard
           input: .cache/scorecard/results.sarif

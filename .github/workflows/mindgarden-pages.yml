@@ -75,7 +75,7 @@ jobs:
       - name: Harden Runner
         id: harden
         # step-security/harden-runner v2.22.4; preserve existing audit policy.
-        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab
+        uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c
         with:
           egress-policy: audit
 
@@ -229,7 +229,7 @@ jobs:
       - name: Capture consumer routes before composition
         id: baseline
         if: matrix.mode == 'current'
-        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@53351962756ae22af126093ea03223a25c005863
+        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@51a1ab099d8d0432cd95a74b685c370667a3415b
         with:
           operation: capture-baseline
           site-directory: .cache/mindgarden/site
@@ -247,7 +247,7 @@ jobs:
       - name: Capture public Work, Health and Releases sources
         id: public_sources
         if: matrix.mode == 'current' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
-        uses: egohygiene/relay/actions/repository-intelligence-github-sources@53351962756ae22af126093ea03223a25c005863
+        uses: egohygiene/relay/actions/repository-intelligence-github-sources@51a1ab099d8d0432cd95a74b685c370667a3415b
         with:
           github-token: "${{ github.token }}"
           include-titles: "true"
@@ -274,7 +274,7 @@ jobs:
         id: review_feed
         if: matrix.mode == 'current' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
         # Reviewed typed feed source; original report times and human authority remain separate.
-        uses: egohygiene/relay/actions/repository-intelligence-review-feed@53351962756ae22af126093ea03223a25c005863
+        uses: egohygiene/relay/actions/repository-intelligence-review-feed@51a1ab099d8d0432cd95a74b685c370667a3415b
         with:
           source-root: "."
           plan: "${{ inputs.review-plan || '.config/repository-intelligence/review-plan.json' }}"
@@ -368,7 +368,7 @@ jobs:
           ${{ matrix.mode == 'current' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') &&
           steps.source_capture_upload.outcome == 'success' &&
           steps.source_capture_upload.outputs.artifact-id != '' }}
-        uses: egohygiene/relay/actions/repository-intelligence-compare-artifact@53351962756ae22af126093ea03223a25c005863
+        uses: egohygiene/relay/actions/repository-intelligence-compare-artifact@51a1ab099d8d0432cd95a74b685c370667a3415b
         with:
           source-directory: "${{ github.workspace }}/.cache/mindgarden/repository-intelligence/sources"
           as-of: "${{ steps.public_sources.outputs.as-of }}"
@@ -392,7 +392,7 @@ jobs:
       - name: Verify current provenance and Quartz non-clobber boundary
         id: composition
         if: matrix.mode == 'current'
-        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@53351962756ae22af126093ea03223a25c005863
+        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@51a1ab099d8d0432cd95a74b685c370667a3415b
         with:
           operation: verify-composition
           site-directory: .cache/mindgarden/site
@@ -655,7 +655,7 @@ jobs:
       - name: Record current deployment receipt
         id: receipt
         if: needs.build.outputs.deployment-mode == 'current'
-        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@53351962756ae22af126093ea03223a25c005863
+        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@51a1ab099d8d0432cd95a74b685c370667a3415b
         with:
           operation: record-receipt
           site-directory: .cache/mindgarden/site
