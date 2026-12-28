@@ -134,7 +134,7 @@
     "@secretlint/secretlint-rule-database-connection-string": "^13.1.0",
     "@secretlint/secretlint-rule-gcp": "^13.1.0",
     "@secretlint/secretlint-rule-github": "^13.1.0",
-    "@secretlint/secretlint-rule-no-dotenv": "^13.0.4",
+    "@secretlint/secretlint-rule-no-dotenv": "^15.1.0",
     "@secretlint/secretlint-rule-no-homedir": "^13.0.4",
     "@secretlint/secretlint-rule-npm": "^13.1.0",
     "@secretlint/secretlint-rule-openai": "^13.1.0",

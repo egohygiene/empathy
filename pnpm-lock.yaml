@@ -213,8 +213,8 @@ importers:
         specifier: ^13.1.0
         version: 13.1.0
       '@secretlint/secretlint-rule-no-dotenv':
-        specifier: ^13.0.4
-        version: 13.0.4
+        specifier: ^15.1.0
+        version: 15.1.0
       '@secretlint/secretlint-rule-no-homedir':
         specifier: ^13.0.4
         version: 13.0.4
@@ -5856,9 +5856,9 @@ packages:
     engines: {node: '>=22.0.0'}
     deprecated: Built into secretlint v14 and later. Remove this package; the rule id still works. https://github.com/secretlint/secretlint/blob/HEAD/docs/rules/github.md
 
-  '@secretlint/secretlint-rule-no-dotenv@13.0.4':
-    resolution: {integrity: sha512-jca+uo4EB9ZO3WA8y0QeQhS+MlfBFhYaVMQsOb0OPruhI3tyr/x6uIQwQg65nDKiBE2Hk1HI+HXV405M6lS5Gw==}
-    engines: {node: '>=22.0.0'}
+  '@secretlint/secretlint-rule-no-dotenv@15.1.0':
+    resolution: {integrity: sha512-WCvbEnux6fv8SX6B/lnmLpPmZGlxk49+FiGGdZqn9lg5da7wZMpAfuRuWcAKiPDvb+IAMW0ckWbEuFOJLgRFRg==}
+    engines: {node: '>=22.18.0'}
 
   '@secretlint/secretlint-rule-no-homedir@13.0.4':
     resolution: {integrity: sha512-ybMw+qo0vRibMg8/OyDP4aM+pKXZAuEre7hV5jx60Z7z+NR5JbhgW4b4x31X6AA8G2FTnaWeJTvZhv9JL9MkHQ==}
@@ -5908,6 +5908,10 @@ packages:
   '@secretlint/types@13.1.0':
     resolution: {integrity: sha512-ZslrDXhpdfqp9Kp+9XZO5M/ehiwuIRCbjGZumfmE8crCvKqszirQKBxM4HPPsoWFUlf3H/eCNxx8vE93KY5I4g==}
     engines: {node: '>=22.0.0'}
+
+  '@secretlint/types@15.1.0':
+    resolution: {integrity: sha512-5BK7yGI/2Vaz5M8FYqSCVvBwIAXitPFy4WOgkFS9uQMsdk2iZdqYJ51+3DWx8e+R05Q46wqQ0yVS3q5WzliGsg==}
+    engines: {node: '>=22.18.0'}
 
   '@semantic-release/changelog@7.0.0':
     resolution: {integrity: sha512-TNPyag5db24o7jWjre7UwKB4EcL8oJxbRhnDQ7hmZRAYqzreAc6PgdxQuU3pppp5xQinYtiumL0iG8SSKvnlzg==}
@@ -24627,9 +24631,9 @@ snapshots:
       '@secretlint/types': 13.1.0
       '@textlint/regexp-string-matcher': 2.0.4
 
-  '@secretlint/secretlint-rule-no-dotenv@13.0.4':
+  '@secretlint/secretlint-rule-no-dotenv@15.1.0':
     dependencies:
-      '@secretlint/types': 13.0.4
+      '@secretlint/types': 15.1.0
 
   '@secretlint/secretlint-rule-no-homedir@13.0.4':
     dependencies:
@@ -24687,6 +24691,8 @@ snapshots:
   '@secretlint/types@13.0.4': {}
 
   '@secretlint/types@13.1.0': {}
+
+  '@secretlint/types@15.1.0': {}
 
   '@semantic-release/changelog@7.0.0(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))':
     dependencies:
