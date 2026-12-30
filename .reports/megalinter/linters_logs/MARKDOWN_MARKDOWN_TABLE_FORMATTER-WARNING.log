@@ -1,10 +1,10 @@
 Results of markdown-table-formatter linter (version 1.7.0)
-See documentation on https://megalinter.io/10.0.0/descriptors/markdown_markdown_table_formatter/
+See documentation on https://megalinter.io/10.2.0/descriptors/markdown_markdown_table_formatter/
 -----------------------------------------------
 
 ❌ [ERROR] for workspace /github/workspace
 Linter raw log:
-69 files contain markdown tables to format:
+71 files contain markdown tables to format:
 - .audits/2026-08-15-staging-deduplication.md
 - .audits/2026-08-15-staging-home-audit.md
 - .audits/2026-08-16-misc-promotion.md
@@ -36,6 +36,7 @@ Linter raw log:
 - docs/current-state-backlog.md
 - docs/decisions/ADR-0001-foundation-ownership.md
 - docs/foundation/INVENTORY.md
+- docs/foundation/editorconfig/README.md
 - docs/foundation/gitignore/ITERATION-01.md
 - docs/foundation/gitignore/MIGRATION-03.md
 - docs/foundation/gitignore/NESTED-ADOPTION-05.md
@@ -43,6 +44,7 @@ Linter raw log:
 - docs/foundation/gitignore/RULE_AUDIT.md
 - docs/foundation/gitignore/SHARED-INTEGRATION-04.md
 - docs/foundation/mailmap/README.md
+- docs/foundation/ofs/README.md
 - docs/integrations/REPOSITORY_INTELLIGENCE.md
 - docs/integrations/REPOSITORY_INTELLIGENCE_ARTIFACT_REPORTS.md
 - docs/integrations/REPOSITORY_INTELLIGENCE_REPORT_SOURCES.md

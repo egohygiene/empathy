@@ -1,59 +1,59 @@
-## ❌[MegaLinter](https://megalinter.io/10.0.0) analysis: Error
+## ❌[MegaLinter](https://megalinter.io/10.2.0) analysis: Error
 
 
 
 |  Descriptor   |                                                Linter                                                |Files|Fixed|Errors|Max errors|Warnings|Elapsed time|
 |---------------|------------------------------------------------------------------------------------------------------|----:|----:|-----:|---------:|-------:|-----------:|
-|✅ ACTION      |[actionlint](https://megalinter.io/10.0.0/descriptors/action_actionlint)                              |   19|     |     0|          |       0|       0.46s|
-|✅ ANSIBLE     |[ansible-lint](https://megalinter.io/10.0.0/descriptors/ansible_ansible_lint)                         |  yes|     |    no|          |      no|       6.61s|
-|✅ BASH        |[bash-exec](https://megalinter.io/10.0.0/descriptors/bash_bash_exec)                                  |   12|     |     0|          |       0|       0.05s|
-|✅ BASH        |[shellcheck](https://megalinter.io/10.0.0/descriptors/bash_shellcheck)                                |   12|     |     0|          |       0|       1.81s|
-|✅ BASH        |[shfmt](https://megalinter.io/10.0.0/descriptors/bash_shfmt)                                          |   12|     |     0|          |       0|       0.03s|
-|⚠️ COPYPASTE   |[jscpd](https://megalinter.io/10.0.0/descriptors/copypaste_jscpd)                                     |  yes|     |  2984|          |      no|      21.94s|
-|❌ CSS         |[stylelint](https://megalinter.io/10.0.0/descriptors/css_stylelint)                                   |   25|     |   335|          |       0|        1.9s|
-|❌ DOCKERFILE  |[hadolint](https://megalinter.io/10.0.0/descriptors/dockerfile_hadolint)                              |    2|     |     1|          |       0|       0.22s|
-|❌ EDITORCONFIG|[editorconfig-checker](https://megalinter.io/10.0.0/descriptors/editorconfig_editorconfig_checker)    | 2279|     |     1|          |       0|       1.81s|
-|❌ HTML        |[htmlhint](https://megalinter.io/10.0.0/descriptors/html_htmlhint)                                    |   17|     |   357|          |       0|       0.92s|
-|❌ JAVASCRIPT  |[eslint](https://megalinter.io/10.0.0/descriptors/javascript_eslint)                                  |    3|     |     1|          |       0|       1.56s|
-|❌ JAVASCRIPT  |[prettier](https://megalinter.io/10.0.0/descriptors/javascript_prettier)                              |    3|     |     1|          |       0|       0.25s|
-|❌ JSON        |[jsonlint](https://megalinter.io/10.0.0/descriptors/json_jsonlint)                                    |  226|     |     1|          |       0|       0.25s|
-|❌ JSON        |[npm-package-json-lint](https://megalinter.io/10.0.0/descriptors/json_npm_package_json_lint)          |  yes|     |     1|          |      no|       0.62s|
-|❌ JSON        |[prettier](https://megalinter.io/10.0.0/descriptors/json_prettier)                                    |  226|     |     1|          |       0|       3.02s|
-|❌ JSON        |[v8r](https://megalinter.io/10.0.0/descriptors/json_v8r)                                              |  226|     |     1|          |       0|     105.19s|
-|❌ LATEX       |[chktex](https://megalinter.io/10.0.0/descriptors/latex_chktex)                                       |  298|     | 67774|          |       0|     132.59s|
-|❌ MARKDOWN    |[markdownlint](https://megalinter.io/10.0.0/descriptors/markdown_markdownlint)                        |  338|     |   407|          |       0|       3.31s|
-|⚠️ MARKDOWN    |[markdown-table-formatter](https://megalinter.io/10.0.0/descriptors/markdown_markdown_table_formatter)|  338|     |     1|          |       0|       0.85s|
-|✅ PERL        |[perlcritic](https://megalinter.io/10.0.0/descriptors/perl_perlcritic)                                |    4|     |     0|          |       0|       1.42s|
-|✅ POWERSHELL  |[powershell](https://megalinter.io/10.0.0/descriptors/powershell_powershell)                          |    1|     |     0|          |       0|       1.63s|
-|✅ POWERSHELL  |[powershell_formatter](https://megalinter.io/10.0.0/descriptors/powershell_powershell_formatter)      |    1|     |     0|          |       0|       0.68s|
-|❌ PYTHON      |[bandit](https://megalinter.io/10.0.0/descriptors/python_bandit)                                      |   82|     |     3|          |       0|       3.51s|
-|✅ PYTHON      |[mypy](https://megalinter.io/10.0.0/descriptors/python_mypy)                                          |  yes|     |    no|          |      no|      16.03s|
-|⚠️ PYTHON      |[pylint](https://megalinter.io/10.0.0/descriptors/python_pylint)                                      |   82|     |   289|          |       0|      18.74s|
-|⚠️ PYTHON      |[pyright](https://megalinter.io/10.0.0/descriptors/python_pyright)                                    |  yes|     |  8999|          |      no|      36.08s|
-|❌ PYTHON      |[ruff](https://megalinter.io/10.0.0/descriptors/python_ruff)                                          |   82|     |   716|          |       0|       5.01s|
-|❌ PYTHON      |[ruff-format](https://megalinter.io/10.0.0/descriptors/python_ruff_format)                            |   82|     |     1|          |       0|       0.11s|
-|✅ REPOSITORY  |[betterleaks](https://megalinter.io/10.0.0/descriptors/repository_betterleaks)                        |  yes|     |    no|          |      no|       2.47s|
-|⚠️ REPOSITORY  |[checkov](https://megalinter.io/10.0.0/descriptors/repository_checkov)                                |  yes|     |    58|          |      no|      54.89s|
-|✅ REPOSITORY  |[dustilock](https://megalinter.io/10.0.0/descriptors/repository_dustilock)                            |  yes|     |    no|          |      no|       10.1s|
-|⚠️ REPOSITORY  |[grype](https://megalinter.io/10.0.0/descriptors/repository_grype)                                    |  yes|     |   717|          |      no|     165.02s|
-|✅ REPOSITORY  |[ls-lint](https://megalinter.io/10.0.0/descriptors/repository_ls_lint)                                |  yes|     |    no|          |      no|       1.47s|
-|❌ REPOSITORY  |[secretlint](https://megalinter.io/10.0.0/descriptors/repository_secretlint)                          |  yes|     |     1|          |      no|     300.14s|
-|✅ REPOSITORY  |[syft](https://megalinter.io/10.0.0/descriptors/repository_syft)                                      |  yes|     |    no|          |      no|       7.13s|
-|⚠️ REPOSITORY  |[trivy](https://megalinter.io/10.0.0/descriptors/repository_trivy)                                    |  yes|     |     1|          |      no|      10.23s|
-|✅ REPOSITORY  |[trivy-sbom](https://megalinter.io/10.0.0/descriptors/repository_trivy_sbom)                          |  yes|     |    no|          |      no|      78.66s|
-|❌ REPOSITORY  |[trufflehog](https://megalinter.io/10.0.0/descriptors/repository_trufflehog)                          |  yes|     |     1|          |      no|      11.86s|
-|✅ RUBY        |[rubocop](https://megalinter.io/10.0.0/descriptors/ruby_rubocop)                                      |    1|     |     0|          |       0|       2.67s|
-|❌ RUST        |[clippy](https://megalinter.io/10.0.0/descriptors/rust_clippy)                                        |  yes|     |     1|          |      no|       0.22s|
-|❌ SPELL       |[lychee](https://megalinter.io/10.0.0/descriptors/spell_lychee)                                       |  805|     |   190|          |       0|     123.75s|
-|⚠️ SPELL       |[proselint](https://megalinter.io/10.0.0/descriptors/spell_proselint)                                 |  362|     |  1124|          |       0|       8.73s|
-|⚠️ SPELL       |[vale](https://megalinter.io/10.0.0/descriptors/spell_vale)                                           |  362|     |     1|          |       0|       1.11s|
-|❌ TSX         |[eslint](https://megalinter.io/10.0.0/descriptors/tsx_eslint)                                         |   88|     |     1|          |       0|       1.41s|
-|❌ TYPESCRIPT  |[eslint](https://megalinter.io/10.0.0/descriptors/typescript_eslint)                                  |  146|     |     1|          |       0|       1.36s|
-|❌ TYPESCRIPT  |[prettier](https://megalinter.io/10.0.0/descriptors/typescript_prettier)                              |  146|     |     1|          |       0|       4.09s|
-|✅ XML         |[xmllint](https://megalinter.io/10.0.0/descriptors/xml_xmllint)                                       |    5|     |     0|          |       0|       0.25s|
-|❌ YAML        |[prettier](https://megalinter.io/10.0.0/descriptors/yaml_prettier)                                    |  195|     |     1|          |      17|        4.1s|
-|✅ YAML        |[v8r](https://megalinter.io/10.0.0/descriptors/yaml_v8r)                                              |  195|     |     0|          |       0|      42.09s|
-|❌ YAML        |[yamllint](https://megalinter.io/10.0.0/descriptors/yaml_yamllint)                                    |  195|     |   215|          |       0|      13.37s|
+|✅ ACTION      |[actionlint](https://megalinter.io/10.2.0/descriptors/action_actionlint)                              |   19|     |     0|          |       0|       0.37s|
+|✅ ANSIBLE     |[ansible-lint](https://megalinter.io/10.2.0/descriptors/ansible_ansible_lint)                         |  yes|     |    no|          |      no|       6.16s|
+|❌ BASH        |[bash-exec](https://megalinter.io/10.2.0/descriptors/bash_bash_exec)                                  |   13|     |     1|          |       0|       0.07s|
+|✅ BASH        |[shellcheck](https://megalinter.io/10.2.0/descriptors/bash_shellcheck)                                |   13|     |     0|          |       0|        1.8s|
+|❌ BASH        |[shfmt](https://megalinter.io/10.2.0/descriptors/bash_shfmt)                                          |   13|     |     1|          |       0|       0.02s|
+|⚠️ COPYPASTE   |[jscpd](https://megalinter.io/10.2.0/descriptors/copypaste_jscpd)                                     |  yes|     |  2765|          |      no|      14.91s|
+|❌ CSS         |[stylelint](https://megalinter.io/10.2.0/descriptors/css_stylelint)                                   |   25|     |   335|          |       0|        1.5s|
+|❌ DOCKERFILE  |[hadolint](https://megalinter.io/10.2.0/descriptors/dockerfile_hadolint)                              |    2|     |     1|          |       0|       0.12s|
+|❌ EDITORCONFIG|[editorconfig-checker](https://megalinter.io/10.2.0/descriptors/editorconfig_editorconfig_checker)    | 2287|     |     1|          |       0|       1.63s|
+|❌ HTML        |[htmlhint](https://megalinter.io/10.2.0/descriptors/html_htmlhint)                                    |   17|     |   357|          |       0|       0.72s|
+|❌ JAVASCRIPT  |[eslint](https://megalinter.io/10.2.0/descriptors/javascript_eslint)                                  |    3|     |     1|          |       0|       0.79s|
+|❌ JAVASCRIPT  |[prettier](https://megalinter.io/10.2.0/descriptors/javascript_prettier)                              |    3|     |     1|          |       0|       0.27s|
+|❌ JSON        |[jsonlint](https://megalinter.io/10.2.0/descriptors/json_jsonlint)                                    |  226|     |     1|          |       0|       0.21s|
+|❌ JSON        |[npm-package-json-lint](https://megalinter.io/10.2.0/descriptors/json_npm_package_json_lint)          |  yes|     |     1|          |      no|       0.37s|
+|❌ JSON        |[prettier](https://megalinter.io/10.2.0/descriptors/json_prettier)                                    |  226|     |     1|          |       0|       2.73s|
+|❌ JSON        |[v8r](https://megalinter.io/10.2.0/descriptors/json_v8r)                                              |  226|     |     1|          |       0|       78.9s|
+|❌ LATEX       |[chktex](https://megalinter.io/10.2.0/descriptors/latex_chktex)                                       |  298|     | 67774|          |       0|     136.81s|
+|❌ MARKDOWN    |[markdownlint](https://megalinter.io/10.2.0/descriptors/markdown_markdownlint)                        |  340|     |   407|          |       0|       2.21s|
+|⚠️ MARKDOWN    |[markdown-table-formatter](https://megalinter.io/10.2.0/descriptors/markdown_markdown_table_formatter)|  340|     |     1|          |       0|       0.35s|
+|✅ PERL        |[perlcritic](https://megalinter.io/10.2.0/descriptors/perl_perlcritic)                                |    4|     |     0|          |       0|       0.68s|
+|✅ POWERSHELL  |[powershell](https://megalinter.io/10.2.0/descriptors/powershell_powershell)                          |    1|     |     0|          |       0|        0.6s|
+|✅ POWERSHELL  |[powershell_formatter](https://megalinter.io/10.2.0/descriptors/powershell_powershell_formatter)      |    1|     |     0|          |       0|       0.46s|
+|❌ PYTHON      |[bandit](https://megalinter.io/10.2.0/descriptors/python_bandit)                                      |   82|     |     3|          |       0|       3.11s|
+|❌ PYTHON      |[mypy](https://megalinter.io/10.2.0/descriptors/python_mypy)                                          |  yes|     |     1|          |      no|       9.93s|
+|⚠️ PYTHON      |[pylint](https://megalinter.io/10.2.0/descriptors/python_pylint)                                      |   82|     |   289|          |       0|      13.71s|
+|✅ PYTHON      |[pyright](https://megalinter.io/10.2.0/descriptors/python_pyright)                                    |  yes|     |    no|          |      no|       0.79s|
+|❌ PYTHON      |[ruff](https://megalinter.io/10.2.0/descriptors/python_ruff)                                          |   82|     |   716|          |       0|        3.6s|
+|❌ PYTHON      |[ruff-format](https://megalinter.io/10.2.0/descriptors/python_ruff_format)                            |   82|     |     1|          |       0|       0.06s|
+|✅ REPOSITORY  |[betterleaks](https://megalinter.io/10.2.0/descriptors/repository_betterleaks)                        |  yes|     |    no|          |      no|       1.42s|
+|⚠️ REPOSITORY  |[checkov](https://megalinter.io/10.2.0/descriptors/repository_checkov)                                |  yes|     |    58|          |      no|      37.66s|
+|✅ REPOSITORY  |[dustilock](https://megalinter.io/10.2.0/descriptors/repository_dustilock)                            |  yes|     |    no|          |      no|       7.05s|
+|⚠️ REPOSITORY  |[grype](https://megalinter.io/10.2.0/descriptors/repository_grype)                                    |  yes|     |   713|          |      no|     149.72s|
+|✅ REPOSITORY  |[ls-lint](https://megalinter.io/10.2.0/descriptors/repository_ls_lint)                                |  yes|     |    no|          |      no|       0.85s|
+|❌ REPOSITORY  |[secretlint](https://megalinter.io/10.2.0/descriptors/repository_secretlint)                          |  yes|     |     1|          |      no|      10.69s|
+|✅ REPOSITORY  |[syft](https://megalinter.io/10.2.0/descriptors/repository_syft)                                      |  yes|     |    no|          |      no|       4.95s|
+|⚠️ REPOSITORY  |[trivy](https://megalinter.io/10.2.0/descriptors/repository_trivy)                                    |  yes|     |     1|          |      no|      15.41s|
+|✅ REPOSITORY  |[trivy-sbom](https://megalinter.io/10.2.0/descriptors/repository_trivy_sbom)                          |  yes|     |    no|          |      no|      78.36s|
+|✅ REPOSITORY  |[trufflehog](https://megalinter.io/10.2.0/descriptors/repository_trufflehog)                          |  yes|     |    no|          |      no|       7.24s|
+|✅ RUBY        |[rubocop](https://megalinter.io/10.2.0/descriptors/ruby_rubocop)                                      |    1|     |     0|          |       0|       1.44s|
+|❌ RUST        |[clippy](https://megalinter.io/10.2.0/descriptors/rust_clippy)                                        |  yes|     |     1|          |      no|       0.17s|
+|❌ SPELL       |[lychee](https://megalinter.io/10.2.0/descriptors/spell_lychee)                                       |  810|     |   193|          |       0|     103.27s|
+|⚠️ SPELL       |[proselint](https://megalinter.io/10.2.0/descriptors/spell_proselint)                                 |  364|     |  1126|          |       0|       7.11s|
+|⚠️ SPELL       |[vale](https://megalinter.io/10.2.0/descriptors/spell_vale)                                           |  364|     |     1|          |       0|       0.92s|
+|❌ TSX         |[eslint](https://megalinter.io/10.2.0/descriptors/tsx_eslint)                                         |   88|     |     1|          |       0|       0.37s|
+|❌ TYPESCRIPT  |[eslint](https://megalinter.io/10.2.0/descriptors/typescript_eslint)                                  |  146|     |     1|          |       0|       0.31s|
+|❌ TYPESCRIPT  |[prettier](https://megalinter.io/10.2.0/descriptors/typescript_prettier)                              |  146|     |     1|          |       0|       2.02s|
+|✅ XML         |[xmllint](https://megalinter.io/10.2.0/descriptors/xml_xmllint)                                       |    5|     |     0|          |       0|       0.23s|
+|❌ YAML        |[prettier](https://megalinter.io/10.2.0/descriptors/yaml_prettier)                                    |  198|     |     1|          |      17|       2.01s|
+|❌ YAML        |[v8r](https://megalinter.io/10.2.0/descriptors/yaml_v8r)                                              |  198|     |     1|          |       0|      46.94s|
+|❌ YAML        |[yamllint](https://megalinter.io/10.2.0/descriptors/yaml_yamllint)                                    |  198|     |   218|          |       0|       13.5s|
 
 ## Detailed Issues
 
@@ -116,7 +116,7 @@
 [manager]	WARNING	Test in comment: argv is not a test name or id, ignoring
 [manager]	WARNING	Test in comment: no is not a test name or id, ignoring
 [manager]	WARNING	Test in comment: shell is not a test name or id, ignoring
-Run started:2026-12-23 12:43:19.591894+00:00
+Run started:2026-12-30 13:09:08.063473+00:00
 
 Test results:
 >> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
@@ -188,13 +188,37 @@ Files skipped (2):
 </details>
 
 <details>
+<summary>❌ BASH / bash-exec - 1 error</summary>
+
+```
+Results of bash-exec linter (version 5.3.9)
+See documentation on https://megalinter.io/10.2.0/descriptors/bash_bash_exec/
+-----------------------------------------------
+
+✅ [SUCCESS] .devcontainer/scripts/initialize.sh
+✅ [SUCCESS] .devcontainer/scripts/on-create.sh
+✅ [SUCCESS] .devcontainer/scripts/post-attach.sh
+✅ [SUCCESS] .devcontainer/scripts/post-create.sh
+✅ [SUCCESS] .devcontainer/scripts/post-start.sh
+✅ [SUCCESS] .devcontainer/scripts/update-content.sh
+✅ [SUCCESS] beacon/.staging/latex/Books/kaobook/compileall.sh
+✅ [SUCCESS] beacon/.staging/latex/Theses/kaobook/compileall.sh
+❌ [ERROR] docs/foundation/editorconfig/pilot.sh
+    Error: File:[docs/foundation/editorconfig/pilot.sh] is not executable
+
+✅ [SUCCESS] egolint/scripts/latexindent.sh
+✅ [SUCCESS] egolint/scripts/megalinter.sh
+✅ [SUCCESS] egolint/scripts/pnpm.sh
+✅ [SUCCESS] egolint/scripts/precommit.sh
+```
+
+</details>
+
+<details>
 <summary>❌ LATEX / chktex - 67774 errors</summary>
 
 ```
-formatted with the author(s) listed with the date of the publication. Multiple references are separated by semicolons (e.g. \parencite{Reference2, Reference1}) and references with more than three authors only show the first author with \emph{et al.} indicating there are more authors (e.g. \parencite{Reference3}). This is done automatically for you. To see how you use references, have a look at the \file{Chapter1.tex} source file. Many reference managers allow you to simply drag the reference into the document as you type.  
-                                                                                                                                                                                                                                                                                                                                                             ^
-    Warning 12 in beacon/.staging/latex/Theses/masters-doctoral-thesis/Chapters/Chapter1.tex line 194: Interword spacing (`\ ') should perhaps be used.
-    The \code{biblatex} package is used to format the bibliography and inserts references such as this one \parencite{Reference1}. The options used in the \file{main.tex} file mean that the in-text citations of references are formatted with the author(s) listed with the date of the publication. Multiple references are separated by semicolons (e.g. \parencite{Reference2, Reference1}) and references with more than three authors only show the first author with \emph{et al.} indicating there are more authors (e.g. \parencite{Reference3}). This is done automatically for you. To see how you use references, have a look at the \file{Chapter1.tex} source file. Many reference managers allow you to simply drag the reference into the document as you type.  
+parencite{Reference2, Reference1}) and references with more than three authors only show the first author with \emph{et al.} indicating there are more authors (e.g. \parencite{Reference3}). This is done automatically for you. To see how you use references, have a look at the \file{Chapter1.tex} source file. Many reference managers allow you to simply drag the reference into the document as you type.  
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ^
     Warning 11 in beacon/.staging/latex/Theses/masters-doctoral-thesis/Chapters/Chapter1.tex line 196: You should use \ldots to achieve an ellipsis.
     Scientific references should come \emph{before} the punctuation mark if there is one (such as a comma or period). The same goes for footnotes\footnote{Such as this footnote, here down at the bottom of the page.}. You can change this but the most important thing is to keep the convention consistent throughout the thesis. Footnotes themselves should be full, descriptive sentences (beginning with a capital letter and ending with a full stop). The APA6 states: \enquote{Footnote numbers should be superscripted, [...], following any punctuation mark except a dash.} The Chicago manual of style states: \enquote{A note number should be placed at the end of a sentence or clause. The number follows any punctuation mark except the dash, which it precedes. It follows a closing parenthesis.}  
@@ -314,7 +338,7 @@ formatted with the author(s) listed with the date of the publication. Multiple r
 
 
 
-(Truncated to last 24242 characters out of 22932245)
+(Truncated to last 22857 characters out of 22932245)
 ```
 
 </details>
@@ -336,764 +360,726 @@ For more information, try '--help'.
 <summary>❌ EDITORCONFIG / editorconfig-checker - 1 error</summary>
 
 ```
-t-proposal/NIHGrant.tex:
-	Wrong line endings or no final newline
-	64: Trailing whitespace
-	118: Trailing whitespace
-	248: Trailing whitespace
-beacon/.staging/latex/Miscellaneous/nih-grant-proposal/nihunsrt.bst:
-	12: Trailing whitespace
-	594: Trailing whitespace
-beacon/.staging/latex/Miscellaneous/poems/poems.tex:
-	Wrong line endings or no final newline
-	Not all lines have the correct end of line character
-	20: Trailing whitespace
-	282: Trailing whitespace
-	289: Trailing whitespace
-beacon/.staging/latex/Miscellaneous/press-release/fancyhdr.sty:
-	3: Trailing whitespace
-	30: Trailing whitespace
-	51: Trailing whitespace
-	105: Trailing whitespace
-	228: Trailing whitespace
-	341: Trailing whitespace
-	400: Trailing whitespace
-	474: Trailing whitespace
-beacon/.staging/latex/Miscellaneous/press-release/press_release.tex:
-	Wrong line endings or no final newline
-	Not all lines have the correct end of line character
-beacon/.staging/latex/Miscellaneous/press-release/prsrls.tex:
-	Wrong line endings or no final newline
-beacon/.staging/latex/Miscellaneous/professional-table/table.tex:
-	Wrong line endings or no final newline
-	10: Trailing whitespace
-	16: Trailing whitespace
-beacon/.staging/latex/Miscellaneous/ryo-menu/CSRyoMenu.cls:
-	103: Trailing whitespace
-	119: Trailing whitespace
-	121: Trailing whitespace
-	123: Trailing whitespace
-	125: Trailing whitespace
-	127: Trailing whitespace
-	129: Trailing whitespace
+space
+	129: trailing whitespace
 beacon/.staging/latex/Miscellaneous/ryo-menu/Fonts/SIL Open Font License.txt:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 beacon/.staging/latex/Newsletters/professional-newsletter/newsletter_2.tex:
-	Wrong line endings or no final newline
-	9: Trailing whitespace
-	60: Trailing whitespace
-	92: Trailing whitespace
-	108: Trailing whitespace
-	129: Trailing whitespace
-	136: Trailing whitespace
-	153: Trailing whitespace
-	157: Trailing whitespace
-	163: Trailing whitespace
-	165: Trailing whitespace
-	183: Trailing whitespace
-	187-188: Trailing whitespace
-	255: Trailing whitespace
-	264: Trailing whitespace
+	wrong line endings or no final newline
+	9: trailing whitespace
+	60: trailing whitespace
+	92: trailing whitespace
+	108: trailing whitespace
+	129: trailing whitespace
+	136: trailing whitespace
+	153: trailing whitespace
+	157: trailing whitespace
+	163: trailing whitespace
+	165: trailing whitespace
+	183: trailing whitespace
+	187-188: trailing whitespace
+	255: trailing whitespace
+	264: trailing whitespace
 beacon/.staging/latex/Newsletters/professional-newsletter/structure.tex:
-	Wrong line endings or no final newline
-	8: Trailing whitespace
+	wrong line endings or no final newline
+	8: trailing whitespace
 beacon/.staging/latex/Newsletters/short-three-column-newsletter/newsletter_1.tex:
-	Wrong line endings or no final newline
-	7: Trailing whitespace
-	10: Trailing whitespace
-	83: Trailing whitespace
-	97: Trailing whitespace
-	126: Trailing whitespace
-	152: Trailing whitespace
-	239: Trailing whitespace
+	wrong line endings or no final newline
+	7: trailing whitespace
+	10: trailing whitespace
+	83: trailing whitespace
+	97: trailing whitespace
+	126: trailing whitespace
+	152: trailing whitespace
+	239: trailing whitespace
 beacon/.staging/latex/Presentations/beamer-presentation/template.tex:
-	Wrong line endings or no final newline
-	175: Trailing whitespace
-	192: Trailing whitespace
-	194: Trailing whitespace
-	196: Trailing whitespace
-	202: Trailing whitespace
-	204: Trailing whitespace
-	213: Trailing whitespace
-	223: Trailing whitespace
-	225: Trailing whitespace
-	228: Trailing whitespace
-	238: Trailing whitespace
-	242: Trailing whitespace
-	246: Trailing whitespace
-	250: Trailing whitespace
-	263: Trailing whitespace
-	288: Trailing whitespace
-	309: Trailing whitespace
-	322: Trailing whitespace
-	326: Trailing whitespace
-	328: Trailing whitespace
-	336: Trailing whitespace
-	338: Trailing whitespace
-	346: Trailing whitespace
-	350: Trailing whitespace
-	354: Trailing whitespace
-	374: Trailing whitespace
-	398: Trailing whitespace
-	400: Trailing whitespace
-	402: Trailing whitespace
-	410: Trailing whitespace
-	413: Trailing whitespace
-	418: Trailing whitespace
-	432: Trailing whitespace
-	446: Trailing whitespace
-	464: Trailing whitespace
-	466: Trailing whitespace
-	473: Trailing whitespace
+	wrong line endings or no final newline
+	175: trailing whitespace
+	192: trailing whitespace
+	194: trailing whitespace
+	196: trailing whitespace
+	202: trailing whitespace
+	204: trailing whitespace
+	213: trailing whitespace
+	223: trailing whitespace
+	225: trailing whitespace
+	228: trailing whitespace
+	238: trailing whitespace
+	242: trailing whitespace
+	246: trailing whitespace
+	250: trailing whitespace
+	263: trailing whitespace
+	288: trailing whitespace
+	309: trailing whitespace
+	322: trailing whitespace
+	326: trailing whitespace
+	328: trailing whitespace
+	336: trailing whitespace
+	338: trailing whitespace
+	346: trailing whitespace
+	350: trailing whitespace
+	354: trailing whitespace
+	374: trailing whitespace
+	398: trailing whitespace
+	400: trailing whitespace
+	402: trailing whitespace
+	410: trailing whitespace
+	413: trailing whitespace
+	418: trailing whitespace
+	432: trailing whitespace
+	446: trailing whitespace
+	464: trailing whitespace
+	466: trailing whitespace
+	473: trailing whitespace
 beacon/.staging/latex/Presentations/fancyslides-presentation/fancyslides.cls:
-	Wrong line endings or no final newline
-	122: Trailing whitespace
-	124: Trailing whitespace
-	162: Trailing whitespace
+	wrong line endings or no final newline
+	122: trailing whitespace
+	124: trailing whitespace
+	162: trailing whitespace
 beacon/.staging/latex/Presentations/fancyslides-presentation/presentation_3.tex:
-	Wrong line endings or no final newline
-	29: Trailing whitespace
+	wrong line endings or no final newline
+	29: trailing whitespace
 beacon/.staging/latex/Presentations/focus-presentation/beamercolorthemefocus.sty:
-	10: Trailing whitespace
-	15: Trailing whitespace
+	10: trailing whitespace
+	15: trailing whitespace
 beacon/.staging/latex/Presentations/focus-presentation/beamerfontthemefocus.sty:
-	10: Trailing whitespace
-	15: Trailing whitespace
+	10: trailing whitespace
+	15: trailing whitespace
 beacon/.staging/latex/Presentations/focus-presentation/beamerinnerthemefocus.sty:
-	10: Trailing whitespace
-	15: Trailing whitespace
-	41: Trailing whitespace
-	49: Trailing whitespace
-	55: Trailing whitespace
-	62: Trailing whitespace
-	67: Trailing whitespace
-	73: Trailing whitespace
-	78: Trailing whitespace
-	80: Trailing whitespace
-	92: Trailing whitespace
-	99: Trailing whitespace
+	10: trailing whitespace
+	15: trailing whitespace
+	41: trailing whitespace
+	49: trailing whitespace
+	55: trailing whitespace
+	62: trailing whitespace
+	67: trailing whitespace
+	73: trailing whitespace
+	78: trailing whitespace
+	80: trailing whitespace
+	92: trailing whitespace
+	99: trailing whitespace
 beacon/.staging/latex/Presentations/focus-presentation/beamerouterthemefocus.sty:
-	10: Trailing whitespace
-	15: Trailing whitespace
-	71: Trailing whitespace
-	74: Trailing whitespace
-	77: Trailing whitespace
-	85: Trailing whitespace
-	111: Trailing whitespace
-	150: Trailing whitespace
+	10: trailing whitespace
+	15: trailing whitespace
+	71: trailing whitespace
+	74: trailing whitespace
+	77: trailing whitespace
+	85: trailing whitespace
+	111: trailing whitespace
+	150: trailing whitespace
 beacon/.staging/latex/Presentations/focus-presentation/beamerthemefocus.sty:
-	10: Trailing whitespace
-	15: Trailing whitespace
-	40: Trailing whitespace
-	43: Trailing whitespace
+	10: trailing whitespace
+	15: trailing whitespace
+	40: trailing whitespace
+	43: trailing whitespace
 beacon/.staging/latex/Presentations/focus-presentation/template.tex:
-	10: Trailing whitespace
-	137: Trailing whitespace
-	158: Trailing whitespace
-	170: Trailing whitespace
+	10: trailing whitespace
+	137: trailing whitespace
+	158: trailing whitespace
+	170: trailing whitespace
 beacon/.staging/latex/Recipes/jacopo-recipe/CSJacopoRecipe.cls:
-	104: Trailing whitespace
-	108: Trailing whitespace
-	111: Trailing whitespace
-	113: Trailing whitespace
-	115: Trailing whitespace
-	117: Trailing whitespace
-	122: Trailing whitespace
-	124: Trailing whitespace
-	131: Trailing whitespace
-	133: Trailing whitespace
-	135: Trailing whitespace
-	139: Trailing whitespace
-	162: Trailing whitespace
-	176: Trailing whitespace
-	179: Trailing whitespace
+	104: trailing whitespace
+	108: trailing whitespace
+	111: trailing whitespace
+	113: trailing whitespace
+	115: trailing whitespace
+	117: trailing whitespace
+	122: trailing whitespace
+	124: trailing whitespace
+	131: trailing whitespace
+	133: trailing whitespace
+	135: trailing whitespace
+	139: trailing whitespace
+	162: trailing whitespace
+	176: trailing whitespace
+	179: trailing whitespace
 beacon/.staging/latex/Recipes/morgana-recipe/CSMorganaRecipe.cls:
-	97: Trailing whitespace
-	100: Trailing whitespace
-	103: Trailing whitespace
-	106: Trailing whitespace
-	108: Trailing whitespace
-	112: Trailing whitespace
-	123: Trailing whitespace
-	125: Trailing whitespace
-	127: Trailing whitespace
-	129: Trailing whitespace
-	142: Trailing whitespace
-	144: Trailing whitespace
-	146: Trailing whitespace
+	97: trailing whitespace
+	100: trailing whitespace
+	103: trailing whitespace
+	106: trailing whitespace
+	108: trailing whitespace
+	112: trailing whitespace
+	123: trailing whitespace
+	125: trailing whitespace
+	127: trailing whitespace
+	129: trailing whitespace
+	142: trailing whitespace
+	144: trailing whitespace
+	146: trailing whitespace
 beacon/.staging/latex/Recipes/morgana-recipe/template.tex:
-	60: Trailing whitespace
-	86: Trailing whitespace
-	88: Trailing whitespace
+	60: trailing whitespace
+	86: trailing whitespace
+	88: trailing whitespace
 beacon/.staging/latex/Signs/arrow-sign/template.tex:
-	33-35: Trailing whitespace
+	33-35: trailing whitespace
 beacon/.staging/latex/Signs/information-sign/Fonts/OFL.txt:
-	22: Trailing whitespace
+	22: trailing whitespace
 beacon/.staging/latex/Signs/information-sign/Fonts/SIL Open Font License.txt:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 beacon/.staging/latex/Theses/classicthesis-thesis/Chapters/Chapter01.tex:
-	Wrong line endings or no final newline
-	5: Trailing whitespace
-	24: Trailing whitespace
-	68: Trailing whitespace
-	86: Trailing whitespace
-	91: Trailing whitespace
-	104: Trailing whitespace
-	107: Trailing whitespace
-	121-123: Trailing whitespace
-	126: Trailing whitespace
-	140: Trailing whitespace
-	177: Trailing whitespace
-	184: Trailing whitespace
-	187: Trailing whitespace
-	205: Trailing whitespace
-	208: Trailing whitespace
+	wrong line endings or no final newline
+	5: trailing whitespace
+	24: trailing whitespace
+	68: trailing whitespace
+	86: trailing whitespace
+	91: trailing whitespace
+	104: trailing whitespace
+	107: trailing whitespace
+	121-123: trailing whitespace
+	126: trailing whitespace
+	140: trailing whitespace
+	177: trailing whitespace
+	184: trailing whitespace
+	187: trailing whitespace
+	205: trailing whitespace
+	208: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/Chapters/Chapter02.tex:
-	Wrong line endings or no final newline
-	5: Trailing whitespace
-	79: Trailing whitespace
+	wrong line endings or no final newline
+	5: trailing whitespace
+	79: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/Chapters/Chapter03.tex:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 beacon/.staging/latex/Theses/classicthesis-thesis/Chapters/Chapter04.tex:
-	Wrong line endings or no final newline
-	5: Trailing whitespace
+	wrong line endings or no final newline
+	5: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/Chapters/Chapter0A.tex:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 beacon/.staging/latex/Theses/classicthesis-thesis/Chapters/Chapter0B.tex:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 beacon/.staging/latex/Theses/classicthesis-thesis/Examples/classicthesis-article.tex:
-	Wrong line endings or no final newline
-	12: Trailing whitespace
-	14: Trailing whitespace
-	18: Trailing whitespace
-	20: Trailing whitespace
-	26: Trailing whitespace
-	29: Trailing whitespace
-	33: Trailing whitespace
+	wrong line endings or no final newline
+	12: trailing whitespace
+	14: trailing whitespace
+	18: trailing whitespace
+	20: trailing whitespace
+	26: trailing whitespace
+	29: trailing whitespace
+	33: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/Examples/classicthesis-book-xelatex.tex:
-	Wrong line endings or no final newline
-	3: Trailing whitespace
-	14-15: Trailing whitespace
-	25: Trailing whitespace
-	28: Trailing whitespace
-	31: Trailing whitespace
-	41: Trailing whitespace
+	wrong line endings or no final newline
+	3: trailing whitespace
+	14-15: trailing whitespace
+	25: trailing whitespace
+	28: trailing whitespace
+	31: trailing whitespace
+	41: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/Examples/classicthesis-book.tex:
-	Wrong line endings or no final newline
-	3: Trailing whitespace
-	12-13: Trailing whitespace
-	23: Trailing whitespace
-	29: Trailing whitespace
-	32: Trailing whitespace
-	42: Trailing whitespace
+	wrong line endings or no final newline
+	3: trailing whitespace
+	12-13: trailing whitespace
+	23: trailing whitespace
+	29: trailing whitespace
+	32: trailing whitespace
+	42: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/Examples/classicthesis-cv.tex:
-	Wrong line endings or no final newline
-	18-21: Trailing whitespace
-	23: Trailing whitespace
-	27: Trailing whitespace
+	wrong line endings or no final newline
+	18-21: trailing whitespace
+	23: trailing whitespace
+	27: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/FrontBackMatter/Abstract.tex:
-	Wrong line endings or no final newline
-	13-14: Trailing whitespace
-	19: Trailing whitespace
+	wrong line endings or no final newline
+	13-14: trailing whitespace
+	19: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/FrontBackMatter/Acknowledgments.tex:
-	Wrong line endings or no final newline
-	5-7: Trailing whitespace
+	wrong line endings or no final newline
+	5-7: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/FrontBackMatter/Bibliography.tex:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 beacon/.staging/latex/Theses/classicthesis-thesis/FrontBackMatter/Colophon.tex:
-	Wrong line endings or no final newline
-	13: Trailing whitespace
-	19: Trailing whitespace
-	24: Trailing whitespace
+	wrong line endings or no final newline
+	13: trailing whitespace
+	19: trailing whitespace
+	24: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/FrontBackMatter/Contents.tex:
-	Wrong line endings or no final newline
-	13: Trailing whitespace
-	20: Trailing whitespace
-	47: Trailing whitespace
-	50: Trailing whitespace
-	53: Trailing whitespace
-	59: Trailing whitespace
-	63: Trailing whitespace
-	80-81: Trailing whitespace
+	wrong line endings or no final newline
+	13: trailing whitespace
+	20: trailing whitespace
+	47: trailing whitespace
+	50: trailing whitespace
+	53: trailing whitespace
+	59: trailing whitespace
+	63: trailing whitespace
+	80-81: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/FrontBackMatter/Declaration.tex:
-	12: Trailing whitespace
+	12: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/FrontBackMatter/Dedication.tex:
-	Wrong line endings or no final newline
-	13: Trailing whitespace
+	wrong line endings or no final newline
+	13: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/FrontBackMatter/Publications.tex:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 beacon/.staging/latex/Theses/classicthesis-thesis/FrontBackMatter/Titleback.tex:
-	9: Trailing whitespace
-	18: Trailing whitespace
+	9: trailing whitespace
+	18: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/FrontBackMatter/Titlepage.tex:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 beacon/.staging/latex/Theses/classicthesis-thesis/classicthesis-config.tex:
-	Wrong line endings or no final newline
-	59: Trailing whitespace
-	78: Trailing whitespace
-	94: Trailing whitespace
-	97: Trailing whitespace
-	99: Trailing whitespace
-	111: Trailing whitespace
-	123: Trailing whitespace
-	136: Trailing whitespace
-	148: Trailing whitespace
-	154: Trailing whitespace
-	185: Trailing whitespace
-	188: Trailing whitespace
-	207: Trailing whitespace
-	239: Trailing whitespace
-	242: Trailing whitespace
-	259: Trailing whitespace
-	261: Trailing whitespace
+	wrong line endings or no final newline
+	59: trailing whitespace
+	78: trailing whitespace
+	94: trailing whitespace
+	97: trailing whitespace
+	99: trailing whitespace
+	111: trailing whitespace
+	123: trailing whitespace
+	136: trailing whitespace
+	148: trailing whitespace
+	154: trailing whitespace
+	185: trailing whitespace
+	188: trailing whitespace
+	207: trailing whitespace
+	239: trailing whitespace
+	242: trailing whitespace
+	259: trailing whitespace
+	261: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/classicthesis.sty:
-	6-8: Trailing whitespace
-	27: Trailing whitespace
-	33: Trailing whitespace
-	36: Trailing whitespace
-	40: Trailing whitespace
-	51-52: Trailing whitespace
-	64: Trailing whitespace
-	67: Trailing whitespace
-	79-81: Trailing whitespace
-	83-86: Trailing whitespace
-	117: Trailing whitespace
-	147: Trailing whitespace
-	160: Trailing whitespace
-	180: Trailing whitespace
-	184: Trailing whitespace
-	194: Trailing whitespace
-	221: Trailing whitespace
-	229: Trailing whitespace
-	247: Trailing whitespace
-	260: Trailing whitespace
-	267-268: Trailing whitespace
-	293: Trailing whitespace
-	312: Trailing whitespace
-	321: Trailing whitespace
-	339: Trailing whitespace
-	341-342: Trailing whitespace
-	347: Trailing whitespace
-	349: Trailing whitespace
-	359: Trailing whitespace
-	362: Trailing whitespace
-	370-371: Trailing whitespace
-	375: Trailing whitespace
-	382: Trailing whitespace
-	391: Trailing whitespace
-	394: Trailing whitespace
-	397: Trailing whitespace
-	407: Trailing whitespace
-	410: Trailing whitespace
-	412: Trailing whitespace
-	417: Trailing whitespace
-	421: Trailing whitespace
-	426: Trailing whitespace
-	430: Trailing whitespace
-	432: Trailing whitespace
-	434: Trailing whitespace
-	439: Trailing whitespace
-	447: Trailing whitespace
-	461: Trailing whitespace
-	463: Trailing whitespace
-	477-478: Trailing whitespace
-	480: Trailing whitespace
-	483: Trailing whitespace
-	493-494: Trailing whitespace
-	502-505: Trailing whitespace
-	511-514: Trailing whitespace
-	516-518: Trailing whitespace
-	521: Trailing whitespace
-	534-536: Trailing whitespace
-	544: Trailing whitespace
-	552: Trailing whitespace
-	565-566: Trailing whitespace
-	574: Trailing whitespace
-	598: Trailing whitespace
-	601: Trailing whitespace
-	633: Trailing whitespace
-	643: Trailing whitespace
-	652: Trailing whitespace
-	658-660: Trailing whitespace
-	662: Trailing whitespace
-	665: Trailing whitespace
-	667-668: Trailing whitespace
-	670-671: Trailing whitespace
-	681-683: Trailing whitespace
-	690: Trailing whitespace
-	699: Trailing whitespace
-	723: Trailing whitespace
-	730-731: Trailing whitespace
-	736: Trailing whitespace
+	6-8: trailing whitespace
+	27: trailing whitespace
+	33: trailing whitespace
+	36: trailing whitespace
+	40: trailing whitespace
+	51-52: trailing whitespace
+	64: trailing whitespace
+	67: trailing whitespace
+	79-81: trailing whitespace
+	83-86: trailing whitespace
+	117: trailing whitespace
+	147: trailing whitespace
+	160: trailing whitespace
+	180: trailing whitespace
+	184: trailing whitespace
+	194: trailing whitespace
+	221: trailing whitespace
+	229: trailing whitespace
+	247: trailing whitespace
+	260: trailing whitespace
+	267-268: trailing whitespace
+	293: trailing whitespace
+	312: trailing whitespace
+	321: trailing whitespace
+	339: trailing whitespace
+	341-342: trailing whitespace
+	347: trailing whitespace
+	349: trailing whitespace
+	359: trailing whitespace
+	362: trailing whitespace
+	370-371: trailing whitespace
+	375: trailing whitespace
+	382: trailing whitespace
+	391: trailing whitespace
+	394: trailing whitespace
+	397: trailing whitespace
+	407: trailing whitespace
+	410: trailing whitespace
+	412: trailing whitespace
+	417: trailing whitespace
+	421: trailing whitespace
+	426: trailing whitespace
+	430: trailing whitespace
+	432: trailing whitespace
+	434: trailing whitespace
+	439: trailing whitespace
+	447: trailing whitespace
+	461: trailing whitespace
+	463: trailing whitespace
+	477-478: trailing whitespace
+	480: trailing whitespace
+	483: trailing whitespace
+	493-494: trailing whitespace
+	502-505: trailing whitespace
+	511-514: trailing whitespace
+	516-518: trailing whitespace
+	521: trailing whitespace
+	534-536: trailing whitespace
+	544: trailing whitespace
+	552: trailing whitespace
+	565-566: trailing whitespace
+	574: trailing whitespace
+	598: trailing whitespace
+	601: trailing whitespace
+	633: trailing whitespace
+	643: trailing whitespace
+	652: trailing whitespace
+	658-660: trailing whitespace
+	662: trailing whitespace
+	665: trailing whitespace
+	667-668: trailing whitespace
+	670-671: trailing whitespace
+	681-683: trailing whitespace
+	690: trailing whitespace
+	699: trailing whitespace
+	723: trailing whitespace
+	730-731: trailing whitespace
+	736: trailing whitespace
 beacon/.staging/latex/Theses/classicthesis-thesis/main.tex:
-	36-37: Trailing whitespace
+	36-37: trailing whitespace
 beacon/.staging/latex/Theses/kaobook/MANIFEST.md:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 beacon/.staging/latex/Theses/kaobook/README.md:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 beacon/.staging/latex/Theses/kaobook/chapters/figsntabs.tex:
-	11-16: Trailing whitespace
-	19-23: Trailing whitespace
-	32-34: Trailing whitespace
-	37: Trailing whitespace
-	76: Trailing whitespace
-	81-83: Trailing whitespace
-	94-100: Trailing whitespace
-	111: Trailing whitespace
-	116: Trailing whitespace
-	125-127: Trailing whitespace
-	132-133: Trailing whitespace
-	155-156: Trailing whitespace
-	174-177: Trailing whitespace
-	184-190: Trailing whitespace
-	212-217: Trailing whitespace
-	228: Trailing whitespace
+	11-16: trailing whitespace
+	19-23: trailing whitespace
+	32-34: trailing whitespace
+	37: trailing whitespace
+	76: trailing whitespace
+	81-83: trailing whitespace
+	94-100: trailing whitespace
+	111: trailing whitespace
+	116: trailing whitespace
+	125-127: trailing whitespace
+	132-133: trailing whitespace
+	155-156: trailing whitespace
+	174-177: trailing whitespace
+	184-190: trailing whitespace
+	212-217: trailing whitespace
+	228: trailing whitespace
 beacon/.staging/latex/Theses/kaobook/chapters/introduction.tex:
-	7-11: Trailing whitespace
-	14-17: Trailing whitespace
-	20-25: Trailing whitespace
-	28-38: Trailing whitespace
-	41-42: Trailing whitespace
-	48-53: Trailing whitespace
-	59-60: Trailing whitespace
-	62-63: Trailing whitespace
-	65-67: Trailing whitespace
-	69-73: Trailing whitespace
-	75-77: Trailing whitespace
-	79-81: Trailing whitespace
-	83-84: Trailing whitespace
-	86-89: Trailing whitespace
-	91-94: Trailing whitespace
-	100: Trailing whitespace
-	105-107: Trailing whitespace
-	113-118: Trailing whitespace
-	122-123: Trailing whitespace
-	125: Trailing whitespace
-	127-131: Trailing whitespace
-	133-134: Trailing whitespace
-	136-139: Trailing whitespace
-	141: Trailing whitespace
-	143-144: Trailing whitespace
-	148-149: Trailing whitespace
-	152-156: Trailing whitespace
-	161-171: Trailing whitespace
-	174: Trailing whitespace
-	187-189: Trailing whitespace
+	7-11: trailing whitespace
+	14-17: trailing whitespace
+	20-25: trailing whitespace
+	28-38: trailing whitespace
+	41-42: trailing whitespace
+	48-53: trailing whitespace
+	59-60: trailing whitespace
+	62-63: trailing whitespace
+	65-67: trailing whitespace
+	69-73: trailing whitespace
+	75-77: trailing whitespace
+	79-81: trailing whitespace
+	83-84: trailing whitespace
+	86-89: trailing whitespace
+	91-94: trailing whitespace
+	100: trailing whitespace
+	105-107: trailing whitespace
+	113-118: trailing whitespace
+	122-123: trailing whitespace
+	125: trailing whitespace
+	127-131: trailing whitespace
+	133-134: trailing whitespace
+	136-139: trailing whitespace
+	141: trailing whitespace
+	143-144: trailing whitespace
+	148-149: trailing whitespace
+	152-156: trailing whitespace
+	161-171: trailing whitespace
+	174: trailing whitespace
+	187-189: trailing whitespace
 beacon/.staging/latex/Theses/kaobook/chapters/layout.tex:
-	8-15: Trailing whitespace
-	18-21: Trailing whitespace
-	24-32: Trailing whitespace
-	35: Trailing whitespace
-	44-47: Trailing whitespace
-	49-53: Trailing whitespace
-	63: Trailing whitespace
-	68-74: Trailing whitespace
-	78: Trailing whitespace
-	83: Trailing whitespace
-	89-99: Trailing whitespace
-	102-106: Trailing whitespace
-	125-129: Trailing whitespace
-	132-136: Trailing whitespace
-	149: Trailing whitespace
-	174: Trailing whitespace
-	188-191: Trailing whitespace
-	194-197: Trailing whitespace
-	200-202: Trailing whitespace
-	205: Trailing whitespace
-	214-217: Trailing whitespace
-	233-234: Trailing whitespace
-	250: Trailing whitespace
-	255: Trailing whitespace
-	264: Trailing whitespace
-	273: Trailing whitespace
-	282-285: Trailing whitespace
-	290: Trailing whitespace
+	8-15: trailing whitespace
+	18-21: trailing whitespace
+	24-32: trailing whitespace
+	35: trailing whitespace
+	44-47: trailing whitespace
+	49-53: trailing whitespace
+	63: trailing whitespace
+	68-74: trailing whitespace
+	78: trailing whitespace
+	83: trailing whitespace
+	89-99: trailing whitespace
+	102-106: trailing whitespace
+	125-129: trailing whitespace
+	132-136: trailing whitespace
+	149: trailing whitespace
+	174: trailing whitespace
+	188-191: trailing whitespace
+	194-197: trailing whitespace
+	200-202: trailing whitespace
+	205: trailing whitespace
+	214-217: trailing whitespace
+	233-234: trailing whitespace
+	250: trailing whitespace
+	255: trailing whitespace
+	264: trailing whitespace
+	273: trailing whitespace
+	282-285: trailing whitespace
+	290: trailing whitespace
 beacon/.staging/latex/Theses/kaobook/chapters/mathematics.tex:
-	8-14: Trailing whitespace
-	19-21: Trailing whitespace
-	25-26: Trailing whitespace
-	30-31: Trailing whitespace
-	36-37: Trailing whitespace
-	41: Trailing whitespace
-	45-47: Trailing whitespace
-	51-53: Trailing whitespace
-	57-58: Trailing whitespace
-	67-69: Trailing whitespace
-	83-85: Trailing whitespace
-	90-92: Trailing whitespace
-	96-97: Trailing whitespace
-	101: Trailing whitespace
-	112-126: Trailing whitespace
-	130-132: Trailing whitespace
-	135-138: Trailing whitespace
-	145: Trailing whitespace
-	154-155: Trailing whitespace
-	165-169: Trailing whitespace
-	180-181: Trailing whitespace
+	8-14: trailing whitespace
+	19-21: trailing whitespace
+	25-26: trailing whitespace
+	30-31: trailing whitespace
+	36-37: trailing whitespace
+	41: trailing whitespace
+	45-47: trailing whitespace
+	51-53: trailing whitespace
+	57-58: trailing whitespace
+	67-69: trailing whitespace
+	83-85: trailing whitespace
+	90-92: trailing whitespace
+	96-97: trailing whitespace
+	101: trailing whitespace
+	112-126: trailing whitespace
+	130-132: trailing whitespace
+	135-138: trailing whitespace
+	145: trailing whitespace
+	154-155: trailing whitespace
+	165-169: trailing whitespace
+	180-181: trailing whitespace
 beacon/.staging/latex/Theses/kaobook/chapters/options.tex:
-	5-7: Trailing whitespace
-	12-16: Trailing whitespace
-	19-23: Trailing whitespace
-	28-31: Trailing whitespace
-	34-36: Trailing whitespace
-	40-44: Trailing whitespace
-	48-49: Trailing whitespace
-	54: Trailing whitespace
-	66-68: Trailing whitespace
-	81-83: Trailing whitespace
-	86-87: Trailing whitespace
-	92-102: Trailing whitespace
-	105-113: Trailing whitespace
-	115-123: Trailing whitespace
+	5-7: trailing whitespace
+	12-16: trailing whitespace
+	19-23: trailing whitespace
+	28-31: trailing whitespace
+	34-36: trailing whitespace
+	40-44: trailing whitespace
+	48-49: trailing whitespace
+	54: trailing whitespace
+	66-68: trailing whitespace
+	81-83: trailing whitespace
+	86-87: trailing whitespace
+	92-102: trailing whitespace
+	105-113: trailing whitespace
+	115-123: trailing whitespace
 beacon/.staging/latex/Theses/kaobook/chapters/preface.tex:
-	4-9: Trailing whitespace
-	13-15: Trailing whitespace
-	17-18: Trailing whitespace
-	23-27: Trailing whitespace
-	30: Trailing whitespace
-	32-33: Trailing whitespace
+	4-9: trailing whitespace
+	13-15: trailing whitespace
+	17-18: trailing whitespace
+	23-27: trailing whitespace
+	30: trailing whitespace
+	32-33: trailing whitespace
 beacon/.staging/latex/Theses/kaobook/chapters/references.tex:
-	9-15: Trailing whitespace
-	18-25: Trailing whitespace
-	41-42: Trailing whitespace
-	45-50: Trailing whitespace
-	59-63: Trailing whitespace
-	76-79: Trailing whitespace
-	100-101: Trailing whitespace
-	113-119: Trailing whitespace
-	122-126: Trailing whitespace
-	135: Trailing whitespace
-	139-142: Trailing whitespace
-	145-146: Trailing whitespace
-	155: Trailing whitespace
-	164-167: Trailing whitespace
-	170-173: Trailing whitespace
-	176-177: Trailing whitespace
-	184-188: Trailing whitespace
-	190-191: Trailing whitespace
-	214-218: Trailing whitespace
-	221-222: Trailing whitespace
-	225-229: Trailing whitespace
-	232-233: Trailing whitespace
-	236-240: Trailing whitespace
-	243-253: Trailing whitespace
-	255-256: Trailing whitespace
-	262-264: Trailing whitespace
-	272-273: Trailing whitespace
-	299-302: Trailing whitespace
-	306-309: Trailing whitespace
-	311-314: Trailing whitespace
+	9-15: trailing whitespace
+	18-25: trailing whitespace
+	41-42: trailing whitespace
+	45-50: trailing whitespace
+	59-63: trailing whitespace
+	76-79: trailing whitespace
+	100-101: trailing whitespace
+	113-119: trailing whitespace
+	122-126: trailing whitespace
+	135: trailing whitespace
+	139-142: trailing whitespace
+	145-146: trailing whitespace
+	155: trailing whitespace
+	164-167: trailing whitespace
+	170-173: trailing whitespace
+	176-177: trailing whitespace
+	184-188: trailing whitespace
+	190-191: trailing whitespace
+	214-218: trailing whitespace
+	221-222: trailing whitespace
+	225-229: trailing whitespace
+	232-233: trailing whitespace
+	236-240: trailing whitespace
+	243-253: trailing whitespace
+	255-256: trailing whitespace
+	262-264: trailing whitespace
+	272-273: trailing whitespace
+	299-302: trailing whitespace
+	306-309: trailing whitespace
+	311-314: trailing whitespace
 beacon/.staging/latex/Theses/kaobook/chapters/textnotes.tex:
-	4-7: Trailing whitespace
-	12-16: Trailing whitespace
-	23-25: Trailing whitespace
-	28-30: Trailing whitespace
-	37: Trailing whitespace
-	42-51: Trailing whitespace
-	59-61: Trailing whitespace
-	65-77: Trailing whitespace
-	82-89: Trailing whitespace
-	94-97: Trailing whitespace
-	100-102: Trailing whitespace
-	105-106: Trailing whitespace
-	114-119: Trailing whitespace
-	134-138: Trailing whitespace
-	159: Trailing whitespace
-	162: Trailing whitespace
+	4-7: trailing whitespace
+	12-16: trailing whitespace
+	23-25: trailing whitespace
+	28-30: trailing whitespace
+	37: trailing whitespace
+	42-51: trailing whitespace
+	59-61: trailing whitespace
+	65-77: trailing whitespace
+	82-89: trailing whitespace
+	94-97: trailing whitespace
+	100-102: trailing whitespace
+	105-106: trailing whitespace
+	114-119: trailing whitespace
+	134-138: trailing whitespace
+	159: trailing whitespace
+	162: trailing whitespace
 beacon/.staging/latex/Theses/kaobook/kao.sty:
-	63-66: Trailing whitespace
-	333: Trailing whitespace
-	863: Trailing whitespace
-	1045: Trailing whitespace
-	1302: Trailing whitespace
-	1348-1349: Trailing whitespace
+	63-66: trailing whitespace
+	333: trailing whitespace
+	863: trailing whitespace
+	1045: trailing whitespace
+	1302: trailing whitespace
+	1348-1349: trailing whitespace
 beacon/.staging/latex/Theses/kaobook/kaobiblio.sty:
-	19: Trailing whitespace
-	403: Trailing whitespace
+	19: trailing whitespace
+	403: trailing whitespace
 beacon/.staging/latex/Theses/kaobook/kaobook.cls:
-	45: Trailing whitespace
-	262: Trailing whitespace
+	45: trailing whitespace
+	262: trailing whitespace
 beacon/.staging/latex/Theses/kaobook/main.bib:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 beacon/.staging/latex/Theses/kaobook/main.tex:
-	122: Trailing whitespace
-	124: Trailing whitespace
-	127: Trailing whitespace
-	129: Trailing whitespace
-	131: Trailing whitespace
-	134: Trailing whitespace
-	136: Trailing whitespace
-	138: Trailing whitespace
-	140: Trailing whitespace
-	270: Trailing whitespace
-	273: Trailing whitespace
+	122: trailing whitespace
+	124: trailing whitespace
+	127: trailing whitespace
+	129: trailing whitespace
+	131: trailing whitespace
+	134: trailing whitespace
+	136: trailing whitespace
+	138: trailing whitespace
+	140: trailing whitespace
+	270: trailing whitespace
+	273: trailing whitespace
 beacon/.staging/latex/Theses/maggi-memoir-thesis/Chapters/chapter1.tex:
-	11: Trailing whitespace
-	35: Trailing whitespace
+	11: trailing whitespace
+	35: trailing whitespace
 beacon/.staging/latex/Theses/maggi-memoir-thesis/Chapters/introduction.tex:
-	Wrong line endings or no final newline
-	17: Trailing whitespace
-	66: Trailing whitespace
+	wrong line endings or no final newline
+	17: trailing whitespace
+	66: trailing whitespace
 beacon/.staging/latex/Theses/maggi-memoir-thesis/acronyms.tex:
-	Wrong line endings or no final newline
-	84: Trailing whitespace
+	wrong line endings or no final newline
+	84: trailing whitespace
 beacon/.staging/latex/Theses/maggi-memoir-thesis/bibliography.bib:
-	5: Trailing whitespace
+	5: trailing whitespace
 beacon/.staging/latex/Theses/maggi-memoir-thesis/structure.tex:
-	Wrong line endings or no final newline
-	40: Trailing whitespace
+	wrong line endings or no final newline
+	40: trailing whitespace
 beacon/.staging/latex/Theses/maggi-memoir-thesis/thesis.tex:
-	Wrong line endings or no final newline
-	22-23: Trailing whitespace
-	26: Trailing whitespace
+	wrong line endings or no final newline
+	22-23: trailing whitespace
+	26: trailing whitespace
 beacon/.staging/latex/Theses/masters-doctoral-thesis/Appendices/AppendixA.tex:
-	19: Trailing whitespace
+	19: trailing whitespace
 beacon/.staging/latex/Theses/masters-doctoral-thesis/Appendices/AppendixTemplate.tex:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 beacon/.staging/latex/Theses/masters-doctoral-thesis/Chapters/Chapter1.tex:
-	5: Trailing whitespace
-	9: Trailing whitespace
-	38-39: Trailing whitespace
-	55: Trailing whitespace
-	57: Trailing whitespace
-	110: Trailing whitespace
+	5: trailing whitespace
+	9: trailing whitespace
+	38-39: trailing whitespace
+	55: trailing whitespace
+	57: trailing whitespace
+	110: trailing whitespace
 beacon/.staging/latex/Theses/masters-doctoral-thesis/Chapters/ChapterTemplate.tex:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 beacon/.staging/latex/Theses/masters-doctoral-thesis/MastersDoctoralThesis.cls:
-	2: Trailing whitespace
-	58: Trailing whitespace
-	134: Trailing whitespace
-	227: Trailing whitespace
-	298-299: Trailing whitespace
+	2: trailing whitespace
+	58: trailing whitespace
+	134: trailing whitespace
+	227: trailing whitespace
+	298-299: trailing whitespace
 beacon/.staging/latex/Theses/masters-doctoral-thesis/main.tex:
-	2: Trailing whitespace
-	110: Trailing whitespace
-	120: Trailing whitespace
-	123: Trailing whitespace
-	129: Trailing whitespace
-	134: Trailing whitespace
-	147: Trailing whitespace
-	155: Trailing whitespace
-	158: Trailing whitespace
-	247: Trailing whitespace
-	261: Trailing whitespace
-	263-264: Trailing whitespace
-	287: Trailing whitespace
+	2: trailing whitespace
+	110: trailing whitespace
+	120: trailing whitespace
+	123: trailing whitespace
+	129: trailing whitespace
+	134: trailing whitespace
+	147: trailing whitespace
+	155: trailing whitespace
+	158: trailing whitespace
+	247: trailing whitespace
+	261: trailing whitespace
+	263-264: trailing whitespace
+	287: trailing whitespace
 beacon/.staging/latex/Title Pages/academic-title-page/main.tex:
-	15: Trailing whitespace
-	17-18: Trailing whitespace
-	20-21: Trailing whitespace
-	25: Trailing whitespace
-	50: Trailing whitespace
-	52: Trailing whitespace
-	56: Trailing whitespace
-	58: Trailing whitespace
-	60: Trailing whitespace
-	62: Trailing whitespace
-	66: Trailing whitespace
-	68: Trailing whitespace
-	70: Trailing whitespace
-	72: Trailing whitespace
-	76: Trailing whitespace
-	92: Trailing whitespace
-	96: Trailing whitespace
-	100: Trailing whitespace
-	102: Trailing whitespace
-	104: Trailing whitespace
-	108: Trailing whitespace
-	111: Trailing whitespace
-	113: Trailing whitespace
-	115: Trailing whitespace
+	15: trailing whitespace
+	17-18: trailing whitespace
+	20-21: trailing whitespace
+	25: trailing whitespace
+	50: trailing whitespace
+	52: trailing whitespace
+	56: trailing whitespace
+	58: trailing whitespace
+	60: trailing whitespace
+	62: trailing whitespace
+	66: trailing whitespace
+	68: trailing whitespace
+	70: trailing whitespace
+	72: trailing whitespace
+	76: trailing whitespace
+	92: trailing whitespace
+	96: trailing whitespace
+	100: trailing whitespace
+	102: trailing whitespace
+	104: trailing whitespace
+	108: trailing whitespace
+	111: trailing whitespace
+	113: trailing whitespace
+	115: trailing whitespace
 beacon/.staging/latex/Title Pages/formal-book-title-page/main.tex:
-	15: Trailing whitespace
-	24: Trailing whitespace
-	46: Trailing whitespace
-	51: Trailing whitespace
-	53: Trailing whitespace
-	55: Trailing whitespace
-	59: Trailing whitespace
-	62: Trailing whitespace
-	64: Trailing whitespace
-	66: Trailing whitespace
-	68: Trailing whitespace
-	71: Trailing whitespace
-	73: Trailing whitespace
-	77: Trailing whitespace
-	79: Trailing whitespace
-	81: Trailing whitespace
-	85: Trailing whitespace
-	87: Trailing whitespace
-	89: Trailing whitespace
-	91: Trailing whitespace
-	93: Trailing whitespace
-	95: Trailing whitespace
-	97: Trailing whitespace
-	101: Trailing whitespace
-	103: Trailing whitespace
-	105: Trailing whitespace
-	107: Trailing whitespace
+	15: trailing whitespace
+	24: trailing whitespace
+	46: trailing whitespace
+	51: trailing whitespace
+	53: trailing whitespace
+	55: trailing whitespace
+	59: trailing whitespace
+	62: trailing whitespace
+	64: trailing whitespace
+	66: trailing whitespace
+	68: trailing whitespace
+	71: trailing whitespace
+	73: trailing whitespace
+	77: trailing whitespace
+	79: trailing whitespace
+	81: trailing whitespace
+	85: trailing whitespace
+	87: trailing whitespace
+	89: trailing whitespace
+	91: trailing whitespace
+	93: trailing whitespace
+	95: trailing whitespace
+	97: trailing whitespace
+	101: trailing whitespace
+	103: trailing whitespace
+	105: trailing whitespace
+	107: trailing whitespace
 beacon/.staging/latex/Title Pages/minimalist-book-title-page/main.tex:
-	15: Trailing whitespace
-	24: Trailing whitespace
-	44: Trailing whitespace
-	53: Trailing whitespace
-	55: Trailing whitespace
-	59: Trailing whitespace
-	61: Trailing whitespace
-	63: Trailing whitespace
-	67: Trailing whitespace
-	69: Trailing whitespace
-	71: Trailing whitespace
-	73: Trailing whitespace
-	75: Trailing whitespace
-	79: Trailing whitespace
-	81: Trailing whitespace
+	15: trailing whitespace
+	24: trailing whitespace
+	44: trailing whitespace
+	53: trailing whitespace
+	55: trailing whitespace
+	59: trailing whitespace
+	61: trailing whitespace
+	63: trailing whitespace
+	67: trailing whitespace
+	69: trailing whitespace
+	71: trailing whitespace
+	73: trailing whitespace
+	75: trailing whitespace
+	79: trailing whitespace
+	81: trailing whitespace
 beacon/.staging/latex/Title Pages/multi-purpose-large-font-title-page/main.tex:
-	23: Trailing whitespace
-	52: Trailing whitespace
-	56: Trailing whitespace
-	63: Trailing whitespace
-	67: Trailing whitespace
-	72: Trailing whitespace
-	74: Trailing whitespace
-	78: Trailing whitespace
-	86: Trailing whitespace
-	89: Trailing whitespace
+	23: trailing whitespace
+	52: trailing whitespace
+	56: trailing whitespace
+	63: trailing whitespace
+	67: trailing whitespace
+	72: trailing whitespace
+	74: trailing whitespace
+	78: trailing whitespace
+	86: trailing whitespace
+	89: trailing whitespace
 beacon/.staging/latex/Title Pages/stylish-title-page/main.tex:
-	15: Trailing whitespace
-	24: Trailing whitespace
-	46: Trailing whitespace
-	55: Trailing whitespace
-	59: Trailing whitespace
-	61: Trailing whitespace
-	63: Trailing whitespace
-	65: Trailing whitespace
-	67: Trailing whitespace
-	69: Trailing whitespace
-	71: Trailing whitespace
-	75: Trailing whitespace
-	77: Trailing whitespace
-	79: Trailing whitespace
-	83: Trailing whitespace
-	85: Trailing whitespace
+	15: trailing whitespace
+	24: trailing whitespace
+	46: trailing whitespace
+	55: trailing whitespace
+	59: trailing whitespace
+	61: trailing whitespace
+	63: trailing whitespace
+	65: trailing whitespace
+	67: trailing whitespace
+	69: trailing whitespace
+	71: trailing whitespace
+	75: trailing whitespace
+	77: trailing whitespace
+	79: trailing whitespace
+	83: trailing whitespace
+	85: trailing whitespace
 beacon/.staging/nih-grant-proposal/NIHGrant.bib:
-	23: Trailing whitespace
+	23: trailing whitespace
 beacon/.staging/nih-grant-proposal/NIHGrant.tex:
-	Wrong line endings or no final newline
-	64: Trailing whitespace
-	118: Trailing whitespace
-	248: Trailing whitespace
+	wrong line endings or no final newline
+	64: trailing whitespace
+	118: trailing whitespace
+	248: trailing whitespace
 beacon/.staging/nih-grant-proposal/nihunsrt.bst:
-	12: Trailing whitespace
-	594: Trailing whitespace
+	12: trailing whitespace
+	594: trailing whitespace
 holon/packs/react-vite/template/test-results/.last-run.json:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 notebooks/jupyter/.gitignore:
-	Wrong line endings or no final newline
+	wrong line endings or no final newline
 
 2785 errors found
 
-(Truncated to last 24242 characters out of 102682)
+(Truncated to last 22857 characters out of 102682)
 ```
 
 </details>
@@ -1104,21 +1090,21 @@ notebooks/jupyter/.gitignore:
 ```
 Oops! Something went wrong! :(
 
-ESLint: 10.8.0
+ESLint: 10.13.0
 
 Error: Cannot find module 'eslint-plugin-react'
 Require stack:
 - egolint/.config/lint/javascript/eslint.config.mjs
-    at Module._resolveFilename (node:internal/modules/cjs/loader:1519:15)
-    at wrapResolveFilename (node:internal/modules/cjs/loader:1073:27)
-    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1097:10)
-    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1124:12)
-    at Module._load (node:internal/modules/cjs/loader:1296:5)
-    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
-    at Module.require (node:internal/modules/cjs/loader:1619:12)
-    at require (node:internal/modules/helpers:191:16)
-    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1798029596085:25:21
-    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1713:12)
+    at require (node:internal/modules/helpers:318:16)
+    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1798636054428:25:21
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
 
 
 [JAVASCRIPT_ES_ERROR_PLUGIN_NOT_FOUND] ESLint could not load a plugin referenced in your config. The plugin is not installed in MegaLinter's bundled `node_modules` (`/node-deps/node_modules`).
@@ -1145,21 +1131,21 @@ Resolutions:
 ```
 Oops! Something went wrong! :(
 
-ESLint: 10.8.0
+ESLint: 10.13.0
 
 Error: Cannot find module 'eslint-plugin-react'
 Require stack:
 - egolint/.config/lint/javascript/eslint.config.mjs
-    at Module._resolveFilename (node:internal/modules/cjs/loader:1519:15)
-    at wrapResolveFilename (node:internal/modules/cjs/loader:1073:27)
-    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1097:10)
-    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1124:12)
-    at Module._load (node:internal/modules/cjs/loader:1296:5)
-    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
-    at Module.require (node:internal/modules/cjs/loader:1619:12)
-    at require (node:internal/modules/helpers:191:16)
-    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1798029596085:25:21
-    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1713:12)
+    at require (node:internal/modules/helpers:318:16)
+    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1798636054428:25:21
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
 
 
 [TSX_ESLINT_ERROR_PLUGIN_NOT_FOUND] ESLint could not load a plugin referenced in your config (e.g. `eslint-plugin-react`, `eslint-plugin-react-hooks`, `@eslint-react/eslint-plugin`, `@typescript-eslint/eslint-plugin`). The plugin is not installed in MegaLinter's bundled `node_modules`.
@@ -1185,21 +1171,21 @@ Resolutions:
 ```
 Oops! Something went wrong! :(
 
-ESLint: 10.8.0
+ESLint: 10.13.0
 
 Error: Cannot find module 'eslint-plugin-react'
 Require stack:
 - egolint/.config/lint/javascript/eslint.config.mjs
-    at Module._resolveFilename (node:internal/modules/cjs/loader:1519:15)
-    at wrapResolveFilename (node:internal/modules/cjs/loader:1073:27)
-    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1097:10)
-    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1124:12)
-    at Module._load (node:internal/modules/cjs/loader:1296:5)
-    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
-    at Module.require (node:internal/modules/cjs/loader:1619:12)
-    at require (node:internal/modules/helpers:191:16)
-    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1798029596085:25:21
-    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1713:12)
+    at require (node:internal/modules/helpers:318:16)
+    at file://egolint/.config/lint/javascript/eslint.config.mjs?mtime=1798636054428:25:21
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
 
 
 [TYPESCRIPT_ES_ERROR_PLUGIN_NOT_FOUND] ESLint could not load a plugin referenced in your config. The plugin is not installed in MegaLinter's bundled `node_modules` (`/node-deps/node_modules`).
@@ -1232,19 +1218,7 @@ holon/packs/react-vite/template/infra/docker/Dockerfile:9 DL3025 warning: Use ar
 <summary>❌ HTML / htmlhint - 357 errors</summary>
 
 ```
-"simple_title" align=center>TrackChanges</div>
-               ^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
-      L80 |<div id="simple_title" align=center>TrackChanges</div>
-                                 ^ The value of attribute [ align ] must be in double quotes. (attr-value-double-quotes)
-      L81 |<div id="simple_subtitle" align=center>Collaborative editing of LaTeX documents.</div>
-               ^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
-      L81 |<div id="simple_subtitle" align=center>Collaborative editing of LaTeX documents.</div>
-                                    ^ The value of attribute [ align ] must be in double quotes. (attr-value-double-quotes)
-      L121 |  <span class="tex_command">&nbsp;&nbsp;\note</span><span class="code">[</span><span class="code_opti...
-                   ^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
-      L121 |...e</span><span class="code">[</span><span class="code_option">editor</span><span class="code">]{The no...
-                                                       ^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
-      L122 |  <br /><span class="tex_command">\annote</span><span class="code">[</span><span class="code_option">...
+n">...
                          ^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
       L122 |...e</span><span class="code">[</span><span class="code_option">editor</span><span class="code">]{Text t...
                                                        ^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
@@ -1531,9 +1505,9 @@ holon/packs/react-vite/template/infra/docker/Dockerfile:9 DL3025 warning: Use ar
 
    Config loaded: egolint/.config/lint/html/htmlhint.json
 
-Scanned 17 files, found 357 errors in 12 files (96 ms)
+Scanned 17 files, found 357 errors in 12 files (98 ms)
 
-(Truncated to last 24242 characters out of 67198)
+(Truncated to last 22857 characters out of 67198)
 ```
 
 </details>
@@ -1654,23 +1628,10 @@ Unexpected token "/"
 </details>
 
 <details>
-<summary>❌ SPELL / lychee - 190 errors</summary>
+<summary>❌ SPELL / lychee - 193 errors</summary>
 
 ```
-ect
-[ERROR] file://holon/packs/readme/templates/profile/%7B%7BWRITING_URL_TWO%7D%7D (at 215:3) | File not found. Check if file exists and path is correct
-[ERROR] file://holon/packs/readme/templates/profile/assets/generated/activity-dark.svg (at 206:58) | File not found. Check if file exists and path is correct
-[ERROR] file://holon/packs/readme/templates/profile/assets/generated/activity-light.svg (at 207:59) | File not found. Check if file exists and path is correct
-[ERROR] file://holon/packs/readme/templates/profile/assets/generated/activity-light.svg (at 208:15) | File not found. Check if file exists and path is correct
-[ERROR] file://holon/packs/readme/templates/profile/assets/profile/banner-dark.svg (at 26:58) | File not found. Check if file exists and path is correct
-[ERROR] file://holon/packs/readme/templates/profile/assets/profile/banner-light.svg (at 27:59) | File not found. Check if file exists and path is correct
-[ERROR] file://holon/packs/readme/templates/profile/assets/profile/banner-light.svg (at 28:15) | File not found. Check if file exists and path is correct
-
-Errors in holon/packs/readme/templates/project/README.md
-[ERROR] file://holon/packs/readme/templates/project/%7B%7BACKNOWLEDGMENT_ONE_URL%7D%7D (at 359:3) | File not found. Check if file exists and path is correct
-[ERROR] file://holon/packs/readme/templates/project/%7B%7BACKNOWLEDGMENT_TWO_URL%7D%7D (at 360:3) | File not found. Check if file exists and path is correct
-[ERROR] file://holon/packs/readme/templates/project/%7B%7BARCHITECTURE_PATH%7D%7D (at 234:32) | File not found. Check if file exists and path is correct
-[ERROR] file://holon/packs/readme/templates/project/%7B%7BCHANGELOG_PATH%7D%7D (at 235:28) | File not found. Check if file exists and path is correct
+/readme/templates/project/%7B%7BCHANGELOG_PATH%7D%7D (at 235:28) | File not found. Check if file exists and path is correct
 [ERROR] file://holon/packs/readme/templates/project/%7B%7BDEMO_URL%7D%7D (at 51:1) | File not found. Check if file exists and path is correct
 [ERROR] file://holon/packs/readme/templates/project/%7B%7BDOCUMENTATION_URL_OR_RELATIVE_PATH%7D%7D (at 44:1) | File not found. Check if file exists and path is correct
 [ERROR] file://holon/packs/readme/templates/project/%7B%7BDOCUMENTATION_URL_OR_RELATIVE_PATH%7D%7D (at 47:31) | File not found. Check if file exists and path is correct
@@ -1728,17 +1689,17 @@ Errors in schemas/staging-removal-receipts.v1.schema.json
 ---------------------
 
 Host: github.com
-  Total requests: 476
-  Successful: 460 (96.6%)
+  Total requests: 489
+  Successful: 473 (96.7%)
   Client errors (4xx): 16
-  Median response time: 460ms
-  Cache hit rate: 34.7%
-  Cache hits: 165, misses: 311
+  Median response time: 444ms
+  Cache hit rate: 34.2%
+  Cache hits: 167, misses: 322
 
 Host: json.schemastore.org
   Total requests: 99
   Successful: 99 (100.0%)
-  Median response time: 70ms
+  Median response time: 155ms
   Cache hit rate: 88.9%
   Cache hits: 88, misses: 11
 
@@ -1746,7 +1707,7 @@ Host: megalinter.io
   Total requests: 75
   Successful: 74 (98.7%)
   Client errors (4xx): 1
-  Median response time: 92ms
+  Median response time: 161ms
   Cache hit rate: 5.3%
   Cache hits: 4, misses: 71
 
@@ -1754,7 +1715,7 @@ Host: raw.githubusercontent.com
   Total requests: 39
   Successful: 38 (97.4%)
   Client errors (4xx): 1
-  Median response time: 58ms
+  Median response time: 102ms
   Cache hit rate: 30.8%
   Cache hits: 12, misses: 27
 
@@ -1762,21 +1723,21 @@ Host: egohygiene.github.io
   Total requests: 26
   Successful: 19 (73.1%)
   Client errors (4xx): 7
-  Median response time: 60ms
+  Median response time: 182ms
   Cache hit rate: 61.5%
   Cache hits: 16, misses: 10
 
 Host: img.shields.io
   Total requests: 21
   Successful: 21 (100.0%)
-  Median response time: 151ms
+  Median response time: 187ms
   Cache hit rate: 4.8%
   Cache hits: 1, misses: 20
 
 Host: json-schema.org
   Total requests: 19
   Successful: 19 (100.0%)
-  Median response time: 74ms
+  Median response time: 77ms
   Cache hit rate: 94.7%
   Cache hits: 18, misses: 1
 
@@ -1784,7 +1745,7 @@ Host: creativecommons.org
   Total requests: 15
   Successful: 14 (93.3%)
   Client errors (4xx): 1
-  Median response time: 86ms
+  Median response time: 257ms
   Cache hit rate: 66.7%
   Cache hits: 10, misses: 5
 
@@ -1792,28 +1753,28 @@ Host: egohygiene.io
   Total requests: 13
   Successful: 7 (53.8%)
   Client errors (4xx): 6
-  Median response time: 27ms
+  Median response time: 91ms
   Cache hit rate: 53.8%
   Cache hits: 7, misses: 6
 
 Host: taskfile.dev
   Total requests: 12
   Successful: 12 (100.0%)
-  Median response time: 54ms
+  Median response time: 92ms
   Cache hit rate: 75.0%
   Cache hits: 9, misses: 3
 
 Host: www.schemastore.org
   Total requests: 11
   Successful: 11 (100.0%)
-  Median response time: 61ms
+  Median response time: 108ms
   Cache hit rate: 36.4%
   Cache hits: 4, misses: 7
 
 Host: www.overleaf.com
   Total requests: 11
   Successful: 11 (100.0%)
-  Median response time: 55ms
+  Median response time: 123ms
   Cache hit rate: 9.1%
   Cache hits: 1, misses: 10
 
@@ -1821,56 +1782,56 @@ Host: docs.github.com
   Total requests: 10
   Successful: 8 (80.0%)
   Client errors (4xx): 2
-  Median response time: 38ms
+  Median response time: 127ms
   Cache hit rate: 20.0%
   Cache hits: 2, misses: 8
 
 Host: sourceforge.net
   Total requests: 9
   Successful: 9 (100.0%)
-  Median response time: 434ms
+  Median response time: 305ms
   Cache hit rate: 55.6%
   Cache hits: 5, misses: 4
 
 Host: scripts.sil.org
   Total requests: 9
   Successful: 9 (100.0%)
-  Median response time: 265ms
+  Median response time: 547ms
   Cache hit rate: 88.9%
   Cache hits: 8, misses: 1
 
 Host: i.creativecommons.org
   Total requests: 8
   Successful: 8 (100.0%)
-  Median response time: 56ms
+  Median response time: 148ms
   Cache hit rate: 87.5%
   Cache hits: 7, misses: 1
 
 Host: www.latextemplates.com
   Total requests: 7
   Successful: 7 (100.0%)
-  Median response time: 89ms
+  Median response time: 134ms
   Cache hit rate: 42.9%
   Cache hits: 3, misses: 4
-
-Host: sflogo.sourceforge.net
-  Total requests: 6
-  Successful: 6 (100.0%)
-  Median response time: 127ms
-  Cache hit rate: 66.7%
-  Cache hits: 4, misses: 2
 
 Host: jdujava.github.io
   Total requests: 6
   Successful: 6 (100.0%)
-  Median response time: 77ms
+  Median response time: 168ms
   Cache hit rate: 50.0%
   Cache hits: 3, misses: 3
+
+Host: sflogo.sourceforge.net
+  Total requests: 6
+  Successful: 6 (100.0%)
+  Median response time: 133ms
+  Cache hit rate: 66.7%
+  Cache hits: 4, misses: 2
 
 Host: www.latex-project.org
   Total requests: 6
   Successful: 6 (100.0%)
-  Median response time: 99ms
+  Median response time: 708ms
   Cache hit rate: 50.0%
   Cache hits: 3, misses: 3
 
@@ -1878,30 +1839,53 @@ Host: git-scm.com
   Total requests: 5
   Successful: 4 (80.0%)
   Client errors (4xx): 1
-  Median response time: 53ms
+  Median response time: 121ms
   Cache hit rate: 40.0%
   Cache hits: 2, misses: 3
+
+Host: www.fontawesome.io
+  Total requests: 4
+  Successful: 4 (100.0%)
+  Median response time: 528ms
+  Cache hit rate: 75.0%
+  Cache hits: 3, misses: 1
 
 Host: registry.npmjs.org
   Total requests: 4
   Successful: 3 (75.0%)
   Client errors (4xx): 1
-  Median response time: 127ms
+  Median response time: 135ms
   Cache hit rate: 25.0%
   Cache hits: 1, misses: 3
 
+Host: www.nongnu.org
+  Total requests: 4
+  Successful: 0 (0.0%)
+  Rate limited: 4 (429 Too Many Requests)
+  Median response time: 342ms
+
 Host: api.github.com
   Total requests: 4
-  Successful: 3 (75.0%)
-  Client errors (4xx): 1
-  Median response time: 100ms
+  Successful: 0 (0.0%)
+  Client errors (4xx): 4
+  Median response time: 15ms
 
-Host: www.fontawesome.io
-  Total requests: 4
-  Successful: 4 (100.0%)
-  Median response time: 113ms
-  Cache hit rate: 75.0%
-  Cache hits: 3, misses: 1
+Host: i.imgur.com
+  Total requests: 3
+  Successful: 3 (100.0%)
+  Median response time: 163ms
+
+Host: dart.dev
+  Total requests: 3
+  Successful: 3 (100.0%)
+  Median response time: 96ms
+
+Host: www.checkov.io
+  Total requests: 3
+  Successful: 3 (100.0%)
+  Median response time: 139ms
+  Cache hit rate: 33.3%
+  Cache hits: 1, misses: 2
 
 Host: www.apostrophiclab.com
   Total requests: 3
@@ -1909,185 +1893,160 @@ Host: www.apostrophiclab.com
   Cache hit rate: 75.0%
   Cache hits: 3, misses: 1
 
-Host: pypi.org
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 8ms
-
-Host: www.checkov.io
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 43ms
-  Cache hit rate: 33.3%
-  Cache hits: 1, misses: 2
-
-Host: i.imgur.com
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 82ms
-
 Host: api.star-history.com
   Total requests: 3
-  Successful: 1 (33.3%)
-  Client errors (4xx): 2
-  Median response time: 348ms
+  Successful: 2 (66.7%)
+  Client errors (4xx): 1
+  Median response time: 561ms
   Cache hit rate: 33.3%
   Cache hits: 1, misses: 2
-
-Host: www.apache.org
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 36ms
-  Cache hit rate: 33.3%
-  Cache hits: 1, misses: 2
-
-Host: dart.dev
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 7ms
-
-Host: vite.dev
-  Total requests: 3
-  Successful: 3 (100.0%)
-  Median response time: 35ms
 
 Host: www.ctan.org
   Total requests: 3
   Successful: 3 (100.0%)
-  Median response time: 549ms
+  Median response time: 865ms
 
-Host: prettier.io
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 299ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
+Host: vite.dev
+  Total requests: 3
+  Successful: 3 (100.0%)
+  Median response time: 98ms
 
-Host: tex.stackexchange.com
-  Total requests: 2
-  Successful: 0 (0.0%)
-  Client errors (4xx): 2
-  Median response time: 99ms
+Host: www.apache.org
+  Total requests: 3
+  Successful: 3 (100.0%)
+  Median response time: 50ms
+  Cache hit rate: 33.3%
+  Cache hits: 1, misses: 2
 
-Host: yamllint.readthedocs.io
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 62ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: paypal.me
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 612ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: www.nongnu.org
-  Total requests: 2
-  Successful: 1 (50.0%)
-  Rate limited: 1 (429 Too Many Requests)
-  Median response time: 78ms
+Host: pypi.org
+  Total requests: 3
+  Successful: 3 (100.0%)
+  Median response time: 77ms
 
 Host: aquasecurity.github.io
   Total requests: 2
   Successful: 1 (50.0%)
   Client errors (4xx): 1
-  Median response time: 46ms
+  Median response time: 143ms
+
+Host: tex.stackexchange.com
+  Total requests: 2
+  Successful: 0 (0.0%)
+  Client errors (4xx): 2
+  Median response time: 115ms
 
 Host: info.arxiv.org
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 89ms
-
-Host: www.vel.nz
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 595ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
+  Median response time: 178ms
 
 Host: en.wikipedia.org
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 144ms
+  Median response time: 115ms
 
-Host: www.cyrius.com
+Host: eslint.org
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 298ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: web.archive.org
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 5965ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: unpkg.com
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 116ms
-
-Host: www.mff.cuni.cz
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 649ms
-
-Host: commons.wikimedia.org
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 44ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: www.sharelatex.com
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 94ms
-
-Host: www.amazon.ca
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 39ms
-
-Host: clang.llvm.org
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 253ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: reuse.software
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 463ms
-
-Host: femto-physique.fr
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 111ms
-  Cache hit rate: 50.0%
-  Cache hits: 1, misses: 1
-
-Host: typedoc.org
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 58ms
+  Median response time: 202ms
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
 
 Host: arxiv.org
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 59ms
+  Median response time: 89ms
 
-Host: eslint.org
+Host: www.mff.cuni.cz
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 44ms
+  Median response time: 744ms
+
+Host: www.amazon.ca
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 212ms
+
+Host: paypal.me
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 665ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: www.vel.nz
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 550ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: typedoc.org
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 67ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: unpkg.com
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 79ms
+
+Host: www.cyrius.com
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 522ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: www.sharelatex.com
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 253ms
+
+Host: commons.wikimedia.org
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 123ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: clang.llvm.org
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 93ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: oss.anchore.com
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 117ms
+
+Host: femto-physique.fr
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 656ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: yamllint.readthedocs.io
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 68ms
+  Cache hit rate: 50.0%
+  Cache hits: 1, misses: 1
+
+Host: reuse.software
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 885ms
+
+Host: prettier.io
+  Total requests: 2
+  Successful: 2 (100.0%)
+  Median response time: 119ms
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
 
@@ -2095,125 +2054,329 @@ Host: developer.salesforce.com
   Total requests: 2
   Successful: 1 (50.0%)
   Client errors (4xx): 1
-  Median response time: 51ms
+  Median response time: 185ms
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
-
-Host: oss.anchore.com
-  Total requests: 2
-  Successful: 2 (100.0%)
-  Median response time: 141ms
 
 Host: docs.ansible.com
   Total requests: 2
   Successful: 2 (100.0%)
-  Median response time: 140ms
+  Median response time: 114ms
+
+Host: hemingwayapp.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 169ms
+
+Host: cyclonedx.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 112ms
+
+Host: docker.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 86ms
+
+Host: thetechresume.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 549ms
+
+Host: realm.github.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 215ms
 
 Host: resumake.io
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 264ms
+  Median response time: 241ms
 
-Host: fontawesome.com
+Host: docs.stoplight.io
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 34ms
+  Median response time: 253ms
 
-Host: phpstan.org
+Host: licensebuttons.net
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 43ms
+  Median response time: 16ms
 
-Host: autofix.ci
+Host: www.rubyschema.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 106ms
+  Median response time: 163ms
 
-Host: docs.rubocop.org
+Host: api.scorecard.dev
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 200ms
+
+Host: mirrors.ctan.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 65ms
+  Median response time: 630ms
 
-Host: enhancv.com
+Host: openapi.vercel.sh
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 54ms
+  Median response time: 82ms
 
-Host: trufflesecurity.com
+Host: raku.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 131ms
+  Median response time: 1038ms
 
-Host: pnpm.io
+Host: biomejs.dev
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 60ms
+  Median response time: 208ms
 
-Host: kiwiirc.com
+Host: www.indeed.com
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 63ms
+
+Host: securityscorecards.dev
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 404ms
+  Median response time: 201ms
 
-Host: dev.to
+Host: intellij-support.jetbrains.com
   Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 252ms
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 116ms
 
 Host: www.chrisbehr.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 130ms
+  Median response time: 458ms
 
-Host: scancode-toolkit.readthedocs.io
+Host: trufflesecurity.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 309ms
+  Median response time: 619ms
 
-Host: v3.tailwindcss.com
+Host: autofix.ci
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 113ms
+  Median response time: 299ms
 
-Host: pmd.github.io
+Host: debarghyadas.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 49ms
-
-Host: htmlhint.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 138ms
-
-Host: agentskills.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 103ms
+  Median response time: 284ms
 
 Host: www.writelatex.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 139ms
+  Median response time: 231ms
 
-Host: sahiljhawar.in
+Host: developercertificate.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 275ms
+
+Host: latexindentpl.readthedocs.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 354ms
+
+Host: humanstxt.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 813ms
+
+Host: www.paypal.me
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 562ms
+
+Host: goss.rocks
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 246ms
+
+Host: psalm.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 200ms
+
+Host: www.latofonts.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 785ms
+
+Host: www.grammarly.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 322ms
+
+Host: kiwiirc.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 752ms
+
+Host: www.wnd.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 92ms
+
+Host: www.linkedin.com
   Total requests: 1
   Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 75ms
-
-Host: www.hadilaksono.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 95ms
-
-Host: golangci-lint.run
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 52ms
+  Median response time: 247ms
 
 Host: stylelint.io
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 94ms
+  Median response time: 415ms
+
+Host: install.python-poetry.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 92ms
+
+Host: ansible.readthedocs.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 280ms
+
+Host: tug.ctan.org
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 131ms
+
+Host: trivy.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 454ms
+
+Host: agentskills.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 228ms
+
+Host: recodehive.github.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 171ms
+
+Host: checkstyle.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 137ms
+
+Host: htmlhint.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 135ms
+
+Host: golangci-lint.run
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 243ms
+
+Host: osv.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 208ms
+
+Host: rubocop.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 237ms
+
+Host: fontawesome.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 98ms
+
+Host: pnpm.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 108ms
+
+Host: www.businessinsider.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 135ms
+
+Host: www.tylerfinck.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 239ms
+
+Host: dev.to
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 117ms
+
+Host: www.ssw.com.au
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 1377ms
+
+Host: www.hadilaksono.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 240ms
+
+Host: turborepo.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 209ms
+
+Host: pmd.github.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 134ms
+
+Host: v3.tailwindcss.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 132ms
+
+Host: git-lfs.github.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 104ms
+
+Host: google.github.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 123ms
+
+Host: phpstan.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 100ms
+
+Host: api.clearlydefined.io
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 215ms
+
+Host: enhancv.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 84ms
+
+Host: chris48s.github.io
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 150ms
+
+Host: docs.rubocop.org
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 266ms
 
 Host: apostrophiclab.pedroreina.net
   Total requests: 1
@@ -2221,315 +2384,95 @@ Host: apostrophiclab.pedroreina.net
   Cache hit rate: 50.0%
   Cache hits: 1, misses: 1
 
-Host: install.python-poetry.org
+Host: micahrich.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 120ms
+  Median response time: 278ms
 
-Host: rubocop.org
+Host: fonts.google.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 70ms
+  Median response time: 423ms
 
-Host: semver.org
+Host: zizmor.sh
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 36ms
-
-Host: docker.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 75ms
+  Median response time: 168ms
 
 Host: ls-lint.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 157ms
+  Median response time: 270ms
 
-Host: docs.stoplight.io
+Host: rubystyle.guide
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 201ms
+  Median response time: 206ms
 
-Host: www.latofonts.com
+Host: clearlydefined.io
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 388ms
+  Median response time: 169ms
 
-Host: mirrors.ctan.org
+Host: semver.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 510ms
-
-Host: www.ssw.com.au
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 1504ms
-
-Host: micahrich.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 183ms
-
-Host: psalm.dev
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 209ms
-
-Host: debarghyadas.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 351ms
+  Median response time: 45ms
 
 Host: github.blog
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 72ms
-
-Host: realm.github.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 150ms
-
-Host: www.wnd.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 70ms
-
-Host: www.businessinsider.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 129ms
-
-Host: www.linkedin.com
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Median response time: 123ms
-
-Host: thetechresume.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 287ms
-
-Host: img.youtube.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 131ms
-
-Host: www.indeed.com
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 47ms
-
-Host: humanstxt.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 456ms
-
-Host: securityscorecards.dev
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 80ms
-
-Host: git-lfs.github.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 61ms
+  Median response time: 355ms
 
 Host: www.smashingmagazine.com
   Total requests: 1
   Successful: 0 (0.0%)
   Client errors (4xx): 1
-  Median response time: 166ms
+  Median response time: 368ms
 
-Host: www.paypal.me
+Host: sahiljhawar.in
+  Total requests: 1
+  Successful: 0 (0.0%)
+  Client errors (4xx): 1
+  Median response time: 150ms
+
+Host: spec.editorconfig.org
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 828ms
+  Median response time: 271ms
 
-Host: google.github.io
+Host: www.tilburgsciencehub.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 47ms
-
-Host: raku.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 723ms
-
-Host: osv.dev
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 292ms
-
-Host: clearlydefined.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 106ms
-
-Host: protobuf.dev
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 58ms
-
-Host: ansible.readthedocs.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 197ms
+  Median response time: 2118ms
 
 Host: prowritingaid.com
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 283ms
+  Median response time: 122ms
 
-Host: zizmor.sh
+Host: scancode-toolkit.readthedocs.io
   Total requests: 1
   Successful: 1 (100.0%)
-  Median response time: 66ms
+  Median response time: 343ms
+
+Host: img.youtube.com
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 97ms
+
+Host: protobuf.dev
+  Total requests: 1
+  Successful: 1 (100.0%)
+  Median response time: 210ms
 
 Host: www.reddit.com
   Total requests: 1
   Successful: 0 (0.0%)
   Client errors (4xx): 1
-  Median response time: 53ms
-
-Host: rubystyle.guide
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 61ms
-
-Host: recodehive.github.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 98ms
-
-Host: biomejs.dev
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 234ms
-
-Host: api.scorecard.dev
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 189ms
-
-Host: trivy.dev
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 75ms
-
-Host: checkstyle.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 52ms
-
-Host: turborepo.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 144ms
-
-Host: www.rubyschema.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 149ms
-
-Host: cyclonedx.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 154ms
-
-Host: api.clearlydefined.io
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 160ms
-
-Host: openapi.vercel.sh
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 51ms
-
-Host: chris48s.github.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 81ms
-
-Host: latexindentpl.readthedocs.io
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 149ms
-
-Host: goss.rocks
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 163ms
-
-Host: www.tilburgsciencehub.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 578ms
-
-Host: fonts.google.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 240ms
-
-Host: intellij-support.jetbrains.com
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 56ms
-
-Host: www.tylerfinck.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 1388ms
-
-Host: hemingwayapp.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 139ms
-
-Host: tug.ctan.org
-  Total requests: 1
-  Successful: 0 (0.0%)
-  Client errors (4xx): 1
-  Median response time: 300ms
-
-Host: developercertificate.org
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 100ms
-
-Host: www.grammarly.com
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 181ms
-
-Host: licensebuttons.net
-  Total requests: 1
-  Successful: 1 (100.0%)
-  Median response time: 64ms
-
-Host: github
-  Total requests: 0
-  Successful: 0 (100.0%)
+  Median response time: 63ms
 
 Host: www.youtube.com
-  Total requests: 0
-  Successful: 0 (100.0%)
-
-Host: egohygiene.dev
-  Total requests: 0
-  Successful: 0 (100.0%)
-
-Host: 3d.bk.tudelft.nl
-  Total requests: 0
-  Successful: 0 (100.0%)
-
-Host: www.businessinsider.my
   Total requests: 0
   Successful: 0 (100.0%)
 
@@ -2537,7 +2480,23 @@ Host: texdoc.net
   Total requests: 0
   Successful: 0 (100.0%)
 
-Host: x-access-token
+Host: 3d.bk.tudelft.nl
+  Total requests: 0
+  Successful: 0 (100.0%)
+
+Host: web.archive.org
+  Total requests: 0
+  Successful: 0 (100.0%)
+
+Host: www.businessinsider.my
+  Total requests: 0
+  Successful: 0 (100.0%)
+
+Host: github
+  Total requests: 0
+  Successful: 0 (100.0%)
+
+Host: egohygiene.dev
   Total requests: 0
   Successful: 0 (100.0%)
 
@@ -2545,7 +2504,13 @@ Host: 2by22.blog
   Total requests: 0
   Successful: 0 (100.0%)
 
-(Truncated to last 24242 characters out of 243235)
+Host: x-access-token
+  Total requests: 0
+  Successful: 0 (100.0%)
+
+Hint: Encountered rate limit responses. You might be able to work around this by adding `[hosts."www.nongnu.org"]` to the TOML config to adjust the `concurrency` and `request_interval` values.
+
+(Truncated to last 22857 characters out of 247693)
 ```
 
 </details>
@@ -2554,16 +2519,7 @@ Host: 2by22.blog
 <summary>❌ MARKDOWN / markdownlint - 407 errors</summary>
 
 ```
-034/no-bare-urls Bare URL used [Context: "https://github.com/xiazeyu"]
-beacon/.staging/latex/CVs and Resumes/data-science-tech-resume-template/README.md:36:3 error MD034/no-bare-urls Bare URL used [Context: "https://github.com/iamgmujtaba"]
-beacon/.staging/latex/CVs and Resumes/data-science-tech-resume-template/README.md:37:3 error MD034/no-bare-urls Bare URL used [Context: "https://github.com/alejlatorre"]
-beacon/.staging/latex/CVs and Resumes/data-science-tech-resume-template/README.md:41 error MD012/no-multiple-blanks Multiple consecutive blank lines [Expected: 1; Actual: 2]
-beacon/.staging/latex/CVs and Resumes/Deedy-Resume/README.md:12 error MD003/heading-style Heading style [Expected: setext; Actual: atx]
-beacon/.staging/latex/CVs and Resumes/Deedy-Resume/README.md:14:584 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
-beacon/.staging/latex/CVs and Resumes/Deedy-Resume/README.md:18 error MD003/heading-style Heading style [Expected: setext; Actual: atx]
-beacon/.staging/latex/CVs and Resumes/Deedy-Resume/README.md:20 error MD003/heading-style Heading style [Expected: setext; Actual: atx]
-beacon/.staging/latex/CVs and Resumes/Deedy-Resume/README.md:20 error MD022/blanks-around-headings Headings should be surrounded by blank lines [Expected: 1; Actual: 0; Below] [Context: "### OpenFonts"]
-beacon/.staging/latex/CVs and Resumes/Deedy-Resume/README.md:23 error MD003/heading-style Heading style [Expected: setext; Actual: atx]
+Resume/README.md:23 error MD003/heading-style Heading style [Expected: setext; Actual: atx]
 beacon/.staging/latex/CVs and Resumes/Deedy-Resume/README.md:23 error MD022/blanks-around-headings Headings should be surrounded by blank lines [Expected: 1; Actual: 0; Below] [Context: "### MacFonts"]
 beacon/.staging/latex/CVs and Resumes/Deedy-Resume/README.md:26 error MD003/heading-style Heading style [Expected: setext; Actual: atx]
 beacon/.staging/latex/CVs and Resumes/Deedy-Resume/README.md:31 error MD003/heading-style Heading style [Expected: setext; Actual: atx]
@@ -2735,7 +2691,34 @@ docs/integrations/REPOSITORY_INTELLIGENCE.md:112:222 error MD060/table-column-st
 docs/security/dependency-coverage.md:192 error MD012/no-multiple-blanks Multiple consecutive blank lines [Expected: 1; Actual: 2]
 docs/security/dependency-coverage.md:209:1 error MD018/no-missing-space-atx No space after hash on atx style heading [Context: "#113/#79/#51 references, plus ..."]
 
-(Truncated to last 24242 characters out of 55423)
+(Truncated to last 22857 characters out of 55423)
+```
+
+</details>
+
+<details>
+<summary>❌ PYTHON / mypy - 1 error</summary>
+
+```
+WARNING: The directory '/github/home/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Collecting types-PyYAML
+  Downloading types_pyyaml-6.0.12.20261230-py3-none-any.whl.metadata (1.8 kB)
+Downloading types_pyyaml-6.0.12.20261230-py3-none-any.whl (22 kB)
+Installing collected packages: types-PyYAML
+Successfully installed types-PyYAML-6.0.12.20261230
+tests/test_repository_intelligence_workflows.py: note: In class "UniqueKeyLoader":
+tests/test_repository_intelligence_workflows.py:47:87: error: Incompatible
+types in assignment (expression has type
+"dict[str, list[tuple[str, Pattern[str]]]]", base class "BaseResolver" defined
+the type as "dict[str | None, list[tuple[str, Pattern[str]]]]")  [assignment]
+    ...[dict[str, list[tuple[str, re.Pattern[str]]]]] = {}  # type: ignore[mi...
+                                                        ^~
+tests/test_repository_intelligence_workflows.py:47:87: note: Error code "assignment" not covered by "type: ignore" comment
+Installing missing stub packages:
+/venvs/mypy/bin/python3 -m pip install types-PyYAML
+
+
+Found 1 error in 1 file (checked 72 source files)
 ```
 
 </details>
@@ -2928,59 +2911,7 @@ Checking formatting...
 <summary>❌ PYTHON / ruff - 716 errors</summary>
 
 ```
-nals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/trackchanges.py:560:1
-    |
-558 |         self.tex_new = ui_central_widget.text_main.toPlainText()
-559 |         self.text_wait.wakeAll()
-560 |         
-    | ^^^^^^^^
-561 |
-562 |     def addText(self, location, added_text):
-    |
-help: Remove whitespace from blank line
-
-W291 Trailing whitespace
-   --> beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/trackchanges.py:605:33
-    |
-604 |         self.tex_new = ui_central_widget.text_main.toPlainText()
-605 |         self.text_wait.wakeAll()   
-    |                                 ^^^
-606 |
-607 |     def doneDeciding(self):
-    |
-help: Remove trailing whitespace
-
-W291 Trailing whitespace
-   --> beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/trackchanges.py:636:27
-    |
-634 |     # ------------------------------------------------------------------
-635 |
-636 |     def handleError(self): 
-    |                           ^
-637 |         # This should pop up a dialog letting the user know that a general error
-638 |         # was found and asking what action to take.
-    |
-help: Remove trailing whitespace
-
-invalid-syntax: Simple statements must be separated by newlines or semicolons
-   --> beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/trackchanges.py:642:15
-    |
-640 |         self.setStatusText('Error.')
-641 |
-642 |         print 'Encountered error.'
-    |               ^^^^^^^^^^^^^^^^^^^^
-643 |
-644 |         result = self.messageBoxError()
-    |
-
-W291 Trailing whitespace
-   --> beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/trackchanges.py:653:42
-    |
-651 |         raise Error
-652 |
-653 |     def handleTexSyntaxError(self, span): 
-    |                                          ^
-654 |         # This should pop up a dialog letting the user know that a syntax error
+yntax error
 655 |         # was found and asking what action to take.
     |
 help: Remove trailing whitespace
@@ -3517,6 +3448,13 @@ T201 `print` found
 165 |         return 1
     |
 help: Remove `print`
+    |
+163 |         for error in errors:
+    -             print(f"ERROR: {error}", file=sys.stderr)
+164 +             pass
+165 |         return 1
+    |
+note: This is an unsafe fix and may change runtime behavior
 
 T201 `print` found
    --> beacon/scripts/validate_templates.py:167:5
@@ -3528,6 +3466,12 @@ T201 `print` found
 168 |     return 0
     |
 help: Remove `print`
+    |
+166 |
+    -     print("Beacon template validation passed.")
+167 |     return 0
+    |
+note: This is an unsafe fix and may change runtime behavior
 
 INP001 File `beacon/tests/test_templates.py` is part of an implicit namespace package. Add an `__init__.py`.
 --> beacon/tests/test_templates.py:1:1
@@ -3568,11 +3512,19 @@ PT018 Assertion should be broken down into multiple parts
 15 | SPEC.loader.exec_module(VALIDATOR)
    |
 help: Break down assertion into multiple parts
+   |
+12 | SPEC = importlib.util.spec_from_file_location("beacon_validate_templates", VALIDATOR_PATH)
+   - assert SPEC is not None and SPEC.loader is not None
+13 + assert SPEC is not None
+14 + assert SPEC.loader is not None
+15 | VALIDATOR = importlib.util.module_from_spec(SPEC)
+   |
+note: This is an unsafe fix and may change runtime behavior
 
 Found 716 errors.
-[*] 38 fixable with the `--fix` option (4 hidden fixes can be enabled with the `--unsafe-fixes` option).
+[*] 38 fixable with `--fix` (4 unsafe fixes available with `--fix --unsafe-fixes`).
 
-(Truncated to last 24242 characters out of 345935)
+(Truncated to last 22857 characters out of 346950)
 ```
 
 </details>
@@ -3581,42 +3533,7 @@ Found 716 errors.
 <summary>❌ PYTHON / ruff-format - 1 error</summary>
 
 ```
-= "annoteCommand":
-    - 			for s in noteSegments:
-    - 				if s.type != "annotedText":
-    - 					s.hide()
-    - 	
-    - 	def keepAddedText(self, addSegments):
-    - 		"""keeps the added text of an \add command:
-    - 		   hide all elements except for newText"""
-    - 		for s in addSegments:
-    - 			if s.type in ("addCommand", "initials", "startBrace", "endBrace"):
-    - 				s.hide()
-    - 	
-    - 	def removeAddedText(self, addSegments):
-    - 		"""removes the added text of an \add command: hide all elements"""
-    - 		for s in addSegments:
-    - 			s.hide()
-    - 	
-    - 	def removeRemovedText(self, removeSegments):
-    - 		"""removes the text -> remove all segments ..."""
-    - 		for s in removeSegments:
-    - 			s.hide()
-    - 	
-    - 	def keepRemovedText(self, removeSegments):
-    - 		"""removes the command but leaves the element removedText ..."""
-    - 		for s in removeSegments:
-    - 			if s.type in ("removeCommand", "initials", "startBrace", "endBrace"):
-    - 				s.hide()
-    - 	
-    - 	def keepNewText(self, changeSegments):
-    - 		"""keeps only the new text of a change command: removes all but the newText segment"""
-    - 		for s in changeSegments:
-    - 			if s.type in ("changeCommand", "initials", "originalText", "startBrace", "endBrace"):
-    - 				s.hide()
-    - 	
-    - 	def keepOriginalText(self, changeSegments):
-    - 		"""keeps only the original text of a change command: removes all but the originalText segment"""
+nal text of a change command: removes all but the originalText segment"""
     - 		for s in changeSegments:
     - 			if s.type in ("changeCommand", "initials", "newText", "startBrace", "endBrace"):
     - 				s.hide()
@@ -4104,7 +4021,7 @@ unformatted: File would be reformatted
 
 5 files would be reformatted, 75 files already formatted
 
-(Truncated to last 24242 characters out of 27705)
+(Truncated to last 22857 characters out of 27705)
 ```
 
 </details>
@@ -4113,7 +4030,72 @@ unformatted: File would be reformatted
 <summary>❌ REPOSITORY / secretlint - 1 error</summary>
 
 ```
-[secretlint] Timed out after 300 seconds and was killed (LINTER_TIMEOUT_SECONDS (default)=300). Partial output above if any. If this repository legitimately needs more time, increase the value with REPOSITORY_SECRETLINT_TIMEOUT_SECONDS or LINTER_TIMEOUT_SECONDS (0 disables the timeout); a timeout with very low CPU usage usually means an I/O stall (e.g. workspace bind-mounted from Windows into a WSL2-backed container engine).
+.staging/.github/skills/mcp-security-audit/SKILL.md
+  102:19  error  [PostgreSQLConnection] found PostgreSQL connection string: *************************************************  @secretlint/secretlint-rule-preset-recommend > @secretlint/secretlint-rule-database-connection-string
+
+✖ 1 problem (1 error, 0 warnings, 0 infos)
+```
+
+</details>
+
+<details>
+<summary>❌ BASH / shfmt - 1 error</summary>
+
+```
+diff docs/foundation/editorconfig/pilot.sh.orig docs/foundation/editorconfig/pilot.sh
+--- docs/foundation/editorconfig/pilot.sh.orig
++++ docs/foundation/editorconfig/pilot.sh
+@@ -33,9 +33,9 @@
+ printf 'root = true\n\n[*]\nindent_size = 8\n' >"$tmp/prior"
+ cat "$tmp/prior" "$tmp/local" >.editorconfig
+ update() {
+-	cat "$1" "$tmp/local" | cmp - .editorconfig
+-	cat "$tmp/baseline" "$tmp/local" >.editorconfig
+-	cmp "$tmp/nested" samples/child/.editorconfig
++  cat "$1" "$tmp/local" | cmp - .editorconfig
++  cat "$tmp/baseline" "$tmp/local" >.editorconfig
++  cmp "$tmp/nested" samples/child/.editorconfig
+ }
+ update "$tmp/prior"
+ update "$tmp/baseline"
+@@ -42,14 +42,14 @@
+ cat "$tmp/baseline" "$tmp/local" | cmp - .editorconfig
+ 
+ check() {
+-	local file=$1 line=$2
+-	shift 2
+-	editorconfig "$PWD/$file" >"$tmp/properties"
+-	for value in charset=utf-8 insert_final_newline=true "end_of_line=$line" "$@"; do
+-		grep -Fxq "$value" "$tmp/properties"
+-	done
+-	test "$(git check-attr eol -- "$file")" = "$file: eol: $line"
+-	printf 'verified %s\n' "$file"
++  local file=$1 line=$2
++  shift 2
++  editorconfig "$PWD/$file" >"$tmp/properties"
++  for value in charset=utf-8 insert_final_newline=true "end_of_line=$line" "$@"; do
++    grep -Fxq "$value" "$tmp/properties"
++  done
++  test "$(git check-attr eol -- "$file")" = "$file: eol: $line"
++  printf 'verified %s\n' "$file"
+ }
+ check README.md lf indent_size=2 trim_trailing_whitespace=false max_line_length=off
+ check docs/foundation/gitignore/README.md lf indent_size=2 trim_trailing_whitespace=false
+@@ -70,10 +70,10 @@
+ git ls-files --eol >"$tmp/eol"
+ test "$(grep -c '^i/lf[[:space:]]' "$tmp/eol")" -eq 23
+ git ls-files '*.md' '*.json' | while IFS= read -r file; do
+-	prettier --config "$tmp/prettier.mjs" "$file" >"$tmp/output"
+-	if ! cmp -s "$file" "$tmp/output"; then
+-		printf 'format review: %s\n' "$file"
+-	fi
++  prettier --config "$tmp/prettier.mjs" "$file" >"$tmp/output"
++  if ! cmp -s "$file" "$tmp/output"; then
++    printf 'format review: %s\n' "$file"
++  fi
+ done
+ printf '{\n"topic":1\n}\n' | prettier --config "$tmp/prettier.mjs" --stdin-filepath fixture.json --no-editorconfig >"$tmp/json"
+ grep -Fxq '  "topic": 1' "$tmp/json"
 ```
 
 </details>
@@ -4122,15 +4104,7 @@ unformatted: File would be reformatted
 <summary>❌ CSS / stylelint - 335 errors</summary>
 
 ```
-color-function-alias-notation
-  382:15  ✖  Expected modern color-function notation                                                                                       color-function-notation
-  382:35  ✖  Expected "0.1" to be "10%"                                                                                                    alpha-value-notation
-  385:1   ✖  Expected class selector ".status-badge--success" to be kebab-case                                                             selector-class-pattern
-  394:1   ✖  Expected selector ".product-card h3 a" to come before selector ".primary-navigation a:hover", at line 108                     no-descending-specificity
-  407:15  ✖  Expected "rgba" to be "rgb"                                                                                                   color-function-alias-notation
-  407:15  ✖  Expected modern color-function notation                                                                                       color-function-notation
-  407:35  ✖  Expected "0.025" to be "2.5%"                                                                                                 alpha-value-notation
-  423:1   ✖  Expected selector ".prose-page p" to come before selector ".page-intro > .container > p:not(.eyebrow)", at line 422           no-descending-specificity
+pecificity
   441:1   ✖  Expected class selector ".product-detail__media" to be kebab-case                                                             selector-class-pattern
   448:1   ✖  Expected class selector ".product-detail__media" to be kebab-case                                                             selector-class-pattern
   459:1   ✖  Expected class selector ".product-detail__description" to be kebab-case                                                       selector-class-pattern
@@ -4334,100 +4308,7 @@ notebooks/jupyter/themes/@jupyterlab/theme-light-extension/index.css
 ✖ 335 problems (335 errors, 0 warnings)
   155 errors potentially fixable with the "--fix" option.
 
-(Truncated to last 24242 characters out of 42611)
-```
-
-</details>
-
-<details>
-<summary>❌ REPOSITORY / trufflehog - 1 error</summary>
-
-```
-🐷🔑🐷  TruffleHog. Unearth your secrets. 🐷🔑🐷
-
-2026-12-23T12:42:08Z	info-0	trufflehog	running source	{"source_manager_worker_id": "zNRZ7", "with_units": true}
-✅ Found verified result 🐷🔑
-Detector Type: Lob
-Decoder Type: PLAIN
-Raw result: test_commit_tools_share_the_emoji_policy
-Environment: test
-File: egolint/.config/security/trufflehog/.trufflehogignore
-Line: 36
-Analyze: Run `trufflehog analyze` to analyze this key's permissions
-
-✅ Found verified result 🐷🔑
-Detector Type: Lob
-Decoder Type: PLAIN
-Raw result: test_selected_profile_requires_its_files
-Environment: test
-File: tests/test_local_ci_consumer.py
-Line: 170
-Analyze: Run `trufflehog analyze` to analyze this key's permissions
-
-✅ Found verified result 🐷🔑
-Detector Type: Lob
-Decoder Type: PLAIN
-Raw result: test_full_profile_selection_is_versioned
-Environment: test
-File: tests/test_identity_integration.py
-Line: 64
-Analyze: Run `trufflehog analyze` to analyze this key's permissions
-
-✅ Found verified result 🐷🔑
-Detector Type: Lob
-Decoder Type: PLAIN
-Raw result: test_public_probe_requires_bounded_bytes
-Environment: test
-File: tests/test_repository_intelligence_publication.py
-Line: 436
-Analyze: Run `trufflehog analyze` to analyze this key's permissions
-
-✅ Found verified result 🐷🔑
-Detector Type: Lob
-Decoder Type: PLAIN
-Raw result: test_renaming_does_not_transfer_approval
-Environment: test
-File: tests/test_staging_diff_gate.py
-Line: 156
-Analyze: Run `trufflehog analyze` to analyze this key's permissions
-
-✅ Found verified result 🐷🔑
-Detector Type: Lob
-Decoder Type: PLAIN
-Raw result: test_only_synthetic_tag_dates_may_change
-Environment: test
-File: tests/test_repository_intelligence_rollback.py
-Line: 126
-Analyze: Run `trufflehog analyze` to analyze this key's permissions
-
-✅ Found verified result 🐷🔑
-Detector Type: Lob
-Decoder Type: HTML
-Raw result: test_only_synthetic_tag_dates_may_change
-Environment: test
-File: tests/test_repository_intelligence_rollback.py
-Line: 124
-Analyze: Run `trufflehog analyze` to analyze this key's permissions
-
-✅ Found verified result 🐷🔑
-Detector Type: Lob
-Decoder Type: PLAIN
-Raw result: test_summary_json_covers_the_file_ledger
-Environment: test
-File: tests/test_staging_home_audit.py
-Line: 106
-Analyze: Run `trufflehog analyze` to analyze this key's permissions
-
-✅ Found verified result 🐷🔑
-Detector Type: Lob
-Decoder Type: PLAIN
-Raw result: test_ledger_records_deletion_gate_fields
-Environment: test
-File: tests/test_staging_home_audit.py
-Line: 98
-Analyze: Run `trufflehog analyze` to analyze this key's permissions
-
-2026-12-23T12:42:14Z	info-0	trufflehog	finished scanning	{"chunks": 6690, "bytes": 49555121, "verified_secrets": 9, "unverified_secrets": 0, "scan_duration": "6.297617277s", "trufflehog_version": "3.96.0", "verification_caching": {"Hits":0,"Misses":23,"HitsWasted":0,"AttemptsSaved":0,"VerificationTimeSpentMS":1826}}
+(Truncated to last 22857 characters out of 42611)
 ```
 
 </details>
@@ -4441,12 +4322,32 @@ Analyze: Run `trufflehog analyze` to analyze this key's permissions
 assets/identity/packages/metadata/package.json#/types must be string
 
 ✖ schema is invalid: data/properties/functions/patternProperties/^.{1,256}$/properties/triggers/items/oneOf/1/properties/retryAfterSeconds must have property minimum when property exclusiveMinimum is present, data/properties/functions/patternProperties/^.{1,256}$/properties/triggers/items/oneOf/1/properties/retryAfterSeconds/exclusiveMinimum must be boolean, data/properties/functions/patternProperties/^.{1,256}$/properties/triggers/items must be array, data/properties/functions/patternProperties/^.{1,256}$/properties/triggers/items must match a schema in anyOf, data/properties/functions/patternProperties/^.{1,256}$/properties/experimentalTriggers/items/oneOf/1/properties/retryAfterSeconds must have property minimum when property exclusiveMinimum is present, data/properties/functions/patternProperties/^.{1,256}$/properties/experimentalTriggers/items/oneOf/1/properties/retryAfterSeconds/exclusiveMinimum must be boolean, data/properties/functions/patternProperties/^.{1,256}$/properties/experimentalTriggers/items must be array, data/properties/functions/patternProperties/^.{1,256}$/properties/experimentalTriggers/items must match a schema in anyOf, data/properties/services/additionalProperties must be boolean, data/properties/services/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/triggers/items/oneOf/1/properties/retryAfterSeconds must have property minimum when property exclusiveMinimum is present, data/properties/services/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/triggers/items/oneOf/1/properties/retryAfterSeconds/exclusiveMinimum must be boolean, data/properties/services/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/triggers/items must be array, data/properties/services/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/triggers/items must match a schema in anyOf, data/properties/services/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/experimentalTriggers/items/oneOf/1/properties/retryAfterSeconds must have property minimum when property exclusiveMinimum is present, data/properties/services/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/experimentalTriggers/items/oneOf/1/properties/retryAfterSeconds/exclusiveMinimum must be boolean, data/properties/services/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/experimentalTriggers/items must be array, data/properties/services/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/experimentalTriggers/items must match a schema in anyOf, data/properties/services/additionalProperties must match a schema in anyOf, data/properties/experimentalServicesV2/additionalProperties must be boolean, data/properties/experimentalServicesV2/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/triggers/items/oneOf/1/properties/retryAfterSeconds must have property minimum when property exclusiveMinimum is present, data/properties/experimentalServicesV2/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/triggers/items/oneOf/1/properties/retryAfterSeconds/exclusiveMinimum must be boolean, data/properties/experimentalServicesV2/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/triggers/items must be array, data/properties/experimentalServicesV2/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/triggers/items must match a schema in anyOf, data/properties/experimentalServicesV2/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/experimentalTriggers/items/oneOf/1/properties/retryAfterSeconds must have property minimum when property exclusiveMinimum is present, data/properties/experimentalServicesV2/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/experimentalTriggers/items/oneOf/1/properties/retryAfterSeconds/exclusiveMinimum must be boolean, data/properties/experimentalServicesV2/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/experimentalTriggers/items must be array, data/properties/experimentalServicesV2/additionalProperties/properties/functions/patternProperties/^.{1,256}$/properties/experimentalTriggers/items must match a schema in anyOf, data/properties/experimentalServicesV2/additionalProperties must match a schema in anyOf
+
+✖ Failed fetching https://json-schema.org/draft-07/schema
+<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src &#39;none&#39;; script-src &#39;nonce-0EG2yddqrfuSS34W70CcUf&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv="refresh" content="360"></head><body><div class="main-wrapper" role="main"><div class="main-content"><noscript><div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce="0EG2yddqrfuSS34W70CcUf">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'CunHpXignXOihjSzzmGiknW1zeqNsjJJElY0MH_gX30PWjyeoOF6u_fMjeNZWKrIc6yPOugGTBhRYH69dtK-N5q7SHQYaWMeezyrmhY3NXr1HlPf5ZEnAIzDhTfJITO7',cITimeS: '1798636110',cN: '0EG2yddqrfuSS34W70CcUf',cRay: 'a721460928f7b024',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:"/draft-07/schema?__cf_chl_tk=ChNIYDGBBXOmGv0Mrr_U4cnVD-OlmThYCWujzRo-zY5FCA_fSeupe40rp-61xRwvSsoBSlmqYpoPcdr7zEZvrzh5URYBocGo0WwJJzJ71lj4TIQ6autqL3owL-gG5qbxdwoWvJtOoE5XcIz8BNFEjkKjoSYLmC8JxswLep-mApOcTLsPDA",cvId: '3',cZone: 'json-schema.org',fa:"/draft-07/schema?__cf_chl_f_tk=ChNIYDGBBXOmGv0Mrr_U4cnVD-OlmThYCWujzRo-zY5FCA_fSeupe40rp-61xRwvSsoBSlmqYpoPcdr7zEZvrzh5URYBocGo0WwJJzJ71lj4TIQ6autqL3owL-gG5qbxdwoWvJtOoE5XcIz8BNFEjkKjoSYLmC8JxswLep-mApOcTLsPDA",md: 'CrMcd1nKrjs157orHyDTbjQjzzXNIJegL_ZmgLXvsyPCBb_TtTIJ3uJeUZFmBwHqdW2Lm--fQm9E_PzDi4u2kbwlY8PZKmEl5Cmiq02nngz2Dt7KMBGU0aih6N9o_qaZTFMAf7UZH-vg2vHVcTowkmLSxkxReY0G5vkw_hgALOua1AHAeTekK2L-zaKaQptG9W5yVYa8W1BlKzIg9Yf1WI1XQFsBM_z4SnTJSdUtWj3SJz7HSMJnH1FzdXgkBw4wO2L738h1vLHe9MBGO1yX-Sg6kE8PxxHVNrduhXLc6pwf4Y2xDgy3XEPLKgXyBfgLHn4IjDx7AUZVZBZrCAvmjpPXCKL7ymius0mkndSSDleT-2yRs0mJN0Og8Pef73SFVFodiQFutrhqmOo_q4nv0SFNknvFugNXt-Qs4jhdQfIs8IlDht9FOOe306J9_aX2R3eY5oYZl72OBItInWVVp056nfi6VuKvmAHCX1FEHzKvE5-hfx8nC5AbRIvMToa2tYrcAG_KFlSYM3Mr5zdKY-5KBkcMS3ZoVDaiKEFp8G8tf2moyCJqcwWo2RWddzaS7ASE2NVmN-MX_ixi',mdrd: 'ClympFCWGNgfgYJUC3ilmFrEwT1gA5dsN-9Vht7vYc6W0UVOArHrXwoxk8jwMux5Mdyr5hS0l7INPXBMR14waq4Iws2YbPaFEv6j9PRpRqd9zznE0Oh0cDalmjm0tJpozerfNKx3kNIhi7uiY29-4UjOpZ0av3LHsZHNVgkiALwfCrAAPMsixGPvHBt80_gzwmCKDNKNjsa-033F46rXuSeKRi_wbd4dXoWuN6NmFPTM6Njr4A0dfiCw4jCe-WnADzirpGO4DznNOlUKi1NKVAONVcp4yg-IPwS1RtvnkXHjWv-Mjt5-Sga-_HTSNMosWbqfbbCz2evIePKCnCI',};var a = document.createElement('script');a.nonce = '0EG2yddqrfuSS34W70CcUf';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a721460928f7b024';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,"/draft-07/schema?__cf_chl_rt_tk=ChNIYDGBBXOmGv0Mrr_U4cnVD-OlmThYCWujzRo-zY5FCA_fSeupe40rp-61xRwvSsoBSlmqYpoPcdr7zEZvrzh5URYBocGo0WwJJzJ71lj4TIQ6autqL3owL-gG5qbxdwoWvJtOoE5XcIz8BNFEjkKjoSYLmC8JxswLep-mApOcTLsPDA"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>
+
+✖ Failed fetching https://json-schema.org/draft-07/schema
+<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src &#39;none&#39;; script-src &#39;nonce-y9hfCtV48kCcqGliwcgG5S&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv="refresh" content="360"></head><body><div class="main-wrapper" role="main"><div class="main-content"><noscript><div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce="y9hfCtV48kCcqGliwcgG5S">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'CneW2vvLoGEs2yskh9-FZIKSRKhvgtVQr24PbsRetuSlVSc9LWyqwjfmQS5tkVVT0ef6Isiuh4c5pC2BOVMXhBmx2wyg1HgiWkJA8GTkXZQM1adpagsbBGKIO0driZEh',cITimeS: '1798636138',cN: 'y9hfCtV48kCcqGliwcgG5S',cRay: 'a72146b87b256c24',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:"/draft-07/schema?__cf_chl_tk=CkBbldnpteH6mKh5REbwKThnn2dUrr-8IzH3l9EPzgE4dUbI2XsBRjUAXy5OMPbHx9n7poha_xypbLK1Cf2yBcqbtGCzOX7Vp7GkuwmDrIzs7CdrpVAuVwkLfadnOXMYwHm6TmiKydGQULl6sRVnM_dNmrdGi4kNRRSWHrmW5PvghZJSnA",cvId: '3',cZone: 'json-schema.org',fa:"/draft-07/schema?__cf_chl_f_tk=CkBbldnpteH6mKh5REbwKThnn2dUrr-8IzH3l9EPzgE4dUbI2XsBRjUAXy5OMPbHx9n7poha_xypbLK1Cf2yBcqbtGCzOX7Vp7GkuwmDrIzs7CdrpVAuVwkLfadnOXMYwHm6TmiKydGQULl6sRVnM_dNmrdGi4kNRRSWHrmW5PvghZJSnA",md: 'ClV7lgC8uKHv6dNMgEfYrh_mFUophxPcX0eymitTpZAZyaUA7M9J4ckCPfCsB8q_LL6hsrtN5Iye-LJB_pCdnff2upzSacqoWioeU_HbaXNibgrOIS9ob9_YOKJ3JLPbds1TOdkG21uZlatv-lAh1m9xMej_r9_oeZ45P5v-2EWwcGIeOdd397tzErjWT7qYkd-IPYlPX7wwhJJ4NMahac6h_T3GUapeEbCeTXWS-5yrHqhJO9Tl4eZKOyprJVmds8p2h0UBFW1-Udb4jn8Vn94jlC4f1D6SRHO3iFv3rO_cARAB6om2tILgwQl_UZ8bwu7nL-YpdF3JNjNQKOrvUfZ4fw-RXuYk0i61lhdbk12RlpJL-jXs52abGheKTF6nt0F1TXI-a4EhUsbMaLlBQRTFLw4Jf22U0yIqKr7BMO8EpK2h8un9D8gmRvEYNP_2b8cJGkX4orlHVoLFJC02a_DYVnf6dCyW4UGv0J_dRu-W-pdAjknCbsrEhgqis5qMh4pMMF_z3POZzlhm7nMcXl58DAB1jxkA5ARxf8I1XOSS97hfPMROan500n8mqos05uYucY0nAEVLVEcLJ59d5SE',mdrd: 'Coo429SN2JUeuhNZBYYDRkizol98v3fvkt0lsS1DEl3IMj5cMPVXhWKhlFfQ3gJtEsOaw1-T4XsxebD8_-uR3jqfhN2dSjX2bCeT5D1wV8w96_N7iEll802r9dL6V3aLtYFDEJhX-oJHhbMCxMjrN4yGf7kV4UxXRn1yDmYmwmOlUrQr_EWgYkOKlwgH-5UGEKWL-Nu4FwvDrCflBrCct9I_5XzkT9lT6AuUc2tdydz5Rlyqwm4UphSGH75VdpbMOVp0kPmMHfvdVGo22ag8Tj-Jtszp-nZudKjtfkjVfGU9w_WWdHLxhPcaU0tHmMYiX6qst1kZZYnd4mfMthU',};var a = document.createElement('script');a.nonce = 'y9hfCtV48kCcqGliwcgG5S';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a72146b87b256c24';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,"/draft-07/schema?__cf_chl_rt_tk=CkBbldnpteH6mKh5REbwKThnn2dUrr-8IzH3l9EPzgE4dUbI2XsBRjUAXy5OMPbHx9n7poha_xypbLK1Cf2yBcqbtGCzOX7Vp7GkuwmDrIzs7CdrpVAuVwkLfadnOXMYwHm6TmiKydGQULl6sRVnM_dNmrdGi4kNRRSWHrmW5PvghZJSnA"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>
 ```
 
 </details>
 
 <details>
-<summary>❌ YAML / yamllint - 215 errors</summary>
+<summary>❌ YAML / v8r - 1 error</summary>
+
+```
+✖ docs/foundation/ofs/benchmarks/editorconfig/tasks/baseline.yaml is invalid
+
+docs/foundation/ofs/benchmarks/editorconfig/tasks/baseline.yaml# must NOT have additional properties, found additional property 'title'
+docs/foundation/ofs/benchmarks/editorconfig/tasks/baseline.yaml# must NOT have additional properties, found additional property 'prompt'
+docs/foundation/ofs/benchmarks/editorconfig/tasks/baseline.yaml# must NOT have additional properties, found additional property 'successCriteria'
+docs/foundation/ofs/benchmarks/editorconfig/tasks/baseline.yaml# must NOT have additional properties, found additional property 'startingRepoRefs'
+```
+
+</details>
+
+<details>
+<summary>❌ YAML / yamllint - 218 errors</summary>
 
 ```
 .garden/context-packs/agent-default.yaml
@@ -4649,6 +4550,15 @@ beacon/.staging/latex/Community/TeXtured/.github/workflows/main.yml
   7:16      error    too many spaces inside brackets  (brackets)
   7:23      error    too many spaces inside brackets  (brackets)
 
+docs/foundation/ofs/benchmarks/editorconfig/suite.yaml
+  1:1       warning  missing document start "---"  (document-start)
+
+docs/foundation/ofs/benchmarks/editorconfig/tasks/baseline.yaml
+  1:1       warning  missing document start "---"  (document-start)
+
+docs/foundation/ofs/factory.yaml
+  2:1       warning  missing document start "---"  (document-start)
+
 egolint/.config/lint/prose/styles/proselint/Airlinese.yml
   1:1       warning  missing document start "---"  (document-start)
 
@@ -4843,280 +4753,60 @@ pnpm-workspace.yaml
 <summary>⚠️ REPOSITORY / checkov - 58 errors</summary>
 
 ```
-excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
-
-2026-12-23 12:41:16,023 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 409
+dule_loading/module_finder.py:63: FutureWarning: Possible set union at position 457
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-23 12:41:16,023 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 410
+2026-12-30 13:08:12,658 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 458
   excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
 
-2026-12-23 12:41:16,024 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 427
-  excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
-
-2026-12-23 12:41:16,027 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 428
-  excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
-
-2026-12-23 12:41:16,027 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 457
-  excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
-
-2026-12-23 12:41:16,027 [MainThread  ] [WARNI]  /venvs/checkov/lib/python3.14/site-packages/checkov/terraform/module_loading/module_finder.py:63: FutureWarning: Possible set union at position 458
-  excluded_paths_regex = re.compile('|'.join(f"({excluded_paths})")) if excluded_paths else None
-
-2026-12-23 12:41:16,194 [MainThread  ] [INFO ]  Starting download of modules of length 0
-2026-12-23 12:41:16,300 [MainThread  ] [INFO ]  Creating Serverless graph
-2026-12-23 12:41:16,300 [MainThread  ] [INFO ]  Successfully created Serverless graph (0 vertices)
-2026-12-23 12:41:16,304 [MainThread  ] [INFO ]  creating CloudFormation graph
-2026-12-23 12:41:16,307 [MainThread  ] [INFO ]  [CloudformationLocalGraph] created 1 vertices
-2026-12-23 12:41:16,307 [MainThread  ] [INFO ]  [CloudformationLocalGraph] created 0 edges
-2026-12-23 12:41:16,312 [MainThread  ] [INFO ]  Rendering variables, graph has 1 vertices and 0 edges
-2026-12-23 12:41:16,313 [MainThread  ] [INFO ]  Successfully created CloudFormation graph
-2026-12-23 12:41:16,485 [MainThread  ] [INFO ]  creating Kubernetes graph
-2026-12-23 12:41:16,498 [MainThread  ] [INFO ]  Creating ARM graph
-2026-12-23 12:41:16,498 [MainThread  ] [INFO ]  Successfully created ARM graph
-2026-12-23 12:41:16,501 [MainThread  ] [INFO ]  Successfully created Kubernetes graph
-2026-12-23 12:41:16,517 [MainThread  ] [INFO ]  Creating vertices
-2026-12-23 12:41:16,517 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 0 vertices
-2026-12-23 12:41:16,517 [MainThread  ] [INFO ]  Creating edges
-2026-12-23 12:41:16,517 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 0 edges
-2026-12-23 12:41:16,541 [MainThread  ] [INFO ]  Creating Dockerfile graph
-2026-12-23 12:41:16,559 [MainThread  ] [INFO ]  Successfully created Dockerfile graph
-2026-12-23 12:41:16,649 [MainThread  ] [INFO ]  Building graph from parsed module
-2026-12-23 12:41:16,649 [MainThread  ] [INFO ]  Creating vertices
-2026-12-23 12:41:16,649 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 12 vertices
-2026-12-23 12:41:16,649 [MainThread  ] [INFO ]  Creating edges
-2026-12-23 12:41:16,665 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 4 edges
-2026-12-23 12:41:16,666 [MainThread  ] [INFO ]  Rendering variables, graph has 12 vertices and 4 edges
-2026-12-23 12:41:16,837 [MainThread  ] [INFO ]  Building cross variable edges
-2026-12-23 12:41:16,837 [MainThread  ] [INFO ]  Found 0 cross variable edges
-2026-12-23 12:41:16,837 [MainThread  ] [INFO ]  Building S3 edges name references
-2026-12-23 12:41:16,837 [MainThread  ] [INFO ]  Found 0 S3 name references edges
-2026-12-23 12:41:44,612 [MainThread  ] [INFO ]  Creating GitHubActions graph
-2026-12-23 12:41:44,613 [MainThread  ] [INFO ]  Successfully created GitHubActions graph
-2026-12-23 12:41:44,975 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/tekton-lint/task.yaml has the wrong type <class 'dict'>
-2026-12-23 12:41:44,981 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/vacuum/openapi.yml has the wrong type <class 'dict'>
-2026-12-23 12:41:44,981 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/kubernetes/valid-deployment.yml has the wrong type <class 'dict'>
-2026-12-23 12:41:44,981 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml has the wrong type <class 'dict'>
-2026-12-23 12:41:44,981 [MainThread  ] [INFO ]  Creating Ansible graph
-2026-12-23 12:41:44,982 [MainThread  ] [INFO ]  Successfully created Ansible graph
-terraform scan results:
-
-Passed checks: 9, Failed checks: 6, Skipped checks: 0
-
-Check: CKV2_AWS_62: "Ensure S3 buckets should have event notifications enabled"
-	FAILED for resource: aws_s3_bucket.fixture
-	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-62
-Check: CKV_AWS_21: "Ensure all data stored in the S3 bucket have versioning enabled"
-	FAILED for resource: aws_s3_bucket.fixture
-	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-16-enable-versioning
-Check: CKV_AWS_144: "Ensure that S3 bucket has cross-region replication enabled"
-	FAILED for resource: aws_s3_bucket.fixture
-	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-bucket-has-cross-region-replication-enabled
-Check: CKV_AWS_18: "Ensure the S3 bucket has access logging enabled"
-	FAILED for resource: aws_s3_bucket.fixture
-	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-13-enable-logging
-Check: CKV2_AWS_61: "Ensure that an S3 bucket has a lifecycle configuration"
-	FAILED for resource: aws_s3_bucket.fixture
-	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-61
-Check: CKV_AWS_145: "Ensure that S3 buckets are encrypted with KMS by default"
-	FAILED for resource: aws_s3_bucket.fixture
-	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-buckets-are-encrypted-with-kms-by-default
+2026-12-30 13:08:12,792 [MainThread  ] [INFO ]  Creating ARM graph
+2026-12-30 13:08:12,793 [MainThread  ] [INFO ]  Successfully created ARM graph
+2026-12-30 13:08:12,814 [MainThread  ] [INFO ]  creating CloudFormation graph
+2026-12-30 13:08:12,814 [MainThread  ] [INFO ]  [CloudformationLocalGraph] created 1 vertices
+2026-12-30 13:08:12,829 [MainThread  ] [INFO ]  [CloudformationLocalGraph] created 0 edges
+2026-12-30 13:08:12,829 [MainThread  ] [INFO ]  Rendering variables, graph has 1 vertices and 0 edges
+2026-12-30 13:08:12,831 [MainThread  ] [INFO ]  Successfully created CloudFormation graph
+2026-12-30 13:08:12,878 [MainThread  ] [INFO ]  Starting download of modules of length 0
+2026-12-30 13:08:12,914 [MainThread  ] [INFO ]  Creating Dockerfile graph
+2026-12-30 13:08:12,916 [MainThread  ] [INFO ]  Successfully created Dockerfile graph
+2026-12-30 13:08:12,948 [MainThread  ] [INFO ]  Creating Serverless graph
+2026-12-30 13:08:12,948 [MainThread  ] [INFO ]  Successfully created Serverless graph (0 vertices)
+2026-12-30 13:08:13,110 [MainThread  ] [INFO ]  Creating vertices
+2026-12-30 13:08:13,111 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 0 vertices
+2026-12-30 13:08:13,111 [MainThread  ] [INFO ]  Creating edges
+2026-12-30 13:08:13,111 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 0 edges
+2026-12-30 13:08:13,146 [MainThread  ] [INFO ]  creating Kubernetes graph
+2026-12-30 13:08:13,158 [MainThread  ] [INFO ]  Successfully created Kubernetes graph
+2026-12-30 13:08:13,259 [MainThread  ] [INFO ]  Building graph from parsed module
+2026-12-30 13:08:13,259 [MainThread  ] [INFO ]  Creating vertices
+2026-12-30 13:08:13,259 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 12 vertices
+2026-12-30 13:08:13,259 [MainThread  ] [INFO ]  Creating edges
+2026-12-30 13:08:13,259 [MainThread  ] [INFO ]  [TerraformLocalGraph] created 4 edges
+2026-12-30 13:08:13,260 [MainThread  ] [INFO ]  Rendering variables, graph has 12 vertices and 4 edges
+2026-12-30 13:08:13,269 [MainThread  ] [INFO ]  Building cross variable edges
+2026-12-30 13:08:13,270 [MainThread  ] [INFO ]  Found 0 cross variable edges
+2026-12-30 13:08:13,270 [MainThread  ] [INFO ]  Building S3 edges name references
+2026-12-30 13:08:13,270 [MainThread  ] [INFO ]  Found 0 S3 name references edges
+2026-12-30 13:08:26,295 [MainThread  ] [INFO ]  Creating GitHubActions graph
+2026-12-30 13:08:26,295 [MainThread  ] [INFO ]  Successfully created GitHubActions graph
+2026-12-30 13:08:26,347 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/vacuum/openapi.yml has the wrong type <class 'dict'>
+2026-12-30 13:08:26,347 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/kubernetes/valid-deployment.yml has the wrong type <class 'dict'>
+2026-12-30 13:08:26,347 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml has the wrong type <class 'dict'>
+2026-12-30 13:08:26,347 [MainThread  ] [INFO ]  File ./egolint/tests/fixtures/tekton-lint/task.yaml has the wrong type <class 'dict'>
+2026-12-30 13:08:26,347 [MainThread  ] [INFO ]  Creating Ansible graph
+2026-12-30 13:08:26,348 [MainThread  ] [INFO ]  Successfully created Ansible graph
 cloudformation scan results:
 
 Passed checks: 7, Failed checks: 2, Skipped checks: 0
 
-Check: CKV_AWS_18: "Ensure the S3 bucket has access logging enabled"
-	FAILED for resource: AWS::S3::Bucket.ExampleBucket
-	File: /egolint/tests/fixtures/cloudformation/valid-template.yml:7-20
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-13-enable-logging
 Check: CKV_AWS_21: "Ensure the S3 bucket has versioning enabled"
 	FAILED for resource: AWS::S3::Bucket.ExampleBucket
 	File: /egolint/tests/fixtures/cloudformation/valid-template.yml:7-20
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-16-enable-versioning
-kubernetes scan results:
-
-Passed checks: 164, Failed checks: 44, Skipped checks: 0
-
-Check: CKV_K8S_23: "Minimize the admission of root containers"
-	FAILED for resource: Deployment.default.healthy
-	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
-Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
-	FAILED for resource: Deployment.default.healthy
-	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
-Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
-	FAILED for resource: Deployment.default.healthy
-	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
-Check: CKV_K8S_21: "The default namespace should not be used"
-	FAILED for resource: Deployment.default.healthy
-	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
-Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
-	FAILED for resource: Deployment.default.healthy
-	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
-Check: CKV_K8S_29: "Apply security context to your pods and containers"
-	FAILED for resource: Deployment.default.healthy
-	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
-Check: CKV_K8S_43: "Image should use digest"
-	FAILED for resource: Deployment.default.greeting-service
-	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-39
-Check: CKV_K8S_8: "Liveness Probe Should be Configured"
-	FAILED for resource: Deployment.default.greeting-service
-	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-7
-Check: CKV_K8S_9: "Readiness Probe Should be Configured"
-	FAILED for resource: Deployment.default.greeting-service
-	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-8
-Check: CKV_K8S_15: "Image Pull Policy should be Always"
-	FAILED for resource: Deployment.default.greeting-service
-	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-14
-Check: CKV_K8S_21: "The default namespace should not be used"
-	FAILED for resource: Deployment.default.greeting-service
-	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
-Check: CKV_K8S_23: "Minimize the admission of root containers"
-	FAILED for resource: Deployment.default.fragile
-	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
-Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
-	FAILED for resource: Deployment.default.fragile
-	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
-Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
-	FAILED for resource: Deployment.default.fragile
-	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
-Check: CKV_K8S_21: "The default namespace should not be used"
-	FAILED for resource: Deployment.default.fragile
-	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
-Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
-	FAILED for resource: Deployment.default.fragile
-	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
-Check: CKV_K8S_29: "Apply security context to your pods and containers"
-	FAILED for resource: Deployment.default.fragile
-	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
-Check: CKV_K8S_23: "Minimize the admission of root containers"
-	FAILED for resource: Deployment.default.invalid-deployment
-	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
-Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
-	FAILED for resource: Deployment.default.invalid-deployment
-	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
-Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
-	FAILED for resource: Deployment.default.invalid-deployment
-	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
-Check: CKV_K8S_21: "The default namespace should not be used"
-	FAILED for resource: Deployment.default.invalid-deployment
-	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
-Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
-	FAILED for resource: Deployment.default.invalid-deployment
-	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
-Check: CKV_K8S_29: "Apply security context to your pods and containers"
-	FAILED for resource: Deployment.default.invalid-deployment
-	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
-Check: CKV_K8S_23: "Minimize the admission of root containers"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
-Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
-Check: CKV_K8S_43: "Image should use digest"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-39
-Check: CKV_K8S_8: "Liveness Probe Should be Configured"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-7
-Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
-Check: CKV_K8S_9: "Readiness Probe Should be Configured"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-8
-Check: CKV_K8S_16: "Container should not be privileged"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-15
-Check: CKV_K8S_28: "Minimize the admission of containers with the NET_RAW capability"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-27
-Check: CKV_K8S_15: "Image Pull Policy should be Always"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-14
-Check: CKV_K8S_13: "Memory limits should be set"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-12
-Check: CKV_K8S_21: "The default namespace should not be used"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
-Check: CKV_K8S_20: "Containers should not run with allowPrivilegeEscalation"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-19
-Check: CKV_K8S_10: "CPU requests should be set"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-9
-Check: CKV_K8S_22: "Use read-only filesystem for containers where possible"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-21
-Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
-Check: CKV_K8S_29: "Apply security context to your pods and containers"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
-Check: CKV_K8S_11: "CPU limits should be set"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-10
-Check: CKV_K8S_12: "Memory requests should be set"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-11
-Check: CKV_K8S_37: "Minimize the admission of containers with capabilities assigned"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-34
-Check: CKV2_K8S_6: "Minimize the admission of pods which lack an associated NetworkPolicy"
-	FAILED for resource: Pod.default.greeting-service.app-greeting-service
-	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
-Check: CKV2_K8S_6: "Minimize the admission of pods which lack an associated NetworkPolicy"
-	FAILED for resource: Pod.default.privileged-pod
-	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+Check: CKV_AWS_18: "Ensure the S3 bucket has access logging enabled"
+	FAILED for resource: AWS::S3::Bucket.ExampleBucket
+	File: /egolint/tests/fixtures/cloudformation/valid-template.yml:7-20
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-13-enable-logging
 terraform_plan scan results:
 
 Passed checks: 0, Failed checks: 0, Skipped checks: 0, Parsing errors: 18
@@ -5125,14 +4815,220 @@ dockerfile scan results:
 
 Passed checks: 53, Failed checks: 2, Skipped checks: 0
 
-Check: CKV_DOCKER_3: "Ensure that a user for the container has been created"
-	FAILED for resource: /holon/packs/react-vite/template/infra/docker/Dockerfile.
-	File: /holon/packs/react-vite/template/infra/docker/Dockerfile:1-9
-	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-a-user-for-the-container-has-been-created
 Check: CKV_DOCKER_2: "Ensure that HEALTHCHECK instructions have been added to container images"
 	FAILED for resource: /egolint/tests/fixtures/hadolint/Dockerfile.
 	File: /egolint/tests/fixtures/hadolint/Dockerfile:1-14
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-healthcheck-instructions-have-been-added-to-container-images
+Check: CKV_DOCKER_3: "Ensure that a user for the container has been created"
+	FAILED for resource: /holon/packs/react-vite/template/infra/docker/Dockerfile.
+	File: /holon/packs/react-vite/template/infra/docker/Dockerfile:1-9
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-a-user-for-the-container-has-been-created
+kubernetes scan results:
+
+Passed checks: 164, Failed checks: 44, Skipped checks: 0
+
+Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
+	FAILED for resource: Deployment.default.healthy
+	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
+Check: CKV_K8S_29: "Apply security context to your pods and containers"
+	FAILED for resource: Deployment.default.healthy
+	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
+Check: CKV_K8S_23: "Minimize the admission of root containers"
+	FAILED for resource: Deployment.default.healthy
+	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
+Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
+	FAILED for resource: Deployment.default.healthy
+	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
+Check: CKV_K8S_21: "The default namespace should not be used"
+	FAILED for resource: Deployment.default.healthy
+	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
+Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
+	FAILED for resource: Deployment.default.healthy
+	File: /egolint/tests/fixtures/conftest/valid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
+Check: CKV_K8S_9: "Readiness Probe Should be Configured"
+	FAILED for resource: Deployment.default.greeting-service
+	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-8
+Check: CKV_K8S_43: "Image should use digest"
+	FAILED for resource: Deployment.default.greeting-service
+	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-39
+Check: CKV_K8S_8: "Liveness Probe Should be Configured"
+	FAILED for resource: Deployment.default.greeting-service
+	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-7
+Check: CKV_K8S_15: "Image Pull Policy should be Always"
+	FAILED for resource: Deployment.default.greeting-service
+	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-14
+Check: CKV_K8S_21: "The default namespace should not be used"
+	FAILED for resource: Deployment.default.greeting-service
+	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
+Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
+	FAILED for resource: Deployment.default.fragile
+	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
+Check: CKV_K8S_29: "Apply security context to your pods and containers"
+	FAILED for resource: Deployment.default.fragile
+	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
+Check: CKV_K8S_23: "Minimize the admission of root containers"
+	FAILED for resource: Deployment.default.fragile
+	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
+Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
+	FAILED for resource: Deployment.default.fragile
+	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
+Check: CKV_K8S_21: "The default namespace should not be used"
+	FAILED for resource: Deployment.default.fragile
+	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
+Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
+	FAILED for resource: Deployment.default.fragile
+	File: /egolint/tests/fixtures/negative/conftest/invalid.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
+Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
+Check: CKV_K8S_22: "Use read-only filesystem for containers where possible"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-21
+Check: CKV_K8S_29: "Apply security context to your pods and containers"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
+Check: CKV_K8S_9: "Readiness Probe Should be Configured"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-8
+Check: CKV_K8S_23: "Minimize the admission of root containers"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
+Check: CKV_K8S_43: "Image should use digest"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-39
+Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
+Check: CKV_K8S_8: "Liveness Probe Should be Configured"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-7
+Check: CKV_K8S_13: "Memory limits should be set"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-12
+Check: CKV_K8S_28: "Minimize the admission of containers with the NET_RAW capability"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-27
+Check: CKV_K8S_20: "Containers should not run with allowPrivilegeEscalation"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-19
+Check: CKV_K8S_12: "Memory requests should be set"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-11
+Check: CKV_K8S_10: "CPU requests should be set"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-9
+Check: CKV_K8S_16: "Container should not be privileged"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-15
+Check: CKV_K8S_15: "Image Pull Policy should be Always"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-14
+Check: CKV_K8S_37: "Minimize the admission of containers with capabilities assigned"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-34
+Check: CKV_K8S_11: "CPU limits should be set"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-10
+Check: CKV_K8S_21: "The default namespace should not be used"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
+Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
+Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
+	FAILED for resource: Deployment.default.invalid-deployment
+	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
+Check: CKV_K8S_29: "Apply security context to your pods and containers"
+	FAILED for resource: Deployment.default.invalid-deployment
+	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
+Check: CKV_K8S_23: "Minimize the admission of root containers"
+	FAILED for resource: Deployment.default.invalid-deployment
+	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
+Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
+	FAILED for resource: Deployment.default.invalid-deployment
+	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
+Check: CKV_K8S_21: "The default namespace should not be used"
+	FAILED for resource: Deployment.default.invalid-deployment
+	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
+Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
+	FAILED for resource: Deployment.default.invalid-deployment
+	File: /egolint/tests/fixtures/negative/kubernetes/invalid-deployment.yml:2-7
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
+Check: CKV2_K8S_6: "Minimize the admission of pods which lack an associated NetworkPolicy"
+	FAILED for resource: Pod.default.greeting-service.app-greeting-service
+	File: /egolint/tests/fixtures/kubernetes/valid-deployment.yml:2-38
+Check: CKV2_K8S_6: "Minimize the admission of pods which lack an associated NetworkPolicy"
+	FAILED for resource: Pod.default.privileged-pod
+	File: /egolint/tests/fixtures/negative/kubernetes/privileged-pod.yml:2-11
+terraform scan results:
+
+Passed checks: 9, Failed checks: 6, Skipped checks: 0
+
+Check: CKV_AWS_144: "Ensure that S3 bucket has cross-region replication enabled"
+	FAILED for resource: aws_s3_bucket.fixture
+	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-bucket-has-cross-region-replication-enabled
+Check: CKV2_AWS_62: "Ensure S3 buckets should have event notifications enabled"
+	FAILED for resource: aws_s3_bucket.fixture
+	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-62
+Check: CKV_AWS_21: "Ensure all data stored in the S3 bucket have versioning enabled"
+	FAILED for resource: aws_s3_bucket.fixture
+	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-16-enable-versioning
+Check: CKV2_AWS_61: "Ensure that an S3 bucket has a lifecycle configuration"
+	FAILED for resource: aws_s3_bucket.fixture
+	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-61
+Check: CKV_AWS_18: "Ensure the S3 bucket has access logging enabled"
+	FAILED for resource: aws_s3_bucket.fixture
+	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-13-enable-logging
+Check: CKV_AWS_145: "Ensure that S3 buckets are encrypted with KMS by default"
+	FAILED for resource: aws_s3_bucket.fixture
+	File: /egolint/tests/fixtures/kics/terraform/main.tf:12-14
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-buckets-are-encrypted-with-kms-by-default
 openapi scan results:
 
 Passed checks: 6, Failed checks: 4, Skipped checks: 0
@@ -5154,59 +5050,40 @@ Check: CKV_OPENAPI_4: "Ensure that the global security field has rules defined"
 	File: /egolint/tests/fixtures/negative/vacuum/openapi.yml:2-9
 	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/api-policies/openapi-policies/ensure-that-the-global-security-field-has-rules-defined
 
-(Truncated to last 24242 characters out of 36683)
+(Truncated to last 22857 characters out of 36683)
 ```
 
 </details>
 
 <details>
-<summary>⚠️ REPOSITORY / grype - 717 errors</summary>
+<summary>⚠️ REPOSITORY / grype - 713 errors</summary>
 
 ```
-filelock                     3.18.0                                    4.3.0       python         GHSA-qhq2-c99f-cqjv  Low       0.3% (24th)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-qhq2-c99f-cqjv  Low       0.3% (24th)   < 0.1         
-virtualenv                   20.31.2                                   21.14.9     python         GHSA-43mp-35q3-x3fq  Medium    0.2% (10th)   < 0.1         
-virtualenv                   21.7.4                                    21.14.9     python         GHSA-43mp-35q3-x3fq  Medium    0.2% (10th)   < 0.1         
-pyjwt                        2.10.1                                    2.15.0      python         GHSA-x33g-cr3x-6449  Medium    0.2% (5th)    < 0.1         
-asteval                      1.0.6                                     1.0.9       python         GHSA-89v8-rhwq-hf77  Medium    0.2% (8th)    < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-22wc-j8c9-7gxg  Medium    0.2% (10th)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-22wc-j8c9-7gxg  Medium    0.2% (10th)   < 0.1         
-virtualenv                   20.31.2                                   21.14.9     python         GHSA-558c-9hv2-4prj  Medium    0.2% (9th)    < 0.1         
-virtualenv                   20.31.2                                   21.14.9     python         GHSA-cw65-gx24-rc82  Medium    0.2% (9th)    < 0.1         
-virtualenv                   20.31.2                                   21.14.9     python         GHSA-hhxq-47xx-j5xx  Medium    0.2% (9th)    < 0.1         
-virtualenv                   21.7.4                                    21.14.9     python         GHSA-558c-9hv2-4prj  Medium    0.2% (9th)    < 0.1         
-virtualenv                   21.7.4                                    21.14.9     python         GHSA-cw65-gx24-rc82  Medium    0.2% (9th)    < 0.1         
-virtualenv                   21.7.4                                    21.14.9     python         GHSA-hhxq-47xx-j5xx  Medium    0.2% (9th)    < 0.1         
-nx                           23.1.1                                    23.2.1      npm            GHSA-hrvq-x7jp-36xv  Medium    0.2% (6th)    < 0.1         
-anyio                        4.9.0                                     4.14.2      python         GHSA-5p39-cfhj-2xmp  Medium    0.2% (4th)    < 0.1         
-cryptography                 45.0.4                                    46.0.6      python         CVE-2026-34073       Medium    0.2% (12th)   < 0.1         
-pytest                       8.4.1                                     9.0.3       python         GHSA-6w46-j5rx-g56g  Medium    0.2% (4th)    < 0.1         
-hono                         4.13.2                                    4.13.16     npm            GHSA-46wx-v44x-9hh2  Medium    0.2% (7th)    < 0.1         
-joi                          17.13.4                                   17.13.5     npm            GHSA-gg4h-3hg2-grpc  Low       0.3% (19th)   < 0.1         
-joi                          18.2.3                                    18.2.4      npm            GHSA-gg4h-3hg2-grpc  Low       0.3% (19th)   < 0.1         
-undici                       5.28.4                                    6.28.0      npm            GHSA-v3r7-h72x-cjcm  Medium    0.2% (7th)    < 0.1         
+4  Low       0.3% (19th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-8gxc-gmm5-cjc4  Low       0.3% (19th)   < 0.1         
 undici                       5.28.4                                    6.28.0      npm            GHSA-m8rv-5g2x-5cg5  Medium    0.2% (8th)    < 0.1         
-hono                         4.13.2                                    4.13.16     npm            GHSA-3gg2-335m-rxc6  Low       0.3% (20th)   < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-5qxg-3g64-7g62  Low       0.3% (21st)   < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-f65c-c2qh-wf3m  Low       0.3% (21st)   < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-j77v-qg7h-37qr  Low       0.3% (21st)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-5qxg-3g64-7g62  Low       0.3% (21st)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-f65c-c2qh-wf3m  Low       0.3% (21st)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-j77v-qg7h-37qr  Low       0.3% (21st)   < 0.1         
-undici                       5.28.4                                    6.28.0      npm            GHSA-8xcm-r25x-g524  Medium    0.2% (7th)    < 0.1         
-filelock                     3.32.2                                    4.2.1       python         GHSA-fq56-3cx3-fjxp  Medium    0.2% (7th)    < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-5qxg-3g64-7g62  Low       0.3% (20th)   < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-f65c-c2qh-wf3m  Low       0.3% (20th)   < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-j77v-qg7h-37qr  Low       0.3% (20th)   < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-qg3h-xpfc-449f  Low       0.3% (20th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-5qxg-3g64-7g62  Low       0.3% (20th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-f65c-c2qh-wf3m  Low       0.3% (20th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-j77v-qg7h-37qr  Low       0.3% (20th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-qg3h-xpfc-449f  Low       0.3% (20th)   < 0.1         
+undici                       5.28.4                                    6.28.0      npm            GHSA-8xcm-r25x-g524  Medium    0.2% (6th)    < 0.1         
 joi                          17.13.4                                   17.13.6     npm            GHSA-6w3j-5fw6-r9vr  Low       0.3% (17th)   < 0.1         
 joi                          18.2.3                                    18.2.5      npm            GHSA-6w3j-5fw6-r9vr  Low       0.3% (17th)   < 0.1         
 virtualenv                   20.31.2                                   21.14.9     python         GHSA-fc2g-4w5p-6whm  Medium    0.2% (7th)    < 0.1         
 virtualenv                   21.7.4                                    21.14.9     python         GHSA-fc2g-4w5p-6whm  Medium    0.2% (7th)    < 0.1         
 filelock                     3.32.2                                    4.2.1       python         GHSA-6627-m3xw-93mp  Medium    0.2% (5th)    < 0.1         
-@grpc/grpc-js                1.14.4                                    1.14.5      npm            GHSA-f596-whhp-79r4  Low       0.3% (17th)   < 0.1         
+@grpc/grpc-js                1.14.4                                    1.14.6      npm            GHSA-f596-whhp-79r4  Low       0.3% (16th)   < 0.1         
+filelock                     3.32.2                                    4.2.1       python         GHSA-fq56-3cx3-fjxp  Medium    0.2% (6th)    < 0.1         
 fast-uri                     3.1.5                                     3.1.8       npm            GHSA-hrr3-gc8f-f4qj  Medium    0.2% (6th)    < 0.1         
 virtualenv                   20.31.2                                   21.7.11     python         GHSA-9h9j-4vrj-gf7g  Medium    0.2% (4th)    < 0.1         
 virtualenv                   21.7.4                                    21.7.11     python         GHSA-9h9j-4vrj-gf7g  Medium    0.2% (4th)    < 0.1         
-serialize-javascript         4.0.0                                     7.1.3       npm            GHSA-m5mm-p8h7-m29v  Low       0.3% (27th)   < 0.1         
-serialize-javascript         6.0.2                                     7.1.3       npm            GHSA-m5mm-p8h7-m29v  Low       0.3% (27th)   < 0.1         
-serialize-javascript         7.1.0                                     7.1.3       npm            GHSA-m5mm-p8h7-m29v  Low       0.3% (27th)   < 0.1         
+serialize-javascript         4.0.0                                     7.1.3       npm            GHSA-m5mm-p8h7-m29v  Low       0.3% (26th)   < 0.1         
+serialize-javascript         6.0.2                                     7.1.3       npm            GHSA-m5mm-p8h7-m29v  Low       0.3% (26th)   < 0.1         
+serialize-javascript         7.1.0                                     7.1.3       npm            GHSA-m5mm-p8h7-m29v  Low       0.3% (26th)   < 0.1         
 undici                       5.28.4                                    6.28.1      npm            GHSA-r53p-7pc4-xj5r  Low       0.2% (15th)   < 0.1         
 undici                       6.28.0                                    6.28.1      npm            GHSA-r53p-7pc4-xj5r  Low       0.2% (15th)   < 0.1         
 undici                       7.29.0                                    7.29.1      npm            GHSA-r53p-7pc4-xj5r  Low       0.2% (15th)   < 0.1         
@@ -5214,70 +5091,65 @@ undici                       8.10.0                                    8.10.2   
 undici                       5.28.4                                    6.27.0      npm            GHSA-g8m3-5g58-fq7m  Low       0.2% (15th)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-gqj6-5294-r46r  Low       0.2% (15th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-gqj6-5294-r46r  Low       0.2% (15th)   < 0.1         
-pylint                       4.0.7                                     4.0.9       python         GHSA-22qq-2fwx-7p67  Medium    0.1% (4th)    < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-7mx6-8qvh-pvc4  Low       0.2% (15th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-7mx6-8qvh-pvc4  Low       0.2% (15th)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-hjx8-83j4-9x3q  Low       0.2% (16th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-hjx8-83j4-9x3q  Low       0.2% (16th)   < 0.1         
+pylint                       4.0.7                                     4.0.9       python         GHSA-22qq-2fwx-7p67  Medium    0.1% (3rd)    < 0.1         
 python-multipart             0.0.20                                    0.0.31      python         GHSA-v9pg-7xvm-68hf  Low       0.2% (14th)   < 0.1         
 katex                        0.16.47                                   0.18.2      npm            GHSA-238p-pmpm-9mq7  Low       0.3% (23rd)   < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-q5j8-xrw5-8mhf  Low       0.2% (14th)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-q5j8-xrw5-8mhf  Low       0.2% (14th)   < 0.1         
-filelock                     3.32.2                                    4.2.1       python         GHSA-rfpc-qcw5-3pc4  Medium    0.2% (4th)    < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-q5j8-xrw5-8mhf  Low       0.2% (13th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-q5j8-xrw5-8mhf  Low       0.2% (13th)   < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-57mc-wxv7-332q  Low       0.3% (19th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-57mc-wxv7-332q  Low       0.3% (19th)   < 0.1         
 undici                       5.28.4                                    6.27.0      npm            GHSA-35p6-xmwp-9g52  Low       0.2% (12th)   < 0.1         
-hono                         4.13.2                                    4.13.7      npm            GHSA-hxh3-vqpv-xpqv  Medium    0.1% (4th)    < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-57mc-wxv7-332q  Low       0.3% (18th)   < 0.1         
+filelock                     3.32.2                                    4.2.1       python         GHSA-rfpc-qcw5-3pc4  Medium    0.1% (4th)    < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-8f2v-28m2-26xx  Low       0.3% (18th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-8f2v-28m2-26xx  Low       0.3% (18th)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-jcqr-c9r9-vgjh  Low       0.3% (18th)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-57mc-wxv7-332q  Low       0.3% (18th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-jcqr-c9r9-vgjh  Low       0.3% (18th)   < 0.1         
-filelock                     3.18.0                                    3.20.3      python         GHSA-qmgc-5h2g-mvrw  Medium    0.1% (3rd)    < 0.1         
-elliptic                     6.6.1                                                 npm            GHSA-848j-6mx2-7j84  Low       0.2% (9th)    < 0.1         
-cryptography                 45.0.4                                    46.0.6      python         GHSA-m959-cc7f-wv43  Low       0.2% (12th)   < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-qg3h-xpfc-449f  Low       0.2% (12th)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-qg3h-xpfc-449f  Low       0.2% (12th)   < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-8gxc-gmm5-cjc4  Low       0.2% (10th)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-8gxc-gmm5-cjc4  Low       0.2% (10th)   < 0.1         
+filelock                     3.18.0                                    3.20.3      python         GHSA-qmgc-5h2g-mvrw  Medium    0.1% (2nd)    < 0.1         
+elliptic                     6.6.1                                                 npm            GHSA-848j-6mx2-7j84  Low       0.2% (8th)    < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-f37p-fqrx-f498  Low       0.2% (12th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-f37p-fqrx-f498  Low       0.2% (12th)   < 0.1         
+cryptography                 45.0.4                                    46.0.6      python         GHSA-m959-cc7f-wv43  Low       0.2% (11th)   < 0.1         
 tornado                      6.5.8                                     6.6.1       python         GHSA-5cjw-f85j-cv6r  Low       0.2% (12th)   < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-vggp-mrgc-7g8j  Low       0.2% (10th)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-vggp-mrgc-7g8j  Low       0.2% (10th)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-v72p-9mx4-gh3c  Low       0.2% (10th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-v72p-9mx4-gh3c  Low       0.2% (10th)   < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-vggp-mrgc-7g8j  Low       0.2% (10th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-vggp-mrgc-7g8j  Low       0.2% (10th)   < 0.1         
 pyjwt                        2.10.1                                    2.13.0      python         GHSA-jq35-7prp-9v3f  Medium    0.1% (2nd)    < 0.1         
 jupyterlab                   4.6.3                                     4.6.4       python         GHSA-jwrc-gm9j-263p  Medium    0.1% (3rd)    < 0.1         
 notebook                     7.6.2                                     7.6.3       python         GHSA-jwrc-gm9j-263p  Medium    0.1% (3rd)    < 0.1         
 aiohttp                      3.14.3                                    3.14.4      python         GHSA-gx76-c99x-2c96  Low       0.2% (16th)   < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-jw9g-h6rh-jp8v  Low       0.2% (14th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-jw9g-h6rh-jp8v  Low       0.2% (14th)   < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-6w8w-m5rc-xhvp  Low       0.2% (14th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-6w8w-m5rc-xhvp  Low       0.2% (14th)   < 0.1         
 python-multipart             0.0.20                                    0.0.30      python         GHSA-vffw-93wf-4j4q  Low       0.2% (8th)    < 0.1         
 starlette                    0.46.2                                    1.3.0       python         GHSA-jp82-jpqv-5vv3  Low       0.2% (8th)    < 0.1         
-python-multipart             0.0.20                                    0.0.30      python         GHSA-6jv3-5f52-599m  Low       0.2% (8th)    < 0.1         
+python-multipart             0.0.20                                    0.0.30      python         GHSA-6jv3-5f52-599m  Low       0.2% (7th)    < 0.1         
 virtualenv                   20.31.2                                   21.14.9     python         GHSA-qmx5-4p3x-wvqf  Low       0.2% (16th)   < 0.1         
 virtualenv                   21.7.4                                    21.14.9     python         GHSA-qmx5-4p3x-wvqf  Low       0.2% (16th)   < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-7mx6-8qvh-pvc4  Low       0.2% (8th)    < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-7mx6-8qvh-pvc4  Low       0.2% (8th)    < 0.1         
 filelock                     3.32.2                                    4.2.1       python         GHSA-m462-7rxw-wvpg  Medium    0.1% (1st)    < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-8f2v-28m2-26xx  Low       0.2% (12th)   < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-8f2v-28m2-26xx  Low       0.2% (12th)   < 0.1         
+filelock                     3.32.2                                    4.2.1       python         GHSA-9vhv-jxww-xfm5  Low       0.2% (7th)    < 0.1         
+filelock                     3.18.0                                    4.2.12      python         GHSA-386w-3w6q-9c53  Low       0.2% (11th)   < 0.1         
+filelock                     3.32.2                                    4.2.12      python         GHSA-386w-3w6q-9c53  Low       0.2% (11th)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-6hxh-7x44-pwfg  Low       0.2% (11th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-6hxh-7x44-pwfg  Low       0.2% (11th)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-fff3-xpx8-wvvv  Low       0.2% (12th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-fff3-xpx8-wvvv  Low       0.2% (12th)   < 0.1         
 filelock                     3.18.0                                    4.3.0       python         GHSA-h4mc-mqxc-5vrm  Low       0.2% (10th)   < 0.1         
 filelock                     3.32.2                                    4.3.0       python         GHSA-h4mc-mqxc-5vrm  Low       0.2% (10th)   < 0.1         
-virtualenv                   20.31.2                                   21.14.9     python         GHSA-cx28-75q4-x26q  Low       0.2% (11th)   < 0.1         
-virtualenv                   21.7.4                                    21.14.9     python         GHSA-cx28-75q4-x26q  Low       0.2% (11th)   < 0.1         
+filelock                     3.18.0                                    4.3.0       python         GHSA-x3f4-g3q6-f985  Low       0.2% (10th)   < 0.1         
+filelock                     3.32.2                                    4.3.0       python         GHSA-x3f4-g3q6-f985  Low       0.2% (10th)   < 0.1         
+virtualenv                   20.31.2                                   21.14.9     python         GHSA-cx28-75q4-x26q  Low       0.2% (10th)   < 0.1         
+virtualenv                   21.7.4                                    21.14.9     python         GHSA-cx28-75q4-x26q  Low       0.2% (10th)   < 0.1         
 virtualenv                   20.31.2                                   21.14.9     python         GHSA-494p-63j8-28p3  Low       0.2% (10th)   < 0.1         
 virtualenv                   21.7.4                                    21.14.9     python         GHSA-494p-63j8-28p3  Low       0.2% (10th)   < 0.1         
-filelock                     3.32.2                                    4.2.1       python         GHSA-9vhv-jxww-xfm5  Low       0.2% (5th)    < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-f37p-fqrx-f498  Low       0.2% (5th)    < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-f37p-fqrx-f498  Low       0.2% (5th)    < 0.1         
 virtualenv                   20.31.2                                   20.36.1     python         GHSA-597g-3phw-6986  Medium    0.1% (0th)    < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-jw9g-h6rh-jp8v  Low       0.2% (7th)    < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-jw9g-h6rh-jp8v  Low       0.2% (7th)    < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-6w8w-m5rc-xhvp  Low       0.2% (7th)    < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-6w8w-m5rc-xhvp  Low       0.2% (7th)    < 0.1         
 pygments                     2.19.2                                    2.20.0      python         GHSA-5239-wwwm-4pmq  Low       0.2% (6th)    < 0.1         
-filelock                     3.18.0                                    4.2.12      python         GHSA-386w-3w6q-9c53  Low       0.2% (5th)    < 0.1         
-filelock                     3.32.2                                    4.2.12      python         GHSA-386w-3w6q-9c53  Low       0.2% (5th)    < 0.1         
-filelock                     3.18.0                                    4.3.0       python         GHSA-x3f4-g3q6-f985  Low       0.2% (5th)    < 0.1         
-filelock                     3.32.2                                    4.3.0       python         GHSA-x3f4-g3q6-f985  Low       0.2% (5th)    < 0.1         
-filelock                     3.32.2                                    4.2.1       python         GHSA-567q-5qvw-pf92  Low       0.2% (4th)    < 0.1         
+filelock                     3.32.2                                    4.2.1       python         GHSA-567q-5qvw-pf92  Low       0.2% (6th)    < 0.1         
 undici                       7.29.0                                    7.29.1      npm            GHSA-8436-99hf-9mmv  Low       0.1% (1st)    < 0.1         
 undici                       8.10.0                                    8.10.2      npm            GHSA-8436-99hf-9mmv  Low       0.1% (1st)    < 0.1         
 actions/download-artifact    v4                                        4.1.3       github-action  GHSA-cxww-7g56-2vh6  High      N/A           N/A           
@@ -5286,7 +5158,8 @@ gitpython                    3.1.59                                    3.2.0    
 gitpython                    3.1.59                                    3.2.0       python         GHSA-f9j4-qggq-h239  High      N/A           N/A           
 gitpython                    3.1.59                                    3.2.0       python         GHSA-m64x-33q8-m5h7  High      N/A           N/A           
 gitpython                    3.1.59                                    3.2.0       python         GHSA-w8jc-g24h-crhw  High      N/A           N/A           
-js-yaml                      4.1.1                                     4.3.1       npm            GHSA-5p4m-2wfm-xmqj  High      N/A           N/A           
+html-minifier-terser         6.1.0                                                 npm            GHSA-8hjf-fpv2-qp3w  High      N/A           N/A           
+html-minifier-terser         7.2.0                                                 npm            GHSA-8hjf-fpv2-qp3w  High      N/A           N/A           
 pillow                       12.3.0                                    13.0.0      python         GHSA-78g4-xqwv-q3g8  High      N/A           N/A           
 pyjwt                        2.10.1                                    2.14.0      python         GHSA-pxh4-856f-4h89  High      N/A           N/A           
 serialize-javascript         4.0.0                                     7.0.3       npm            GHSA-5c6j-r48x-rmvq  High      N/A           N/A           
@@ -5298,85 +5171,51 @@ tornado                      6.5.8                                     6.5.9    
 zod                          3.22.4                                    4.6.6       npm            GHSA-mrhx-c7xc-m3w5  High      N/A           N/A           
 zod                          4.4.3                                     4.6.6       npm            GHSA-mrhx-c7xc-m3w5  High      N/A           N/A           
 asteval                      1.0.6                                     1.0.9       python         GHSA-9w56-46f6-3qhx  Medium    N/A           N/A           
+bleach                       6.4.0                                                 python         GHSA-g75f-g53v-794x  Medium    N/A           N/A           
 fast-copy                    3.0.2                                     3.1.0       npm            GHSA-jggr-w7fw-pc2j  Medium    N/A           N/A           
 gitpython                    3.1.59                                    3.1.62      python         GHSA-59cr-6r3x-644w  Medium    N/A           N/A           
 gitpython                    3.1.59                                    3.2.0       python         GHSA-fx3j-rwgx-fr94  Medium    N/A           N/A           
 gitpython                    3.1.59                                    3.2.0       python         GHSA-gq48-pqfc-9p58  Medium    N/A           N/A           
 gitpython                    3.1.59                                    3.1.60      python         GHSA-whh4-5q6c-9v3x  Medium    N/A           N/A           
+html-minifier-terser         6.1.0                                                 npm            GHSA-64vc-xmc6-68xc  Medium    N/A           N/A           
+html-minifier-terser         6.1.0                                                 npm            GHSA-8qm5-hj8f-2jcg  Medium    N/A           N/A           
+html-minifier-terser         6.1.0                                                 npm            GHSA-rhj3-8v7v-9x9v  Medium    N/A           N/A           
+html-minifier-terser         6.1.0                                                 npm            GHSA-w94h-pxwq-2r67  Medium    N/A           N/A           
+html-minifier-terser         7.2.0                                                 npm            GHSA-64vc-xmc6-68xc  Medium    N/A           N/A           
+html-minifier-terser         7.2.0                                                 npm            GHSA-8qm5-hj8f-2jcg  Medium    N/A           N/A           
+html-minifier-terser         7.2.0                                                 npm            GHSA-rhj3-8v7v-9x9v  Medium    N/A           N/A           
+html-minifier-terser         7.2.0                                                 npm            GHSA-w94h-pxwq-2r67  Medium    N/A           N/A           
 js-yaml                      5.2.2                                     5.4.1       npm            GHSA-r3ph-w7gj-g6xm  Medium    N/A           N/A           
 js-yaml                      5.2.3                                     5.4.1       npm            GHSA-r3ph-w7gj-g6xm  Medium    N/A           N/A           
 markdown-it                  14.3.0                                    14.3.1      npm            GHSA-253c-mchw-3w2r  Medium    N/A           N/A           
-smol-toml                    1.5.2                                     1.9.0       npm            GHSA-r4xh-jqrq-34v2  Medium    N/A           N/A           
-smol-toml                    1.5.2                                     1.6.1       npm            GHSA-v3rj-xjv7-4jmq  Medium    N/A           N/A           
 smol-toml                    1.6.1                                     1.9.0       npm            GHSA-r4xh-jqrq-34v2  Medium    N/A           N/A           
 smol-toml                    1.7.0                                     1.9.0       npm            GHSA-r4xh-jqrq-34v2  Medium    N/A           N/A           
 smol-toml                    1.7.1                                     1.9.0       npm            GHSA-r4xh-jqrq-34v2  Medium    N/A           N/A           
-smol-toml                    1.7.2                                     1.9.0       npm            GHSA-r4xh-jqrq-34v2  Medium    N/A           N/A           
-smol-toml                    1.8.0                                     1.9.0       npm            GHSA-r4xh-jqrq-34v2  Medium    N/A           N/A           
+tar                          7.5.22                                    8.0.4       npm            GHSA-5mp5-f8vr-fwgg  Medium    N/A           N/A           
+tar                          7.5.22                                    8.1.4       npm            GHSA-5vw7-xqq4-x9hg  Medium    N/A           N/A           
+tar                          7.5.22                                    8.0.5       npm            GHSA-8282-h5g3-523j  Medium    N/A           N/A           
+tar                          7.5.22                                    8.0.5       npm            GHSA-844h-fxvq-x544  Medium    N/A           N/A           
+tar                          7.5.22                                    8.0.0       npm            GHSA-fv35-hr65-fh5c  Medium    N/A           N/A           
+tar                          7.5.22                                    8.0.5       npm            GHSA-p4w4-63wp-74wq  Medium    N/A           N/A           
+tar                          7.5.22                                    8.0.3       npm            GHSA-qm2x-gh7j-rqqf  Medium    N/A           N/A           
 tornado                      6.5.8                                     6.5.9       python         GHSA-3hv7-mjh2-fv65  Medium    N/A           N/A           
 esbuild                      0.27.7                                    0.28.1      npm            GHSA-g7r4-m6w7-qqqr  Low       N/A           N/A           
-setuptools                   84.0.0                                    84.1.0      python         GHSA-xmj3-9gf7-h52w  Low       N/A           N/A
-[0163] ERROR discovered vulnerabilities at or above the severity threshold
+setuptools                   84.0.0                                    84.1.0      python         GHSA-xmj3-9gf7-h52w  Low       N/A           N/A           
+tar                          7.5.22                                    8.1.6       npm            GHSA-2h56-6pjq-xv8m  Low       N/A           N/A           
+tar                          7.5.22                                    8.1.3       npm            GHSA-9pfw-68pj-348w  Low       N/A           N/A           
+tar                          7.5.22                                    8.1.1       npm            GHSA-hjrx-998g-jwmr  Low       N/A           N/A
+[0148] ERROR discovered vulnerabilities at or above the severity threshold
 
-(Truncated to last 24242 characters out of 113652)
+(Truncated to last 22857 characters out of 113020)
 ```
 
 </details>
 
 <details>
-<summary>⚠️ COPYPASTE / jscpd - 2984 errors</summary>
+<summary>⚠️ COPYPASTE / jscpd - 2765 errors</summary>
 
 ```
-ckage.json [41:35 - 66:5] (26 lines, 117 tokens)
-   package.json [41:35 - 66:5]
-Clone found (json)
- - egolint/package.json [87:24 - 106:25] (20 lines, 116 tokens)
-   package.json [82:32 - 101:25]
-Clone found (json)
- - egolint/package.json [113:43 - 127:20] (15 lines, 83 tokens)
-   package.json [110:38 - 124:20]
-Clone found (json)
- - egolint/package.json [130:33 - 154:32] (25 lines, 143 tokens)
-   package.json [127:33 - 151:32]
-Clone found (json)
- - egolint/package.json [174:24 - 184:16] (11 lines, 59 tokens)
-   package.json [169:54 - 179:16]
-Clone found (json)
- - egolint/package.json [234:34 - 244:17] (11 lines, 59 tokens)
-   package.json [209:34 - 219:17]
-Clone found (toml)
- - egolint/poetry.toml [1:1 - 107:15] (107 lines, 185 tokens)
-   poetry.toml [1:1 - 107:15]
-Clone found (java)
- - egolint/tests/fixtures/checkstyle/GreetingService.java [27:1 - 34:2] (8 lines, 62 tokens)
-   egolint/tests/fixtures/pmd/GreetingService.java [13:1 - 20:2]
-Clone found (json)
- - foundation/catalog.json [222:35 - 230:22] (9 lines, 50 tokens)
-   foundation/catalog.json [234:49 - 242:22]
-Clone found (json)
- - foundation/catalog.json [330:56 - 338:22] (9 lines, 50 tokens)
-   foundation/catalog.json [342:45 - 350:22]
-Clone found (json)
- - foundation/catalog.json [366:46 - 374:22] (9 lines, 50 tokens)
-   foundation/catalog.json [378:43 - 386:22]
-Clone found (json)
- - foundation/catalog.json [502:23 - 510:22] (9 lines, 50 tokens)
-   foundation/catalog.json [514:37 - 522:22]
-Clone found (json)
- - foundation/catalog.json [502:23 - 510:22] (9 lines, 50 tokens)
-   foundation/catalog.json [526:56 - 534:22]
-Clone found (json)
- - foundation/catalog.json [502:23 - 510:22] (9 lines, 50 tokens)
-   foundation/catalog.json [538:34 - 546:22]
-Clone found (json)
- - foundation/catalog.json [502:23 - 510:22] (9 lines, 50 tokens)
-   foundation/catalog.json [550:49 - 558:22]
-Clone found (yaml)
- - holon/packs/react-vite/template/.github/workflows/ci.yml [20:1 - 46:15] (27 lines, 159 tokens)
-   holon/packs/react-vite/template/.github/workflows/ci.yml [54:1 - 80:15]
-Clone found (yaml)
- - holon/packs/react-vite/template/.github/workflows/ci.yml [36:1 - 46:15] (11 lines, 70 tokens)
-   holon/packs/react-vite/template/.github/workflows/release.yml [21:1 - 28:15]
+8:15]
 Clone found (yaml)
  - holon/packs/react-vite/template/.github/workflows/dependency-review.yml [13:1 - 20:15] (8 lines, 62 tokens)
    holon/packs/react-vite/template/.github/workflows/release.yml [13:1 - 20:15]
@@ -5405,8 +5244,8 @@ Clone found (typescript)
  - holon/packs/react-vite/template/apps/web/vite.config.ts [1:1 - 10:13] (10 lines, 60 tokens)
    holon/packs/react-vite/template/docs/tooling/vite.md:typescript [48:1 - 57:13]
 Clone found (json)
- - holon/packs/react-vite/template/package.json [28:1 - 44:3] (17 lines, 82 tokens)
-   package.json [25:1 - 41:21]
+ - holon/packs/react-vite/template/package.json [28:1 - 40:3] (13 lines, 60 tokens)
+   package.json [25:1 - 37:3]
 Clone found (json)
  - holon/packs/react-vite/template/packages/api-client/package.json [2:35 - 13:2] (12 lines, 51 tokens)
    holon/packs/react-vite/template/packages/utilities/package.json [2:34 - 13:2]
@@ -5450,8 +5289,11 @@ Clone found (python)
  - mindgarden/tests/test_garden_agent.py [257:58 - 262:13] (6 lines, 57 tokens)
    mindgarden/tests/test_garden_agent.py [272:46 - 277:13]
 Clone found (python)
- - mindgarden/tests/test_garden_agent.py [257:58 - 270:45] (14 lines, 125 tokens)
-   mindgarden/tests/test_garden_agent.py [288:58 - 301:13]
+ - mindgarden/tests/test_garden_agent.py [257:58 - 262:13] (6 lines, 57 tokens)
+   mindgarden/tests/test_garden_agent.py [288:58 - 293:13]
+Clone found (python)
+ - mindgarden/tests/test_garden_agent.py [272:60 - 285:13] (14 lines, 117 tokens)
+   mindgarden/tests/test_garden_agent.py [288:72 - 301:13]
 Clone found (python)
  - mindgarden/tests/test_publish_garden.py [90:1 - 95:48] (6 lines, 53 tokens)
    mindgarden/tests/test_validate_garden.py [71:1 - 76:48]
@@ -5503,136 +5345,142 @@ Clone found (python)
 ┌──────────────┬────────────────┬─────────────┬──────────────┬──────────────┬──────────────────┬───────────────────┐
 │ Format       │ Files analyzed │ Total lines │ Total tokens │ Clones found │ Duplicated lines │ Duplicated tokens │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ apex         │ 65             │ 31231       │ 402696       │ 411          │ 9964 (31.90%)    │ 147234 (36.56%)   │
+│ apex         │ 65             │ 30529       │ 402696       │ 426          │ 10526 (34.48%)   │ 143080 (35.53%)   │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ bash         │ 240            │ 61664       │ 108136       │ 61           │ 3106 (5.04%)     │ 11507 (10.64%)    │
+│ bash         │ 242            │ 16504       │ 108981       │ 65           │ 2717 (16.46%)    │ 11703 (10.74%)    │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ batch        │ 1              │ 90          │ 97           │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ batch        │ 3              │ 144         │ 1753         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ bicep        │ 5              │ 1154        │ 1640         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ bicep        │ 5              │ 322         │ 1640         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ c            │ 2              │ 274         │ 346          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ c            │ 2              │ 59          │ 346          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ clojure      │ 5              │ 1006        │ 2862         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ clojure      │ 5              │ 506         │ 2862         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ cpp          │ 4              │ 1550        │ 1658         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ cpp          │ 4              │ 199         │ 1658         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ csharp       │ 56             │ 14917       │ 43793        │ 22           │ 479 (3.21%)      │ 1936 (4.42%)      │
+│ csharp       │ 56             │ 5645        │ 43793        │ 24           │ 237 (4.20%)      │ 2034 (4.64%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ css          │ 32             │ 5927        │ 20111        │ 1            │ 9 (0.15%)        │ 167 (0.83%)       │
+│ css          │ 32             │ 2385        │ 20111        │ 1            │ 10 (0.42%)       │ 167 (0.83%)       │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ csv          │ 4              │ 1038        │ 94032        │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ dart         │ 1              │ 15          │ 67           │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ diff         │ 2              │ 618         │ 4347         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ diff         │ 4              │ 581         │ 6248         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ editorconfig │ 1              │ 49          │ 63           │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ docker       │ 26             │ 5332        │ 29900        │ 33           │ 770 (14.44%)     │ 4902 (16.39%)     │
+├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
+│ editorconfig │ 4              │ 331         │ 993          │ 2            │ 145 (43.81%)     │ 400 (40.28%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ gherkin      │ 1              │ 13          │ 155          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ glsl         │ 1              │ 449         │ 117          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ glsl         │ 1              │ 9           │ 117          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ go           │ 11             │ 3436        │ 7697         │ 4            │ 63 (1.83%)       │ 232 (3.01%)       │
+│ go           │ 11             │ 1019        │ 7697         │ 4            │ 31 (3.04%)       │ 232 (3.01%)       │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ graphql      │ 8              │ 1278        │ 1738         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ graphql      │ 8              │ 287         │ 1738         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ groovy       │ 2              │ 120         │ 129          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ groovy       │ 2              │ 32          │ 129          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ haxe         │ 3              │ 723         │ 3092         │ 1            │ 5 (0.69%)        │ 53 (1.71%)        │
+│ haxe         │ 3              │ 288         │ 3092         │ 1            │ 5 (1.74%)        │ 53 (1.71%)        │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ hcl          │ 6              │ 680         │ 1720         │ 1            │ 5 (0.74%)        │ 91 (5.29%)        │
+│ hcl          │ 6              │ 199         │ 1720         │ 1            │ 6 (3.02%)        │ 91 (5.29%)        │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ hlsl         │ 2              │ 1401        │ 2883         │ 1            │ 31 (2.21%)       │ 63 (2.19%)        │
+│ hlsl         │ 2              │ 376         │ 2883         │ 1            │ 9 (2.39%)        │ 63 (2.19%)        │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ http         │ 1              │ 195         │ 180          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ http         │ 1              │ 35          │ 296          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ ignore       │ 1              │ 45          │ 126          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ ini          │ 7              │ 1818        │ 3571         │ 1            │ 8 (0.44%)        │ 52 (1.46%)        │
+│ ini          │ 7              │ 317         │ 3571         │ 1            │ 8 (2.52%)        │ 52 (1.46%)        │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ java         │ 34             │ 10376       │ 32325        │ 12           │ 152 (1.46%)      │ 843 (2.61%)       │
+│ java         │ 34             │ 3947        │ 32325        │ 12           │ 111 (2.81%)      │ 843 (2.61%)       │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ javascript   │ 71             │ 23015       │ 63759        │ 58           │ 1321 (5.74%)     │ 5555 (8.71%)      │
+│ javascript   │ 71             │ 10487       │ 63946        │ 72           │ 777 (7.41%)      │ 6241 (9.76%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ json         │ 282            │ 79209       │ 251454       │ 109          │ 1813 (2.29%)     │ 8311 (3.31%)      │
+│ json         │ 287            │ 57553       │ 253201       │ 107          │ 1864 (3.24%)     │ 8024 (3.17%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ jsx          │ 33             │ 6077        │ 18160        │ 12           │ 163 (2.68%)      │ 720 (3.96%)       │
+│ jsx          │ 33             │ 2381        │ 18202        │ 12           │ 104 (4.37%)      │ 720 (3.96%)       │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ kotlin       │ 9              │ 4037        │ 6546         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ kotlin       │ 9              │ 1059        │ 6546         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ kusto        │ 1              │ 542         │ 306          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ kusto        │ 2              │ 59          │ 551          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ latex        │ 303            │ 44381       │ 847496       │ 895          │ 13119 (29.56%)   │ 242039 (28.56%)   │
+│ latex        │ 303            │ 44223       │ 847496       │ 665          │ 11210 (25.35%)   │ 190436 (22.47%)   │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ liquid       │ 2              │ 597         │ 835          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ liquid       │ 2              │ 105         │ 835          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ makefile     │ 1              │ 399         │ 997          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ makefile     │ 6              │ 340         │ 2930         │ 1            │ 6 (1.76%)        │ 71 (2.42%)        │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ markdown     │ 1743           │ 333082      │ 4355277      │ 686          │ 11599 (3.48%)    │ 170175 (3.91%)    │
+│ markdown     │ 1746           │ 333261      │ 3992343      │ 522          │ 9758 (2.93%)     │ 96958 (2.43%)     │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ markup       │ 99             │ 29771       │ 115791       │ 43           │ 911 (3.06%)      │ 7024 (6.07%)      │
+│ markup       │ 99             │ 10543       │ 115791       │ 55           │ 1111 (10.54%)    │ 7828 (6.76%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ mermaid      │ 13             │ 3165        │ 6074         │ 12           │ 135 (4.27%)      │ 1061 (17.47%)     │
+│ mermaid      │ 13             │ 656         │ 6074         │ 14           │ 149 (22.71%)     │ 1159 (19.08%)     │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ pascal       │ 1              │ 410         │ 419          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ nasm         │ 2              │ 64          │ 270          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ perl         │ 4              │ 80          │ 330          │ 2            │ 42 (52.50%)      │ 168 (50.91%)      │
+│ pascal       │ 1              │ 77          │ 419          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ php          │ 9              │ 3948        │ 17117        │ 8            │ 77 (1.95%)       │ 486 (2.84%)       │
+│ perl         │ 4              │ 80          │ 330          │ 2            │ 44 (55.00%)      │ 168 (50.91%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ plant-uml    │ 1              │ 198         │ 555          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ php          │ 9              │ 1944        │ 17117        │ 8            │ 63 (3.24%)       │ 486 (2.84%)       │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ powerquery   │ 2              │ 774         │ 591          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ plant-uml    │ 1              │ 88          │ 555          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ powershell   │ 37             │ 9686        │ 32735        │ 7            │ 69 (0.71%)       │ 688 (2.10%)       │
+│ powerquery   │ 2              │ 55          │ 591          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ properties   │ 3              │ 834         │ 520          │ 2            │ 30 (3.60%)       │ 135 (25.96%)      │
+│ powershell   │ 37             │ 3838        │ 32735        │ 7            │ 76 (1.98%)       │ 688 (2.10%)       │
+├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
+│ properties   │ 3              │ 52          │ 520          │ 2            │ 17 (32.69%)      │ 135 (25.96%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
 │ protobuf     │ 1              │ 31          │ 99           │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ python       │ 305            │ 72689       │ 466594       │ 129          │ 1257 (1.73%)     │ 12014 (2.57%)     │
+│ python       │ 322            │ 56451       │ 473093       │ 134          │ 1264 (2.24%)     │ 12532 (2.65%)     │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ r            │ 2              │ 129         │ 289          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ r            │ 2              │ 28          │ 289          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ razor        │ 5              │ 726         │ 1887         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ razor        │ 5              │ 242         │ 1887         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ regex        │ 3              │ 1747        │ 909          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ regex        │ 3              │ 73          │ 909          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ ruby         │ 5              │ 1948        │ 6943         │ 1            │ 11 (0.56%)       │ 52 (0.75%)        │
+│ rest         │ 2              │ 42          │ 286          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ rust         │ 9              │ 2557        │ 11862        │ 14           │ 161 (6.30%)      │ 1203 (10.14%)     │
+│ ruby         │ 5              │ 1185        │ 6943         │ 1            │ 7 (0.59%)        │ 52 (0.75%)        │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ scala        │ 5              │ 1507        │ 6077         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ rust         │ 9              │ 1455        │ 11862        │ 14           │ 133 (9.14%)      │ 1181 (9.96%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ sql          │ 18             │ 2534        │ 6363         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ scala        │ 5              │ 721         │ 6077         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ swift        │ 4              │ 1313        │ 6312         │ 3            │ 21 (1.60%)       │ 192 (3.04%)       │
+│ sql          │ 18             │ 771         │ 6363         │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ text         │ 370            │ 84526       │ 197318       │ 32           │ 781 (0.92%)      │ 3098 (1.57%)      │
+│ swift        │ 4              │ 890         │ 6312         │ 3            │ 24 (2.70%)       │ 192 (3.04%)       │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ toml         │ 37             │ 6627        │ 13651        │ 6            │ 154 (2.32%)      │ 471 (3.45%)       │
+│ text         │ 360            │ 14373       │ 185064       │ 38           │ 259 (1.80%)      │ 3380 (1.83%)      │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ tsx          │ 88             │ 4825        │ 18013        │ 1            │ 15 (0.31%)       │ 60 (0.33%)        │
+│ toml         │ 37             │ 3481        │ 13651        │ 6            │ 160 (4.60%)      │ 471 (3.45%)       │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ twig         │ 1              │ 573         │ 429          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ tsx          │ 88             │ 3051        │ 17927        │ 1            │ 16 (0.52%)       │ 60 (0.33%)        │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ txt          │ 34             │ 6789        │ 90582        │ 83           │ 2142 (31.55%)    │ 26924 (29.72%)    │
+│ twig         │ 1              │ 56          │ 429          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ typescript   │ 113            │ 15342       │ 44030        │ 9            │ 196 (1.28%)      │ 687 (1.56%)       │
+│ txt          │ 34             │ 6427        │ 94222        │ 51           │ 1857 (28.89%)    │ 23644 (25.09%)    │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ vue          │ 3              │ 1190        │ 392          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
+│ typescript   │ 112            │ 6952        │ 43959        │ 9            │ 115 (1.65%)      │ 687 (1.56%)       │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ yaml         │ 556            │ 58318       │ 330195       │ 357          │ 9407 (16.13%)    │ 106000 (32.10%)   │
+│ vue          │ 3              │ 32          │ 392          │ 0            │ 0 (0.00%)        │ 0 (0.00%)         │
 ├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
-│ Total:       │ 4668           │ 943643      │ 7654488      │ 2984         │ 57246 (6.07%)    │ 749241 (9.79%)    │
+│ yaml         │ 557            │ 43252       │ 330409       │ 470          │ 10119 (23.40%)   │ 111157 (33.64%)   │
+├──────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
+│ Total:       │ 4728           │ 676535      │ 7329554      │ 2765         │ 53708 (7.94%)    │ 629890 (8.59%)    │
 └──────────────┴────────────────┴─────────────┴──────────────┴──────────────┴──────────────────┴───────────────────┘
-Found 2984 clones.
+Found 2765 clones.
 HTML report saved to .reports/megalinter/copy-paste/jscpd-report.html
-ERROR: jscpd found too many duplicates (6.1%) over threshold (3.0%)
-time: 14.41s
+ERROR: jscpd found too many duplicates (7.9%) over threshold (3.0%)
+time: 8.04s
 
-(Truncated to last 24242 characters out of 675519)
+(Truncated to last 22857 characters out of 627414)
 ```
 
 </details>
@@ -5641,7 +5489,7 @@ time: 14.41s
 <summary>⚠️ MARKDOWN / markdown-table-formatter - 1 error</summary>
 
 ```
-69 files contain markdown tables to format:
+71 files contain markdown tables to format:
 - .audits/2026-08-15-staging-deduplication.md
 - .audits/2026-08-15-staging-home-audit.md
 - .audits/2026-08-16-misc-promotion.md
@@ -5673,6 +5521,7 @@ time: 14.41s
 - docs/current-state-backlog.md
 - docs/decisions/ADR-0001-foundation-ownership.md
 - docs/foundation/INVENTORY.md
+- docs/foundation/editorconfig/README.md
 - docs/foundation/gitignore/ITERATION-01.md
 - docs/foundation/gitignore/MIGRATION-03.md
 - docs/foundation/gitignore/NESTED-ADOPTION-05.md
@@ -5680,6 +5529,7 @@ time: 14.41s
 - docs/foundation/gitignore/RULE_AUDIT.md
 - docs/foundation/gitignore/SHARED-INTEGRATION-04.md
 - docs/foundation/mailmap/README.md
+- docs/foundation/ofs/README.md
 - docs/integrations/REPOSITORY_INTELLIGENCE.md
 - docs/integrations/REPOSITORY_INTELLIGENCE_ARTIFACT_REPORTS.md
 - docs/integrations/REPOSITORY_INTELLIGENCE_REPORT_SOURCES.md
@@ -5716,19 +5566,10 @@ time: 14.41s
 </details>
 
 <details>
-<summary>⚠️ SPELL / proselint - 1124 errors</summary>
+<summary>⚠️ SPELL / proselint - 1126 errors</summary>
 
 ```
-“”, not straight quotes "".
-egolint/.agents/skills/architecture/create-meta-architecture-document/SKILL.md:10:18: typography.symbols.curly_quotes: Use curly quotes “”, not straight quotes "".
-egolint/.agents/skills/architecture/create-meta-architecture-document/SKILL.md:11:18: typography.symbols.curly_quotes: Use curly quotes “”, not straight quotes "".
-egolint/.agents/skills/architecture/create-methodology-document/SKILL.md:7:18: typography.symbols.curly_quotes: Use curly quotes “”, not straight quotes "".
-egolint/.agents/skills/architecture/create-methodology-document/SKILL.md:9:17: typography.symbols.curly_quotes: Use curly quotes “”, not straight quotes "".
-egolint/.agents/skills/architecture/create-methodology-document/SKILL.md:10:18: typography.symbols.curly_quotes: Use curly quotes “”, not straight quotes "".
-egolint/.agents/skills/architecture/create-methodology-document/SKILL.md:11:18: typography.symbols.curly_quotes: Use curly quotes “”, not straight quotes "".
-egolint/.agents/skills/architecture/create-ontology-document/SKILL.md:7:18: typography.symbols.curly_quotes: Use curly quotes “”, not straight quotes "".
-egolint/.agents/skills/architecture/create-ontology-document/SKILL.md:9:17: typography.symbols.curly_quotes: Use curly quotes “”, not straight quotes "".
-egolint/.agents/skills/architecture/create-ontology-document/SKILL.md:10:18: typography.symbols.curly_quotes: Use curly quotes “”, not straight quotes "".
+mbols.curly_quotes: Use curly quotes “”, not straight quotes "".
 egolint/.agents/skills/architecture/create-ontology-document/SKILL.md:11:18: typography.symbols.curly_quotes: Use curly quotes “”, not straight quotes "".
 egolint/.agents/skills/architecture/create-ontology-document/references/concept-modeling-guide.md:11:10: lexical_illusions: There's a lexical illusion in 'gardens
     gardens' - a phrase is repeated.
@@ -5916,7 +5757,7 @@ mindgarden/profiles/agent/README.md:91:11: typography.symbols.curly_quotes: Use 
 mindgarden/profiles/agent/README.md:94:11: typography.symbols.curly_quotes: Use curly quotes “”, not straight quotes "".
 mindgarden/profiles/agent/README.md:118:50: needless_variants: Needless variant. 'oversize' is the preferred form.
 
-(Truncated to last 24242 characters out of 156495)
+(Truncated to last 22857 characters out of 156700)
 ```
 
 </details>
@@ -5925,14 +5766,7 @@ mindgarden/profiles/agent/README.md:118:50: needless_variants: Needless variant.
 <summary>⚠️ PYTHON / pylint - 289 errors</summary>
 
 ```
-n. Found 3 spaces, expected 12 (bad-indentation)
-beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/AcceptChanges/consoleoutput.py:191:0: W0311: Bad indentation. Found 4 spaces, expected 16 (bad-indentation)
-beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/AcceptChanges/consoleoutput.py:192:0: W0311: Bad indentation. Found 4 spaces, expected 16 (bad-indentation)
-beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/AcceptChanges/consoleoutput.py:194:0: W0311: Bad indentation. Found 5 spaces, expected 20 (bad-indentation)
-beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/AcceptChanges/consoleoutput.py:195:0: W0311: Bad indentation. Found 6 spaces, expected 24 (bad-indentation)
-beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/AcceptChanges/consoleoutput.py:196:0: W0311: Bad indentation. Found 7 spaces, expected 28 (bad-indentation)
-beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/AcceptChanges/consoleoutput.py:197:0: W0311: Bad indentation. Found 6 spaces, expected 24 (bad-indentation)
-beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/AcceptChanges/consoleoutput.py:198:0: W0311: Bad indentation. Found 7 spaces, expected 28 (bad-indentation)
+on/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/AcceptChanges/consoleoutput.py:198:0: W0311: Bad indentation. Found 7 spaces, expected 28 (bad-indentation)
 beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/AcceptChanges/consoleoutput.py:199:0: W0311: Bad indentation. Found 5 spaces, expected 20 (bad-indentation)
 beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/AcceptChanges/consoleoutput.py:200:0: W0311: Bad indentation. Found 6 spaces, expected 24 (bad-indentation)
 beacon/.staging/latex/Academic Journals/american-geophysical-union/April 16 2019/trackchanges-0.7.0/PythonPackage/AcceptChanges/consoleoutput.py:201:0: W0311: Bad indentation. Found 7 spaces, expected 28 (bad-indentation)
@@ -6106,279 +5940,7 @@ tools/staging_home_audit.py:1251:0: R0914: Too many local variables (22/20) (too
 -----------------------------------
 Your code has been rated at 9.66/10
 
-(Truncated to last 24242 characters out of 56072)
-```
-
-</details>
-
-<details>
-<summary>⚠️ PYTHON / pyright - 8999 errors</summary>
-
-```
-ict[Unknown, Unknown]" (reportUnknownArgumentType)
-  tools/foundation_ignore.py:91:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:94:5 - error: Type of "selected" is unknown (reportUnknownVariableType)
-  tools/foundation_ignore.py:95:76 - error: Type of "item" is unknown (reportUnknownVariableType)
-  tools/foundation_ignore.py:96:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:98:16 - error: Argument type is partially unknown
-    Argument corresponds to parameter "obj" in function "len"
-    Argument type is "list[Unknown]" (reportUnknownArgumentType)
-  tools/foundation_ignore.py:98:33 - error: Argument type is partially unknown
-    Argument corresponds to parameter "obj" in function "len"
-    Argument type is "set[Unknown]" (reportUnknownArgumentType)
-  tools/foundation_ignore.py:98:37 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "__init__"
-    Argument type is "list[Unknown]" (reportUnknownArgumentType)
-  tools/foundation_ignore.py:99:13 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:100:13 - error: Type of "identifier" is unknown (reportUnknownVariableType)
-  tools/foundation_ignore.py:102:17 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:104:17 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:107:5 - error: Type of "local" is unknown (reportUnknownVariableType)
-  tools/foundation_ignore.py:115:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:118:12 - error: Return type, "list[Unknown]", is partially unknown (reportUnknownVariableType)
-  tools/foundation_ignore.py:125:47 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "__init__"
-    Argument type is "dict[Unknown, Unknown]" (reportUnknownArgumentType)
-  tools/foundation_ignore.py:127:5 - error: Type of "scopes" is unknown (reportUnknownVariableType)
-  tools/foundation_ignore.py:132:9 - error: Type of "scope" is unknown (reportUnknownVariableType)
-  tools/foundation_ignore.py:133:9 - error: Type of "extend" is partially unknown
-    Type of "extend" is "(iterable: Iterable[Unknown], /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:135:9 - error: Type of "roots" is partially unknown
-    Type of "roots" is "list[Unknown]" (reportUnknownVariableType)
-  tools/foundation_ignore.py:135:18 - error: Type of "casefold" is unknown (reportUnknownMemberType)
-  tools/foundation_ignore.py:135:47 - error: Type of "scope" is unknown (reportUnknownVariableType)
-  tools/foundation_ignore.py:136:16 - error: Argument type is partially unknown
-    Argument corresponds to parameter "obj" in function "len"
-    Argument type is "list[Unknown]" (reportUnknownArgumentType)
-  tools/foundation_ignore.py:136:30 - error: Argument type is partially unknown
-    Argument corresponds to parameter "obj" in function "len"
-    Argument type is "set[Unknown]" (reportUnknownArgumentType)
-  tools/foundation_ignore.py:136:34 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "__init__"
-    Argument type is "list[Unknown]" (reportUnknownArgumentType)
-  tools/foundation_ignore.py:137:13 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:139:13 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:140:23 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "__init__"
-    Argument type is "list[Unknown]" (reportUnknownArgumentType)
-  tools/foundation_ignore.py:155:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:157:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:160:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:162:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:165:12 - error: Return type, "tuple[Any, list[Unknown]]", is partially unknown (reportUnknownVariableType)
-  tools/foundation_ignore.py:183:9 - error: Type of "extend" is partially unknown
-    Type of "extend" is "(iterable: Iterable[Unknown], /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:185:33 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "__init__"
-    Argument type is "list[Unknown]" (reportUnknownArgumentType)
-  tools/foundation_ignore.py:193:13 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:194:27 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "extend"
-    Argument type is "list[str | Unknown]" (reportUnknownArgumentType)
-  tools/foundation_ignore.py:196:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:199:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_ignore.py:201:13 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "extend"
-    Argument type is "list[Unknown | str]" (reportUnknownArgumentType)
-  tools/foundation_ignore.py:207:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-tools/foundation_mailmap.py
-  tools/foundation_mailmap.py:47:13 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_mailmap.py:54:13 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_mailmap.py:58:17 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_mailmap.py:65:17 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/foundation_mailmap.py:68:12 - error: Return type, "tuple[list[tuple[str | None, str, str | None, str | None]], list[Unknown]]", is partially unknown (reportUnknownVariableType)
-  tools/foundation_mailmap.py:73:43 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "__init__"
-    Argument type is "dict[Unknown, Unknown]" (reportUnknownArgumentType)
-  tools/foundation_mailmap.py:75:5 - error: Type of "header" is unknown (reportUnknownVariableType)
-  tools/foundation_mailmap.py:79:16 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "__init__"
-    Argument type is "dict[Unknown, Unknown]" (reportUnknownArgumentType)
-  tools/foundation_mailmap.py:93:43 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "__init__"
-    Argument type is "dict[Unknown, Unknown]" (reportUnknownArgumentType)
-  tools/foundation_mailmap.py:108:5 - error: Type of "evidence" is unknown (reportUnknownVariableType)
-  tools/foundation_mailmap.py:114:17 - error: Type of "url" is unknown (reportUnknownVariableType)
-  tools/foundation_mailmap.py:167:5 - error: Type of "content" is unknown (reportUnknownVariableType)
-  tools/foundation_mailmap.py:196:42 - error: Argument type is unknown
-    Argument corresponds to parameter "text" in function "digest" (reportUnknownArgumentType)
-  tools/foundation_mailmap.py:197:43 - error: Argument type is unknown
-    Argument corresponds to parameter "text" in function "digest" (reportUnknownArgumentType)
-  tools/foundation_mailmap.py:198:50 - error: Argument type is unknown
-    Argument corresponds to parameter "text" in function "digest" (reportUnknownArgumentType)
-tools/local_ci.py
-  tools/local_ci.py:60:76 - error: Type of "check" is unknown (reportUnknownVariableType)
-  tools/local_ci.py:62:9 - error: Type of "check" is unknown (reportUnknownVariableType)
-  tools/local_ci.py:63:12 - error: Type of "get" is unknown (reportUnknownMemberType)
-  tools/local_ci.py:64:13 - error: Type of "mappings" is unknown (reportUnknownVariableType)
-  tools/local_ci.py:64:24 - error: Type of "get" is unknown (reportUnknownMemberType)
-  tools/local_ci.py:67:17 - error: Type of "label" is unknown (reportUnknownVariableType)
-  tools/local_ci.py:67:24 - error: Type of "image" is unknown (reportUnknownVariableType)
-  tools/local_ci.py:119:16 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "__init__"
-    Argument type is "dict[Unknown, Unknown]" (reportUnknownArgumentType)
-  tools/local_ci.py:135:9 - error: Type of "relative" is unknown (reportUnknownVariableType)
-  tools/local_ci.py:135:19 - error: Type of "expected" is unknown (reportUnknownVariableType)
-  tools/local_ci.py:136:9 - error: Type of "path" is unknown (reportUnknownVariableType)
-  tools/local_ci.py:140:20 - error: Type of "is_symlink" is unknown (reportUnknownMemberType)
-  tools/local_ci.py:140:20 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "any"
-    Argument type is "Generator[Unknown, None, None]" (reportUnknownArgumentType)
-  tools/local_ci.py:140:42 - error: Type of "part" is unknown (reportUnknownVariableType)
-  tools/local_ci.py:140:58 - error: Type of "parents" is unknown (reportUnknownMemberType)
-  tools/local_ci.py:141:20 - error: Type of "is_file" is unknown (reportUnknownMemberType)
-  tools/local_ci.py:142:23 - error: Argument type is unknown
-    Argument corresponds to parameter "path" in function "digest" (reportUnknownArgumentType)
-  tools/local_ci.py:144:30 - error: Argument type is unknown
-    Argument corresponds to parameter "args" in function "__init__" (reportUnknownArgumentType)
-tools/mindgarden_consumer.py
-  tools/mindgarden_consumer.py:33:12 - error: Return type, "dict[Unknown, Unknown]", is partially unknown (reportUnknownVariableType)
-  tools/mindgarden_consumer.py:134:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/mindgarden_consumer.py:190:29 - error: Argument type is partially unknown
-    Argument corresponds to parameter "obj" in function "len"
-    Argument type is "list[Unknown]" (reportUnknownArgumentType)
-tools/repository_intelligence_publication.py
-  tools/repository_intelligence_publication.py:160:5 - error: Type of "records" is partially unknown
-    Type of "records" is "list[Unknown]" (reportUnknownVariableType)
-  tools/repository_intelligence_publication.py:334:12 - warning: Unnecessary isinstance call; "str" is always an instance of "str" (reportUnnecessaryIsInstance)
-tools/repository_intelligence_report_artifacts.py
-  tools/repository_intelligence_report_artifacts.py:74:51 - error: Argument type is partially unknown
-    Argument corresponds to parameter "obj" in function "len"
-    Argument type is "list[Unknown]" (reportUnknownArgumentType)
-  tools/repository_intelligence_report_artifacts.py:76:9 - error: Type of "report" is partially unknown
-    Type of "report" is "Any | Unknown" (reportUnknownVariableType)
-  tools/repository_intelligence_report_artifacts.py:77:50 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "__init__"
-    Argument type is "dict[Unknown, Unknown]" (reportUnknownArgumentType)
-  tools/repository_intelligence_report_artifacts.py:78:9 - error: Type of "producer" is partially unknown
-    Type of "producer" is "Any | Unknown" (reportUnknownVariableType)
-  tools/repository_intelligence_report_artifacts.py:80:18 - error: Argument type is partially unknown
-    Argument corresponds to parameter "element" in function "add"
-    Argument type is "Any | Unknown | str" (reportUnknownArgumentType)
-  tools/repository_intelligence_report_artifacts.py:82:21 - error: Argument type is partially unknown
-    Argument corresponds to parameter "condition" in function "require"
-    Argument type is "Any | Unknown | Literal[False]" (reportUnknownArgumentType)
-  tools/repository_intelligence_report_artifacts.py:82:26 - error: Argument type is partially unknown
-    Argument corresponds to parameter "o" in function "__init__"
-    Argument type is "Any | Unknown" (reportUnknownArgumentType)
-  tools/repository_intelligence_report_artifacts.py:86:51 - error: Argument type is partially unknown
-    Argument corresponds to parameter "string" in function "fullmatch"
-    Argument type is "Any | Unknown" (reportUnknownArgumentType)
-  tools/repository_intelligence_report_artifacts.py:153:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/repository_intelligence_report_artifacts.py:215:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/repository_intelligence_report_artifacts.py:216:9 - error: Type of "producer" is unknown (reportUnknownVariableType)
-  tools/repository_intelligence_report_artifacts.py:216:19 - error: Type of "raw" is unknown (reportUnknownVariableType)
-  tools/repository_intelligence_report_artifacts.py:217:9 - error: Type of "path" is unknown (reportUnknownVariableType)
-  tools/repository_intelligence_report_artifacts.py:218:9 - error: Type of "parent" is unknown (reportUnknownMemberType)
-  tools/repository_intelligence_report_artifacts.py:218:9 - error: Type of "mkdir" is unknown (reportUnknownMemberType)
-  tools/repository_intelligence_report_artifacts.py:219:9 - error: Type of "write_bytes" is unknown (reportUnknownMemberType)
-  tools/repository_intelligence_report_artifacts.py:243:13 - error: Type of "receipt" is partially unknown
-    Type of "receipt" is "dict[str, str | list[Unknown]]" (reportUnknownVariableType)
-  tools/repository_intelligence_report_artifacts.py:250:34 - error: Argument type is partially unknown
-    Argument corresponds to parameter "value" in function "write_json"
-    Argument type is "dict[str, Any] | dict[str, str | list[Unknown]]" (reportUnknownArgumentType)
-  tools/repository_intelligence_report_artifacts.py:257:36 - error: Argument of type "Literal['artifact_id']" cannot be assigned to parameter "key" of type "SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]" in function "__getitem__"
-    Type "Literal['artifact_id']" is not assignable to type "SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]"
-      "Literal['artifact_id']" is incompatible with protocol "SupportsIndex"
-        "__index__" is not present
-      "Literal['artifact_id']" is not assignable to "slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]" (reportArgumentType)
-  tools/repository_intelligence_report_artifacts.py:257:36 - error: Argument type is partially unknown
-    Argument corresponds to parameter "object" in function "__new__"
-    Argument type is "Any | str | Unknown" (reportUnknownArgumentType)
-  tools/repository_intelligence_report_artifacts.py:257:58 - error: Type of "r" is partially unknown
-    Type of "r" is "Any | str | Unknown" (reportUnknownVariableType)
-  tools/repository_intelligence_report_artifacts.py:263:21 - error: Type of "report" is partially unknown
-    Type of "report" is "Any | str | Unknown" (reportUnknownVariableType)
-  tools/repository_intelligence_report_artifacts.py:266:29 - error: Argument of type "Literal['producer']" cannot be assigned to parameter "key" of type "SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]" in function "__getitem__"
-    Type "Literal['producer']" is not assignable to type "SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]"
-      "Literal['producer']" is incompatible with protocol "SupportsIndex"
-        "__index__" is not present
-      "Literal['producer']" is not assignable to "slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]" (reportArgumentType)
-  tools/repository_intelligence_report_artifacts.py:270:35 - error: Argument of type "Literal['artifact_id', 'run_id', 'artifact_name']" cannot be assigned to parameter "key" of type "SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]" in function "__getitem__"
-    Type "Literal['artifact_id', 'run_id', 'artifact_name']" is not assignable to type "SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]"
-      Type "Literal['artifact_id']" is not assignable to type "SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]"
-        "Literal['artifact_id']" is incompatible with protocol "SupportsIndex"
-          "__index__" is not present
-        "Literal['artifact_id']" is not assignable to "slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]" (reportArgumentType)
-  tools/repository_intelligence_report_artifacts.py:270:35 - error: Argument type is partially unknown
-    Argument corresponds to parameter "object" in function "__new__"
-    Argument type is "Any | str | Unknown" (reportUnknownArgumentType)
-tools/staging_diff_gate.py
-  tools/staging_diff_gate.py:115:45 - error: Argument type is partially unknown
-    Argument corresponds to parameter "iterable" in function "__init__"
-    Argument type is "dict[Unknown, Unknown]" (reportUnknownArgumentType)
-  tools/staging_diff_gate.py:116:17 - error: Argument type is partially unknown
-    Argument corresponds to parameter "map" in function "__init__"
-    Argument type is "Any | dict[Unknown, Unknown]" (reportUnknownArgumentType)
-  tools/staging_diff_gate.py:230:17 - error: Argument type is partially unknown
-    Argument corresponds to parameter "obj" in function "len"
-    Argument type is "Any | list[Unknown]" (reportUnknownArgumentType)
-  tools/staging_diff_gate.py:233:9 - error: Type of "item" is partially unknown
-    Type of "item" is "Any | Unknown" (reportUnknownVariableType)
-  tools/staging_diff_gate.py:297:9 - error: Type of "item" is partially unknown
-    Type of "item" is "Any | Unknown" (reportUnknownVariableType)
-  tools/staging_diff_gate.py:470:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-  tools/staging_diff_gate.py:486:9 - error: Type of "append" is partially unknown
-    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
-tools/staging_home_audit.py
-  tools/staging_home_audit.py:1321:25 - error: Argument of type "dict[str, Any]" cannot be assigned to parameter "rowdict" of type "Mapping[Literal['source_path', 'bytes', 'git_mode', 'git_blob', 'kind', 'collection', 'canonical_owner', 'incubation_home', 'canonical_home', 'disposition', 'merge_group', 'trust_class', 'sensitivity', 'confidence', 'duplicate_of', 'duplicate_action', 'flags', 'migration_state', 'provenance_state', 'exit_criteria', 'destination_evidence', 'deletion_approved_by', 'deletion_approved_at', 'notes'], Any]" in function "writerow"
-    "dict[str, Any]" is not assignable to "Mapping[Literal['source_path', 'bytes', 'git_mode', 'git_blob', 'kind', 'collection', 'canonical_owner', 'incubation_home', 'canonical_home', 'disposition', 'merge_group', 'trust_class', 'sensitivity', 'confidence', 'duplicate_of', 'duplicate_action', 'flags', 'migration_state', 'provenance_state', 'exit_criteria', 'destination_evidence', 'deletion_approved_by', 'deletion_approved_at', 'notes'], Any]"
-      Type parameter "_KT@Mapping" is invariant, but "str" is not the same as "Literal['source_path', 'bytes', 'git_mode', 'git_blob', 'kind', 'collection', 'canonical_owner', 'incubation_home', 'canonical_home', 'disposition', 'merge_group', 'trust_class', 'sensitivity', 'confidence', 'duplicate_of', 'duplicate_action', 'flags', 'migration_state', 'provenance_state', 'exit_criteria', 'destination_evidence', 'deletion_approved_by', 'deletion_approved_at', 'notes']" (reportArgumentType)
-tools/staging_removal_gate.py
-  tools/staging_removal_gate.py:52:9 - error: Type of "source_path" is partially unknown
-    Type of "source_path" is "Unknown | None" (reportUnknownVariableType)
-  tools/staging_removal_gate.py:52:23 - error: Type of "get" is partially unknown
-    Type of "get" is "Overload[(key: Unknown, default: None = None, /) -> (Unknown | None), (key: Unknown, default: Unknown, /) -> Unknown, (key: Unknown, default: _T@get, /) -> (Unknown | _T@get)]" (reportUnknownMemberType)
-tools/task_catalog.py
-  tools/task_catalog.py:61:5 - error: Type of "entries" is partially unknown
-    Type of "entries" is "Unknown | None" (reportUnknownVariableType)
-  tools/task_catalog.py:61:23 - error: Type of "get" is partially unknown
-    Type of "get" is "Overload[(key: Unknown, default: None = None, /) -> (Unknown | None), (key: Unknown, default: Unknown, /) -> Unknown, (key: Unknown, default: _T@get, /) -> (Unknown | _T@get)]" (reportUnknownMemberType)
-  tools/task_catalog.py:67:9 - error: Type of "task" is unknown (reportUnknownVariableType)
-  tools/task_catalog.py:71:9 - error: Type of "name" is partially unknown
-    Type of "name" is "Unknown | None" (reportUnknownVariableType)
-  tools/task_catalog.py:71:24 - error: Type of "get" is partially unknown
-    Type of "get" is "Overload[(key: Unknown, default: None = None, /) -> (Unknown | None), (key: Unknown, default: Unknown, /) -> Unknown, (key: Unknown, default: _T@get, /) -> (Unknown | _T@get)]" (reportUnknownMemberType)
-  tools/task_catalog.py:72:9 - error: Type of "description" is unknown (reportUnknownVariableType)
-  tools/task_catalog.py:72:31 - error: Type of "get" is partially unknown
-    Type of "get" is "Overload[(key: Unknown, default: None = None, /) -> (Unknown | None), (key: Unknown, default: Unknown, /) -> Unknown, (key: Unknown, default: _T@get, /) -> (Unknown | _T@get)]" (reportUnknownMemberType)
-  tools/task_catalog.py:73:9 - error: Type of "alias_values" is partially unknown
-    Type of "alias_values" is "Unknown | None" (reportUnknownVariableType)
-  tools/task_catalog.py:73:32 - error: Type of "get" is partially unknown
-    Type of "get" is "Overload[(key: Unknown, default: None = None, /) -> (Unknown | None), (key: Unknown, default: Unknown, /) -> Unknown, (key: Unknown, default: _T@get, /) -> (Unknown | _T@get)]" (reportUnknownMemberType)
-  tools/task_catalog.py:87:13 - error: Type of "alias" is unknown (reportUnknownVariableType)
-tools/website_baseline.py
-  tools/website_baseline.py:45:12 - error: Return type, "dict[Unknown, Unknown]", is partially unknown (reportUnknownVariableType)
-  tools/website_baseline.py:83:15 - error: Argument type is unknown
-    Argument corresponds to parameter "path" in function "sha256" (reportUnknownArgumentType)
-  tools/website_baseline.py:85:12 - error: Return type, "dict[Unknown, Unknown]", is partially unknown (reportUnknownVariableType)
-8999 errors, 420 warnings, 0 informations
-
-(Truncated to last 24242 characters out of 1690386)
+(Truncated to last 22857 characters out of 56072)
 ```
 
 </details>
@@ -6387,18 +5949,101 @@ tools/website_baseline.py
 <summary>⚠️ REPOSITORY / trivy - 1 error</summary>
 
 ```
-2026-12-23T12:41:52Z	INFO	Loaded	file_path="egolint/.config/security/trivy/trivy.yaml"
-2026-12-23T12:41:52Z	INFO	[vulndb] Need to update DB
-2026-12-23T12:41:52Z	INFO	[vulndb] Downloading vulnerability DB...
-2026-12-23T12:41:52Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
-31.52 MiB / 147.54 MiB [------------>_______________________________________________] 21.36% ? p/s ?70.12 MiB / 147.54 MiB [---------------------------->_______________________________] 47.52% ? p/s ?116.53 MiB / 147.54 MiB [---------------------------------------------->____________] 78.98% ? p/s ?147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 194.41 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 194.41 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 194.41 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 181.87 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 181.87 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 181.87 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 170.14 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 170.14 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 170.14 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 159.16 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 159.16 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 159.16 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 148.89 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 148.89 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 148.89 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 139.29 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 139.29 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 139.29 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 130.30 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 130.30 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 130.30 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 121.89 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 121.89 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 121.89 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 114.03 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 114.03 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 114.03 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 106.67 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 106.67 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [------------------------------------------->] 100.00% 106.67 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 99.79 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 99.79 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 99.79 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 93.35 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 93.35 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 93.35 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 87.33 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 87.33 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 87.33 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 81.70 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-------------------------------------------->] 100.00% 81.70 MiB p/s ETA 0s147.54 MiB / 147.54 MiB [-----------------------------------------------] 100.00% 16.95 MiB p/s 8.9s2026-12-23T12:42:02Z	FATAL	Fatal error	run error: init error: DB error: failed to download vulnerability DB: OCI artifact error: failed to download vulnerability DB: failed to download artifact from mirror.gcr.io/aquasec/trivy-db:2: oci download error: download error: failed to download /tmp/trivy-370146181/oci-download-115547411/db.tar.gz: chmod .cache/trivy/db/trivy.db: no such file or directory
+2026-12-30T13:08:35Z	INFO	Loaded	file_path="egolint/.config/security/trivy/trivy.yaml"
+2026-12-30T13:08:35Z	INFO	[vulndb] Need to update DB
+2026-12-30T13:08:35Z	INFO	[vulndb] Downloading vulnerability DB...
+2026-12-30T13:08:35Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+29.05 MiB / 149.96 MiB [----------->________________________________________________] 19.37% ? p/s ?74.27 MiB / 149.96 MiB [----------------------------->______________________________] 49.52% ? p/s ?109.59 MiB / 149.96 MiB [------------------------------------------->_______________] 73.08% ? p/s ?149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 201.45 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 201.45 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 201.45 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 188.45 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 188.45 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 188.45 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 176.29 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 176.29 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 176.29 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 164.92 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 164.92 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 164.92 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 154.28 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 154.28 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 154.28 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 144.32 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 144.32 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 144.32 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 135.01 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 135.01 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 135.01 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 126.30 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 126.30 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 126.30 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 118.15 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 118.15 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 118.15 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 110.53 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [------------------------------------------->] 100.00% 110.53 MiB p/s ETA 0s149.96 MiB / 149.96 MiB [-----------------------------------------------] 100.00% 24.05 MiB p/s 6.4s2026-12-30T13:08:43Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2026-12-30T13:08:43Z	INFO	[vuln] Vulnerability scanning is enabled
+2026-12-30T13:08:43Z	INFO	[misconfig] Misconfiguration scanning is enabled
+2026-12-30T13:08:43Z	INFO	[checks-client] Need to update the checks bundle
+2026-12-30T13:08:43Z	INFO	[checks-client] Downloading the checks bundle...
+234.57 KiB / 234.57 KiB [------------------------------------------------------] 100.00% ? p/s 200ms2026-12-30T13:08:48Z	INFO	[npm] Run "npm install" to collect the license information of packages	dir=".staging/tools/emoji-precache/node_modules"
+2026-12-30T13:08:49Z	INFO	[pnpm] Run "pnpm install" to collect the license information of packages	dir="egolint/node_modules"
+2026-12-30T13:08:50Z	INFO	[pnpm] Run "pnpm install" to collect the license information of packages	dir="node_modules"
+2026-12-30T13:08:50Z	ERROR	[dockerfile scanner] Failed to parse file	file_path=".devcontainer/Dockerfile" err="dockerfile parse error: file with no instructions"
 
+📣 Notices:
+  - Version 0.77.0 of Trivy is now available, current version is 0.76.1
 
-[REPOSITORY_TRIVY_ERROR_DB_DOWNLOAD_FAILED] trivy could not download or refresh its vulnerability database from the configured registry.
-Workarounds:
-  - Retry the run; this is often transient.
-  - Set `TRIVY_DB_REPOSITORY` to an alternative mirror (e.g. an internal registry or AWS ECR Public Gallery).
-  - Pre-populate `~/.cache/trivy` in CI.
+To suppress version checks, run Trivy scans with the --skip-version-check flag
+
+panic: runtime error: invalid memory address or nil pointer dereference
+[signal SIGSEGV: segmentation violation code=0x1 addr=0x0 pc=0x251265c]
+
+goroutine 1 [running]:
+github.com/moby/buildkit/frontend/dockerfile/linter.(*Linter).WithMergedConfig(0x0, 0x28010149f900)
+	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.34.0/frontend/dockerfile/linter/linter.go:74 +0x3c
+github.com/moby/buildkit/frontend/dockerfile/linter.(*Linter).WithMergedConfigFromComments(0x0, {0x2800fd7d6b80?, 0x0?, 0x20?})
+	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.34.0/frontend/dockerfile/linter/linter.go:118 +0x12e
+github.com/moby/buildkit/frontend/dockerfile/instructions.ParseInstructionWithLinter(0x2801004e1720, 0x2800fbaba098?)
+	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.34.0/frontend/dockerfile/instructions/parse.go:73 +0x57
+github.com/moby/buildkit/frontend/dockerfile/instructions.ParseInstruction(...)
+	/home/runner/go/pkg/mod/github.com/moby/buildkit@v0.34.0/frontend/dockerfile/instructions/parse.go:68
+github.com/aquasecurity/trivy/pkg/iac/scanners/dockerfile/parser.(*Parser).parseInstruction(0x2800fd52826e, 0x2801004e1720)
+	/home/runner/work/trivy/trivy/pkg/iac/scanners/dockerfile/parser/parser.go:118 +0x3b
+github.com/aquasecurity/trivy/pkg/iac/scanners/dockerfile/parser.(*Parser).Parse(0x2800fd52826e, {0x9839fe8?, 0x2801014ae2c3?}, {0xa7bc960?, 0x2800fbaba098?}, {0x2800fd984dc0, 0x43})
+	/home/runner/work/trivy/trivy/pkg/iac/scanners/dockerfile/parser/parser.go:55 +0x225
+github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).parseFS.func1({0xa8164d8, 0x28010149f6d0}, {0x0, 0x0})
+	/home/runner/work/trivy/trivy/pkg/iac/scanners/generic/scanner.go:167 +0x243
+io/fs.walkDir({0xa7bd400, 0x2800fd3eec48}, {0x2800fd984dc0, 0x43}, {0xa8164d8, 0x28010149f6d0}, 0x2800fffead98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:73 +0x6c
+io/fs.walkDir({0xa7bd400, 0x2800fd3eec48}, {0x2801014ae2a0, 0x2d}, {0xa8164d8, 0x2800ff42a708}, 0x2800fffead98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
+io/fs.walkDir({0xa7bd400, 0x2800fd3eec48}, {0x2800ff432ea0, 0x22}, {0xa8164d8, 0x2800ff421608}, 0x2800fffead98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
+io/fs.walkDir({0xa7bd400, 0x2800fd3eec48}, {0x2800ff42e750, 0x17}, {0xa8164d8, 0x2800ff421388}, 0x2800fffead98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
+io/fs.walkDir({0xa7bd400, 0x2800fd3eec48}, {0x2800ff41aa60, 0x8}, {0xa8164d8, 0x2800ff421248}, 0x2800fffead98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
+io/fs.walkDir({0xa7bd400, 0x2800fd3eec48}, {0x5a64210, 0x1}, {0xa815e10, 0x2800ff438630}, 0x2800fffead98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:95 +0x2a9
+io/fs.WalkDir({0xa7bd400, 0x2800fd3eec48}, {0x5a64210, 0x1}, 0x2800fffead98)
+	/opt/hostedtoolcache/go/1.27.3/x64/src/io/fs/walk.go:122 +0x9a
+github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).parseFS(0x5acbe00, {0xa815ba8, 0x280101447b60}, {0xa7bd400, 0x2800fd3eec48}, {0x5a64210, 0x1})
+	/home/runner/work/trivy/trivy/pkg/iac/scanners/generic/scanner.go:176 +0xd8
+github.com/aquasecurity/trivy/pkg/iac/scanners/generic.(*GenericScanner[...]).ScanFS(0x5acbe00, {0xa815ba8, 0x280101447b60}, {0xa7bd400, 0x2800fd3eec48}, {0x5a64210, 0x1?})
+	/home/runner/work/trivy/trivy/pkg/iac/scanners/generic/scanner.go:107 +0x5e
+github.com/aquasecurity/trivy/pkg/misconf.(*Scanner).Scan(0x2800fd515bc0, {0xa815c50, 0x2800f8a72310}, {0xa7bd400, 0x2800fd3ee960})
+	/home/runner/work/trivy/trivy/pkg/misconf/scanner.go:159 +0x2a3
+github.com/aquasecurity/trivy/pkg/fanal/analyzer/config.(*Analyzer).PostAnalyze(0x2800fd5eb580, {0xa815c50?, 0x2800f8a72310?}, {{0xa7bd400, 0x2800fd3ee960}, {0x0, 0x0, 0x0}, {0x0, 0x0, ...}})
+	/home/runner/work/trivy/trivy/pkg/fanal/analyzer/config/config.go:44 +0x45
+github.com/aquasecurity/trivy/pkg/fanal/analyzer.AnalyzerGroup.postAnalyze({0x2800fcdbc210, {0x2800fd1d9c00, 0x20, 0x20}, {0x2800fd664000, 0x19, 0x20}, 0x2800fe32b230, {0x2800fa05cea7, 0x7}}, ...)
+	/home/runner/work/trivy/trivy/pkg/fanal/analyzer/analyzer.go:362 +0x72
+github.com/aquasecurity/trivy/pkg/fanal/analyzer.AnalyzerGroup.PostAnalyze({0x2800fcdbc210, {0x2800fd1d9c00, 0x20, 0x20}, {0x2800fd664000, 0x19, 0x20}, 0x2800fe32b230, {0x2800fa05cea7, 0x7}}, ...)
+	/home/runner/work/trivy/trivy/pkg/fanal/analyzer/analyzer.go:592 +0x576
+github.com/aquasecurity/trivy/pkg/fanal/artifact/local.Artifact.Inspect({{0x7ffe67143100, 0x1}, 0x2800fcdbd140, {0x7f5dfdd9c808, 0x2800fd05a600}, {0xa7bd360, 0xac23a80}, {0x2800fcdbc210, {0x2800fd1d9c00, 0x20, ...}, ...}, ...}, ...)
+	/home/runner/work/trivy/trivy/pkg/fanal/artifact/local/fs.go:241 +0xa49
+github.com/aquasecurity/trivy/pkg/scan.Service.ScanArtifact({{_, _}, {_, _}}, {_, _}, {{0x2800f8b20a00, 0x2, 0x2}, {0x2800fa0b5080, ...}, ...})
+	/home/runner/work/trivy/trivy/pkg/scan/service.go:52 +0xf9
+github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scan(_, {_, _}, {{{0x7ffe67142f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...}, ...)
+	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:710 +0x4de
+github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scanArtifact(_, {_, _}, {{{0x7ffe67142f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...}, ...)
+	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:302 +0xb7
+github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scanFS(_, {_, _}, {{{0x7ffe67142f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...})
+	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:247 +0xc6
+github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).ScanFilesystem(_, {_, _}, {{{0x7ffe67142f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...})
+	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:227 +0x205
+github.com/aquasecurity/trivy/pkg/commands/artifact.run({_, _}, {{{0x7ffe67142f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, 0x8bb2c97000, ...}, ...}, ...)
+	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:450 +0x76e
+github.com/aquasecurity/trivy/pkg/commands/artifact.Run({_, _}, {{{0x7ffe67142f2d, 0x29}, 0x0, 0x0, 0x0, 0x0, 0x0, 0x8bb2c97000, ...}, ...}, ...)
+	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:409 +0x1ff
+github.com/aquasecurity/trivy/pkg/commands.NewFilesystemCommand.func2(0x2800f9e28008, {0x2800fa045c08, 0x1, 0x31})
+	/home/runner/work/trivy/trivy/pkg/commands/app.go:399 +0x17f
+github.com/spf13/cobra.(*Command).execute(0x2800f9e28008, {0x2800fa045888, 0x31, 0x31})
+	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1015 +0xb3c
+github.com/spf13/cobra.(*Command).ExecuteC(0x2800f9409b08)
+	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1148 +0x450
+github.com/spf13/cobra.(*Command).Execute(...)
+	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1071
+github.com/spf13/cobra.(*Command).ExecuteContext(...)
+	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1064
+github.com/aquasecurity/trivy/pkg/commands.Run({0xa815f60, 0x2800f9c0bc00})
+	/home/runner/work/trivy/trivy/pkg/commands/run.go:23 +0x67
+main.run()
+	/home/runner/work/trivy/trivy/cmd/trivy/main.go:48 +0x17b
+main.main()
+	/home/runner/work/trivy/trivy/cmd/trivy/main.go:19 +0x1f
 ```
 
 </details>
@@ -6416,7 +6061,7 @@ E201 Invalid value [beacon/.staging/latex/Books/kaobook/MANIFEST.md:1:1]:
 yaml: unmarshal errors:
   line 4: cannot unmarshal !!str `MANIFES...` into map[string]interface {}
 
-Execution stopped with code 1.
+Execution stopped with code 2.
 ```
 
 </details>

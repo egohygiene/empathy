@@ -1,5 +1,5 @@
 Results of proselint linter (version 0.16.0)
-See documentation on https://megalinter.io/10.0.0/descriptors/spell_proselint/
+See documentation on https://megalinter.io/10.2.0/descriptors/spell_proselint/
 -----------------------------------------------
 
 ❌ [ERROR] for workspace /github/workspace
@@ -883,6 +883,8 @@ docs/foundation/mailmap/README.md:112:151: typography.symbols.sentence_spacing: 
 docs/foundation/mailmap/README.md:113:126: typography.symbols.sentence_spacing: More than two spaces after the period; use 1 or 2.
 docs/foundation/mailmap/README.md:114:161: typography.symbols.sentence_spacing: More than two spaces after the period; use 1 or 2.
 docs/foundation/mailmap/README.md:115:128: typography.symbols.sentence_spacing: More than two spaces after the period; use 1 or 2.
+docs/foundation/ofs/README.md:42:233: typography.diacritical_marks: Use diacritical marks in 'résumé'.
+docs/foundation/ofs/README.md:92:37: typography.diacritical_marks: Use diacritical marks in 'résumé'.
 docs/integrations/IDENTITY_V1.md:22:41: typography.symbols.curly_quotes: Use curly quotes “”, not straight quotes "".
 docs/integrations/REPOSITORY_INTELLIGENCE.md:141:50: redundancy.misc.after_the_deadline: Redundancy. Use 'same' instead of 'exact same'.
 docs/integrations/REPOSITORY_INTELLIGENCE_NATIVE_SEARCH.md:24:19: typography.symbols.curly_quotes: Use curly quotes “”, not straight quotes "".

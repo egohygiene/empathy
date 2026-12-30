@@ -1,5 +1,5 @@
 Results of bash-exec linter (version 5.3.9)
-See documentation on https://megalinter.io/10.0.0/descriptors/bash_bash_exec/
+See documentation on https://megalinter.io/10.2.0/descriptors/bash_bash_exec/
 -----------------------------------------------
 
 ✅ [SUCCESS] .devcontainer/scripts/initialize.sh
@@ -10,6 +10,9 @@ See documentation on https://megalinter.io/10.0.0/descriptors/bash_bash_exec/
 ✅ [SUCCESS] .devcontainer/scripts/update-content.sh
 ✅ [SUCCESS] beacon/.staging/latex/Books/kaobook/compileall.sh
 ✅ [SUCCESS] beacon/.staging/latex/Theses/kaobook/compileall.sh
+❌ [ERROR] docs/foundation/editorconfig/pilot.sh
+    Error: File:[docs/foundation/editorconfig/pilot.sh] is not executable
+
 ✅ [SUCCESS] egolint/scripts/latexindent.sh
 ✅ [SUCCESS] egolint/scripts/megalinter.sh
 ✅ [SUCCESS] egolint/scripts/pnpm.sh

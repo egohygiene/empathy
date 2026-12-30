@@ -1,0 +1,26 @@
+Results of mypy linter (version 1.19.1)
+See documentation on https://megalinter.io/10.2.0/descriptors/python_mypy/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /github/workspace
+Linter raw log:
+WARNING: The directory '/github/home/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Collecting types-PyYAML
+  Downloading types_pyyaml-6.0.12.20261230-py3-none-any.whl.metadata (1.8 kB)
+Downloading types_pyyaml-6.0.12.20261230-py3-none-any.whl (22 kB)
+Installing collected packages: types-PyYAML
+Successfully installed types-PyYAML-6.0.12.20261230
+tests/test_repository_intelligence_workflows.py: note: In class "UniqueKeyLoader":
+tests/test_repository_intelligence_workflows.py:47:87: error: Incompatible
+types in assignment (expression has type
+"dict[str, list[tuple[str, Pattern[str]]]]", base class "BaseResolver" defined
+the type as "dict[str | None, list[tuple[str, Pattern[str]]]]")  [assignment]
+    ...[dict[str, list[tuple[str, re.Pattern[str]]]]] = {}  # type: ignore[mi...
+                                                        ^~
+tests/test_repository_intelligence_workflows.py:47:87: note: Error code "assignment" not covered by "type: ignore" comment
+Installing missing stub packages:
+/venvs/mypy/bin/python3 -m pip install types-PyYAML
+
+
+Found 1 error in 1 file (checked 72 source files)
+

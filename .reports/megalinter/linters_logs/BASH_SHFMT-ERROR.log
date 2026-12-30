@@ -1,0 +1,61 @@
+Results of shfmt linter (version 3.14.1)
+See documentation on https://megalinter.io/10.2.0/descriptors/bash_shfmt/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /github/workspace
+Linter raw log:
+diff docs/foundation/editorconfig/pilot.sh.orig docs/foundation/editorconfig/pilot.sh
+--- docs/foundation/editorconfig/pilot.sh.orig
++++ docs/foundation/editorconfig/pilot.sh
+@@ -33,9 +33,9 @@
+ printf 'root = true\n\n[*]\nindent_size = 8\n' >"$tmp/prior"
+ cat "$tmp/prior" "$tmp/local" >.editorconfig
+ update() {
+-	cat "$1" "$tmp/local" | cmp - .editorconfig
+-	cat "$tmp/baseline" "$tmp/local" >.editorconfig
+-	cmp "$tmp/nested" samples/child/.editorconfig
++  cat "$1" "$tmp/local" | cmp - .editorconfig
++  cat "$tmp/baseline" "$tmp/local" >.editorconfig
++  cmp "$tmp/nested" samples/child/.editorconfig
+ }
+ update "$tmp/prior"
+ update "$tmp/baseline"
+@@ -42,14 +42,14 @@
+ cat "$tmp/baseline" "$tmp/local" | cmp - .editorconfig
+ 
+ check() {
+-	local file=$1 line=$2
+-	shift 2
+-	editorconfig "$PWD/$file" >"$tmp/properties"
+-	for value in charset=utf-8 insert_final_newline=true "end_of_line=$line" "$@"; do
+-		grep -Fxq "$value" "$tmp/properties"
+-	done
+-	test "$(git check-attr eol -- "$file")" = "$file: eol: $line"
+-	printf 'verified %s\n' "$file"
++  local file=$1 line=$2
++  shift 2
++  editorconfig "$PWD/$file" >"$tmp/properties"
++  for value in charset=utf-8 insert_final_newline=true "end_of_line=$line" "$@"; do
++    grep -Fxq "$value" "$tmp/properties"
++  done
++  test "$(git check-attr eol -- "$file")" = "$file: eol: $line"
++  printf 'verified %s\n' "$file"
+ }
+ check README.md lf indent_size=2 trim_trailing_whitespace=false max_line_length=off
+ check docs/foundation/gitignore/README.md lf indent_size=2 trim_trailing_whitespace=false
+@@ -70,10 +70,10 @@
+ git ls-files --eol >"$tmp/eol"
+ test "$(grep -c '^i/lf[[:space:]]' "$tmp/eol")" -eq 23
+ git ls-files '*.md' '*.json' | while IFS= read -r file; do
+-	prettier --config "$tmp/prettier.mjs" "$file" >"$tmp/output"
+-	if ! cmp -s "$file" "$tmp/output"; then
+-		printf 'format review: %s\n' "$file"
+-	fi
++  prettier --config "$tmp/prettier.mjs" "$file" >"$tmp/output"
++  if ! cmp -s "$file" "$tmp/output"; then
++    printf 'format review: %s\n' "$file"
++  fi
+ done
+ printf '{\n"topic":1\n}\n' | prettier --config "$tmp/prettier.mjs" --stdin-filepath fixture.json --no-editorconfig >"$tmp/json"
+ grep -Fxq '  "topic": 1' "$tmp/json"
+

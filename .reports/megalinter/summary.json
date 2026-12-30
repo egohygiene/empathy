@@ -1,37 +1,51 @@
 {
-  "commit": "d98323299530d58321a3a3455bd08b7f55c9ed21",
+  "commit": "aebb477bdecc3814cafa3a9c028bcaff563bdcc0",
   "execution": {
     "message": "MegaLinter returned a failing runner status.",
     "state": "failure"
   },
   "findings": {
-    "advisory": 9,
-    "blocking": 24,
+    "advisory": 8,
+    "blocking": 27,
     "by_severity": {},
     "state": "blocked",
-    "total": 33
+    "total": 35
   },
   "freshness": {
-    "expires_at": "2026-12-31T12:46:00Z",
+    "expires_at": "2027-01-07T13:11:49Z",
     "stale_after_days": 8
   },
-  "generated_at": "2026-12-23T12:46:00Z",
+  "generated_at": "2026-12-30T13:11:49Z",
   "links": {
-    "detail": "https://github.com/egohygiene/empathy/tree/d98323299530d58321a3a3455bd08b7f55c9ed21/.reports/megalinter",
+    "detail": "https://github.com/egohygiene/empathy/tree/aebb477bdecc3814cafa3a9c028bcaff563bdcc0/.reports/megalinter",
     "security": "https://github.com/egohygiene/empathy/security/code-scanning",
-    "source": "https://github.com/egohygiene/empathy/commit/d98323299530d58321a3a3455bd08b7f55c9ed21",
-    "workflow": "https://github.com/egohygiene/empathy/actions/runs/51333913923"
+    "source": "https://github.com/egohygiene/empathy/commit/aebb477bdecc3814cafa3a9c028bcaff563bdcc0",
+    "workflow": "https://github.com/egohygiene/empathy/actions/runs/52755999485"
   },
   "megalinter": {
     "diagnostics": {
-      "errors": 84187,
+      "errors": 74976,
       "warnings": 17
     },
     "execution_error_tools": [],
     "finding_tools": [
       {
+        "enforcement": "blocking",
+        "errors": 1,
+        "id": "BASH_EXEC",
+        "status": "error",
+        "warnings": 0
+      },
+      {
+        "enforcement": "blocking",
+        "errors": 1,
+        "id": "BASH_SHFMT",
+        "status": "error",
+        "warnings": 0
+      },
+      {
         "enforcement": "advisory",
-        "errors": 2984,
+        "errors": 2765,
         "id": "COPYPASTE_JSCPD",
         "status": "warning",
         "warnings": 0
@@ -135,16 +149,16 @@
         "warnings": 0
       },
       {
-        "enforcement": "advisory",
-        "errors": 289,
-        "id": "PYTHON_PYLINT",
-        "status": "warning",
+        "enforcement": "blocking",
+        "errors": 1,
+        "id": "PYTHON_MYPY",
+        "status": "error",
         "warnings": 0
       },
       {
         "enforcement": "advisory",
-        "errors": 8999,
-        "id": "PYTHON_PYRIGHT",
+        "errors": 289,
+        "id": "PYTHON_PYLINT",
         "status": "warning",
         "warnings": 0
       },
@@ -171,7 +185,7 @@
       },
       {
         "enforcement": "advisory",
-        "errors": 717,
+        "errors": 713,
         "id": "REPOSITORY_GRYPE",
         "status": "warning",
         "warnings": 0
@@ -193,27 +207,20 @@
       {
         "enforcement": "blocking",
         "errors": 1,
-        "id": "REPOSITORY_TRUFFLEHOG",
-        "status": "error",
-        "warnings": 0
-      },
-      {
-        "enforcement": "blocking",
-        "errors": 1,
         "id": "RUST_CLIPPY",
         "status": "error",
         "warnings": 0
       },
       {
         "enforcement": "blocking",
-        "errors": 190,
+        "errors": 193,
         "id": "SPELL_LYCHEE",
         "status": "error",
         "warnings": 0
       },
       {
         "enforcement": "advisory",
-        "errors": 1124,
+        "errors": 1126,
         "id": "SPELL_PROSELINT",
         "status": "warning",
         "warnings": 0
@@ -255,7 +262,14 @@
       },
       {
         "enforcement": "blocking",
-        "errors": 215,
+        "errors": 1,
+        "id": "YAML_V8R",
+        "status": "error",
+        "warnings": 0
+      },
+      {
+        "enforcement": "blocking",
+        "errors": 218,
         "id": "YAML_YAMLLINT",
         "status": "error",
         "warnings": 0
@@ -266,19 +280,19 @@
     "status": "error",
     "tools": {
       "active": 50,
-      "advisory": 9,
-      "blocking": 24,
+      "advisory": 8,
+      "blocking": 27,
       "execution_errors": 0,
-      "passed": 17,
+      "passed": 15,
       "runner_failed": true,
-      "with_findings": 33
+      "with_findings": 35
     }
   },
   "producer": "megalinter",
   "provenance": {
     "event": "schedule",
     "run_attempt": 1,
-    "run_id": "51333913923",
+    "run_id": "52755999485",
     "workflow": "MegaLinter"
   },
   "repository": "egohygiene/empathy",
